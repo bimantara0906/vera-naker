@@ -1,0 +1,21 @@
+{
+  "version": "v1",
+  "cutoff_date": "2026-12-30",
+  "random_state": 42,
+  "strategy": "anti_leakage_norm_cluster_group_split_opsi_1",
+  "train_val_clusters": [
+    "hubungan_industrial",
+    "ketentuan_umum_peralihan",
+    "pelatihan_penempatan",
+    "pengupahan",
+    "phk_pesangon",
+    "pkwt",
+    "tka"
+  ],
+  "held_out_test_clusters": [
+    "alih_daya",
+    "pembinaan_pengawasan_sanksi",
+    "waktu_kerja_istirahat"
+  ],
+  "excluded_noisy_clause_ids": []
+}

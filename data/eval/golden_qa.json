@@ -1,0 +1,530 @@
+[
+  {
+    "id": "GQA-01",
+    "category": "single_clause",
+    "question": "Berapa lama batas maksimal waktu kerja lembur per hari dan per minggu menurut PP 35 Tahun 2021?",
+    "norm_cluster_ids": ["waktu_kerja_istirahat"],
+    "required_active_clause_ids": ["PP-35-2021-Ps26"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Waktu kerja lembur hanya dapat dilakukan paling lama 4 jam dalam 1 hari dan 18 jam dalam 1 minggu, dan batas tersebut tidak termasuk lembur pada waktu istirahat mingguan dan/atau hari libur resmi.",
+    "key_facts": [
+      "Paling lama 4 jam dalam 1 hari",
+      "Paling lama 18 jam dalam 1 minggu",
+      "Tidak termasuk lembur pada waktu istirahat mingguan atau hari libur resmi"
+    ]
+  },
+  {
+    "id": "GQA-02",
+    "category": "single_clause",
+    "question": "Apa kewajiban perusahaan terkait makanan dan minuman bagi pekerja yang lembur 4 jam atau lebih?",
+    "norm_cluster_ids": ["waktu_kerja_istirahat"],
+    "required_active_clause_ids": ["PP-35-2021-Ps29"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Perusahaan wajib membayar upah kerja lembur, memberi kesempatan istirahat secukupnya, serta memberikan makanan dan minuman paling sedikit 1.400 kilo kalori apabila lembur dilakukan selama 4 jam atau lebih, dan tidak dapat digantikan dalam bentuk uang.",
+    "key_facts": [
+      "Makanan dan minuman paling sedikit 1.400 kilo kalori untuk lembur 4 jam atau lebih",
+      "Tidak dapat digantikan dalam bentuk uang",
+      "Wajib membayar upah lembur dan memberi kesempatan istirahat secukupnya"
+    ]
+  },
+  {
+    "id": "GQA-03",
+    "category": "single_clause",
+    "question": "Berapa lama batas masa percobaan kerja untuk perjanjian kerja waktu tidak tertentu (PKWTT)?",
+    "norm_cluster_ids": ["pkwt"],
+    "required_active_clause_ids": ["UU-13-2003-Ps60"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "PKWTT dapat mensyaratkan masa percobaan kerja paling lama 3 bulan, dan selama masa percobaan pengusaha dilarang membayar upah di bawah upah minimum yang berlaku.",
+    "key_facts": [
+      "Masa percobaan kerja PKWTT paling lama 3 bulan",
+      "Dilarang membayar upah di bawah upah minimum selama masa percobaan",
+      "Syarat masa percobaan harus dicantumkan dalam perjanjian kerja atau surat pengangkatan"
+    ]
+  },
+  {
+    "id": "GQA-04",
+    "category": "single_clause",
+    "question": "Apa syarat bentuk badan usaha dan perizinan bagi perusahaan alih daya?",
+    "norm_cluster_ids": ["alih_daya"],
+    "required_active_clause_ids": ["PP-35-2021-Ps20"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Perusahaan alih daya harus berbentuk badan hukum dan wajib memenuhi perizinan berusaha yang diterbitkan oleh Pemerintah Pusat sesuai norma, standar, prosedur, dan kriteria.",
+    "key_facts": [
+      "Harus berbentuk badan hukum",
+      "Wajib memenuhi perizinan berusaha dari Pemerintah Pusat",
+      "Mengikuti norma, standar, prosedur, dan kriteria yang ditetapkan Pemerintah Pusat"
+    ]
+  },
+  {
+    "id": "GQA-05",
+    "category": "single_clause",
+    "question": "Siapa yang berhak menerima uang kompensasi PKWT dan kapan dibayarkan?",
+    "norm_cluster_ids": ["pkwt"],
+    "required_active_clause_ids": ["PP-35-2021-Ps15"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Pengusaha wajib memberikan uang kompensasi saat PKWT berakhir kepada pekerja dengan masa kerja paling sedikit 1 bulan secara terus menerus; jika diperpanjang diberikan sebelum perpanjangan dan setelah perpanjangan berakhir. Ketentuan ini tidak berlaku bagi tenaga kerja asing.",
+    "key_facts": [
+      "Diberikan kepada pekerja PKWT dengan masa kerja paling sedikit 1 bulan terus menerus",
+      "Dibayarkan saat berakhirnya PKWT atau tiap selesai periode sebelum/sesudah perpanjangan",
+      "Tidak berlaku bagi tenaga kerja asing"
+    ]
+  },
+  {
+    "id": "GQA-06",
+    "category": "single_clause",
+    "question": "Bagaimana ketentuan uang kompensasi apabila salah satu pihak mengakhiri PKWT lebih awal sebelum masa kontrak selesai?",
+    "norm_cluster_ids": ["pkwt"],
+    "required_active_clause_ids": ["PP-35-2021-Ps17"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Jika salah satu pihak mengakhiri hubungan kerja sebelum berakhirnya jangka waktu PKWT, pengusaha wajib memberikan uang kompensasi yang besarannya dihitung berdasarkan jangka waktu PKWT yang telah dilaksanakan oleh pekerja/buruh.",
+    "key_facts": [
+      "Pengusaha tetap wajib memberikan uang kompensasi",
+      "Besaran dihitung berdasarkan jangka waktu PKWT yang telah dilaksanakan"
+    ]
+  },
+  {
+    "id": "GQA-07",
+    "category": "single_clause",
+    "question": "Berapa persen minimal besaran upah pokok apabila komponen upah terdiri dari upah pokok dan tunjangan tetap?",
+    "norm_cluster_ids": ["pengupahan"],
+    "required_active_clause_ids": ["PP-36-2021-Ps7"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Apabila komponen upah terdiri dari upah pokok dan tunjangan tetap (dengan atau tanpa tunjangan tidak tetap), besarnya upah pokok paling sedikit 75 persen dari jumlah upah pokok dan tunjangan tetap.",
+    "key_facts": [
+      "Upah pokok paling sedikit 75% dari jumlah upah pokok dan tunjangan tetap",
+      "Berlaku baik saat ada maupun tidak ada tunjangan tidak tetap"
+    ]
+  },
+  {
+    "id": "GQA-08",
+    "category": "single_clause",
+    "question": "Kapan batas paling lambat pembayaran Tunjangan Hari Raya (THR) keagamaan oleh pengusaha?",
+    "norm_cluster_ids": ["pengupahan"],
+    "required_active_clause_ids": ["PP-36-2021-Ps9"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Pengusaha wajib memberikan tunjangan hari raya keagamaan kepada pekerja/buruh dan membayarkannya paling lama 7 hari sebelum hari raya keagamaan.",
+    "key_facts": [
+      "THR keagamaan wajib diberikan oleh pengusaha",
+      "Wajib dibayarkan paling lama 7 hari sebelum hari raya keagamaan"
+    ]
+  },
+  {
+    "id": "GQA-09",
+    "category": "single_clause",
+    "question": "Berapa batas maksimal keseluruhan pemotongan upah yang boleh dilakukan pengusaha?",
+    "norm_cluster_ids": ["pengupahan"],
+    "required_active_clause_ids": ["PP-36-2021-Ps65"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Jumlah keseluruhan pemotongan upah sebagaimana dimaksud dalam Pasal 63 paling banyak 50 persen dari setiap pembayaran upah yang diterima pekerja/buruh.",
+    "key_facts": [
+      "Total pemotongan upah paling banyak 50%",
+      "Dihitung dari setiap pembayaran upah yang diterima pekerja/buruh"
+    ]
+  },
+  {
+    "id": "GQA-10",
+    "category": "single_clause",
+    "question": "Apakah pengusaha boleh mempekerjakan anak menurut UU Ketenagakerjaan?",
+    "norm_cluster_ids": ["waktu_kerja_istirahat"],
+    "required_active_clause_ids": ["UU-13-2003-Ps68"],
+    "supporting_clause_ids": ["UU-13-2003-Ps69"],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Pengusaha dilarang mempekerjakan anak.",
+    "key_facts": [
+      "Pengusaha dilarang mempekerjakan anak",
+      "Larangan pokok tercantum pada Pasal 68 UU 13/2003"
+    ]
+  },
+  {
+    "id": "GQA-11",
+    "category": "single_clause",
+    "question": "Apakah setiap pekerja berhak membentuk dan menjadi anggota serikat pekerja?",
+    "norm_cluster_ids": ["hubungan_industrial"],
+    "required_active_clause_ids": ["UU-13-2003-Ps104"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Ya, setiap pekerja/buruh berhak membentuk dan menjadi anggota serikat pekerja/serikat buruh, serta serikat berhak menghimpun dan mengelola keuangan organisasi termasuk dana mogok.",
+    "key_facts": [
+      "Setiap pekerja/buruh berhak membentuk dan menjadi anggota serikat pekerja/buruh",
+      "Serikat berhak menghimpun dan mengelola keuangan organisasi termasuk dana mogok"
+    ]
+  },
+  {
+    "id": "GQA-12",
+    "category": "single_clause",
+    "question": "Paling lambat tanggal berapa Upah Minimum Provinsi (UMP) diumumkan dan kapan mulai berlaku?",
+    "norm_cluster_ids": ["pengupahan"],
+    "required_active_clause_ids": ["PP-51-2023-Ps29"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "UMP ditetapkan dengan Keputusan Gubernur dan diumumkan paling lambat tanggal 21 November tahun berjalan (atau 1 hari sebelumnya jika jatuh pada hari Minggu/libur), serta mulai berlaku tanggal 1 Januari tahun berikutnya.",
+    "key_facts": [
+      "Diumumkan paling lambat tanggal 21 November tahun berjalan",
+      "Jika jatuh pada hari Minggu atau hari libur, diumumkan 1 hari sebelumnya",
+      "Berlaku terhitung mulai tanggal 1 Januari tahun berikutnya"
+    ]
+  },
+  {
+    "id": "GQA-13",
+    "category": "cross_reference",
+    "question": "Jenis pekerjaan apa saja yang boleh menggunakan PKWT dan berapa batas jangka waktu maksimalnya beserta perpanjangannya?",
+    "norm_cluster_ids": ["pkwt"],
+    "required_active_clause_ids": ["PP-35-2021-Ps5", "PP-35-2021-Ps8"],
+    "supporting_clause_ids": ["UU-6-2023-Ps81-Ps59"],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "PKWT berdasarkan jangka waktu dibuat untuk pekerjaan yang selesai tidak terlalu lama, musiman, atau produk/kegiatan baru dalam percobaan, sedangkan PKWT berdasarkan selesainya pekerjaan dibuat untuk pekerjaan sekali selesai atau sementara (juga pekerjaan tidak tetap). Jangka waktu PKWT beserta perpanjangannya paling lama 5 tahun.",
+    "key_facts": [
+      "PKWT jangka waktu untuk pekerjaan selesai tidak terlalu lama, musiman, atau produk/kegiatan baru",
+      "PKWT selesainya pekerjaan untuk pekerjaan sekali selesai atau sementara sifatnya",
+      "Total jangka waktu PKWT beserta perpanjangannya tidak lebih dari 5 tahun"
+    ]
+  },
+  {
+    "id": "GQA-14",
+    "category": "cross_reference",
+    "question": "Bagaimana status perjanjian kerja pekerja alih daya dan perlindungan haknya ketika terjadi pergantian perusahaan alih daya?",
+    "norm_cluster_ids": ["alih_daya"],
+    "required_active_clause_ids": ["PP-35-2021-Ps18", "PP-35-2021-Ps19"],
+    "supporting_clause_ids": ["UU-6-2023-Ps81-Ps66"],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Hubungan kerja antara perusahaan alih daya dan pekerja didasarkan pada PKWT atau PKWTT tertulis. Jika berbasis PKWT, perjanjian kerja harus mensyaratkan pengalihan perlindungan hak pekerja sebagai jaminan kelangsungan bekerja apabila terjadi pergantian perusahaan alih daya sepanjang objek pekerjaannya tetap ada.",
+    "key_facts": [
+      "Hubungan kerja alih daya didasarkan pada PKWT atau PKWTT secara tertulis",
+      "PKWT wajib memuat syarat pengalihan perlindungan hak bila perusahaan alih daya berganti",
+      "Berlaku sepanjang objek pekerjaannya tetap ada"
+    ]
+  },
+  {
+    "id": "GQA-15",
+    "category": "cross_reference",
+    "question": "Bagaimana ketentuan waktu kerja standar untuk 6 hari dan 5 hari kerja serta masing-masing hak istirahat mingguannya?",
+    "norm_cluster_ids": ["waktu_kerja_istirahat"],
+    "required_active_clause_ids": ["PP-35-2021-Ps21", "PP-35-2021-Ps22"],
+    "supporting_clause_ids": ["UU-6-2023-Ps81-Ps77"],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Waktu kerja standar adalah 7 jam/hari dan 40 jam/minggu untuk 6 hari kerja dengan istirahat mingguan 1 hari, atau 8 jam/hari dan 40 jam/minggu untuk 5 hari kerja dengan istirahat mingguan 2 hari.",
+    "key_facts": [
+      "6 hari kerja: 7 jam/hari, 40 jam/minggu, istirahat mingguan 1 hari",
+      "5 hari kerja: 8 jam/hari, 40 jam/minggu, istirahat mingguan 2 hari"
+    ]
+  },
+  {
+    "id": "GQA-16",
+    "category": "cross_reference",
+    "question": "Apa syarat persetujuan sebelum kerja lembur dilakukan dan bagaimana rumus perhitungan upah sejam untuk upah lembur?",
+    "norm_cluster_ids": ["waktu_kerja_istirahat"],
+    "required_active_clause_ids": ["PP-35-2021-Ps28", "PP-35-2021-Ps32"],
+    "supporting_clause_ids": ["PP-35-2021-Ps31"],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Kerja lembur memerlukan perintah pengusaha dan persetujuan pekerja secara tertulis dan/atau melalui media digital. Dasar perhitungan upah lembur adalah upah bulanan dengan rumus upah sejam sebesar 1/173 kali upah sebulan.",
+    "key_facts": [
+      "Wajib ada perintah pengusaha dan persetujuan pekerja secara tertulis atau media digital",
+      "Rumus upah sejam adalah 1/173 kali upah sebulan",
+      "Jika upah pokok + tunjangan tetap kurang dari 75% total upah, dasar lembur 75% dari keseluruhan upah"
+    ]
+  },
+  {
+    "id": "GQA-17",
+    "category": "cross_reference",
+    "question": "Apa perbedaan hak pesangon PHK karena efisiensi akibat perusahaan merugi dibandingkan efisiensi untuk mencegah kerugian?",
+    "norm_cluster_ids": ["phk_pesangon"],
+    "required_active_clause_ids": ["PP-35-2021-Ps43", "PP-35-2021-Ps40"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Pada PHK efisiensi karena perusahaan mengalami kerugian, pekerja berhak atas 0,5 kali uang pesangon Pasal 40 ayat (2), 1 kali UPMK Pasal 40 ayat (3), dan UPH Pasal 40 ayat (4). Pada efisiensi untuk mencegah kerugian, uang pesangon naik menjadi 1 kali Pasal 40 ayat (2) ditambah 1 kali UPMK dan UPH.",
+    "key_facts": [
+      "Efisiensi akibat kerugian: pesangon 0,5 kali Pasal 40 ayat (2), UPMK 1 kali, dan UPH",
+      "Efisiensi mencegah kerugian: pesangon 1 kali Pasal 40 ayat (2), UPMK 1 kali, dan UPH"
+    ]
+  },
+  {
+    "id": "GQA-18",
+    "category": "cross_reference",
+    "question": "Apa hak pekerja yang mengundurkan diri atas kemauan sendiri dan komponen apa saja yang termasuk dalam uang penggantian hak?",
+    "norm_cluster_ids": ["phk_pesangon"],
+    "required_active_clause_ids": ["PP-35-2021-Ps50", "PP-35-2021-Ps40"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Pekerja yang mengundurkan diri berhak atas uang penggantian hak (UPH) dan uang pisah yang besarannya diatur dalam PK, PP, atau PKB. UPH mencakup cuti tahunan yang belum diambil dan belum gugur, biaya/ongkos pulang ke tempat diterima bekerja, dan hal lain dalam PK/PP/PKB.",
+    "key_facts": [
+      "Pekerja resign berhak atas uang penggantian hak dan uang pisah",
+      "UPH meliputi cuti tahunan belum diambil/gugur dan ongkos pulang ke tempat diterima bekerja",
+      "Besaran uang pisah diatur dalam Perjanjian Kerja, PP, atau PKB"
+    ]
+  },
+  {
+    "id": "GQA-19",
+    "category": "cross_reference",
+    "question": "Apa syarat PHK karena pekerja mangkir dan hak apa yang diperoleh pekerja tersebut?",
+    "norm_cluster_ids": ["phk_pesangon"],
+    "required_active_clause_ids": ["PP-35-2021-Ps51", "PP-35-2021-Ps40"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "PHK karena mangkir dapat dilakukan jika pekerja mangkir selama 5 hari kerja atau lebih berturut-turut tanpa keterangan tertulis disertai bukti sah dan telah dipanggil 2 kali secara patut dan tertulis. Pekerja berhak atas uang penggantian hak sesuai Pasal 40 ayat (4) dan uang pisah.",
+    "key_facts": [
+      "Mangkir 5 hari kerja atau lebih berturut-turut tanpa keterangan tertulis dan bukti sah",
+      "Telah dipanggil pengusaha 2 kali secara patut dan tertulis",
+      "Berhak atas uang penggantian hak Pasal 40 ayat (4) dan uang pisah"
+    ]
+  },
+  {
+    "id": "GQA-20",
+    "category": "cross_reference",
+    "question": "Bagaimana perhitungan hak pekerja yang di-PHK karena memasuki usia pensiun berdasarkan PP 35 Tahun 2021?",
+    "norm_cluster_ids": ["phk_pesangon"],
+    "required_active_clause_ids": ["PP-35-2021-Ps56", "PP-35-2021-Ps40"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Pekerja yang di-PHK karena memasuki usia pensiun berhak atas uang pesangon 1,75 kali Pasal 40 ayat (2) (maksimal 9 bulan x 1,75 untuk masa kerja >= 8 tahun), uang penghargaan masa kerja 1 kali Pasal 40 ayat (3), dan uang penggantian hak sesuai Pasal 40 ayat (4).",
+    "key_facts": [
+      "Uang pesangon sebesar 1,75 kali ketentuan Pasal 40 ayat (2)",
+      "Uang penghargaan masa kerja 1 kali ketentuan Pasal 40 ayat (3)",
+      "Uang penggantian hak sesuai ketentuan Pasal 40 ayat (4)"
+    ]
+  },
+  {
+    "id": "GQA-21",
+    "category": "cross_reference",
+    "question": "Siapa yang wajib menetapkan UMP setiap tahun dan bagaimana formula penyesuaian nilainya menurut PP 51 Tahun 2023?",
+    "norm_cluster_ids": ["pengupahan"],
+    "required_active_clause_ids": ["PP-51-2023-Ps27", "PP-51-2023-Ps26"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Gubernur wajib menetapkan UMP setiap tahun dengan penyesuaian nilai menggunakan formula UM(t+1) = UM(t) + Nilai Penyesuaian, di mana nilai penyesuaian mempertimbangkan inflasi dan pertumbuhan ekonomi dikalikan simbol indeks tertentu pada rentang 0,10 sampai 0,30.",
+    "key_facts": [
+      "Gubernur wajib menetapkan UMP setiap tahun",
+      "Formula mempertimbangkan inflasi, pertumbuhan ekonomi, dan indeks tertentu (alfa)",
+      "Rentang nilai simbol indeks tertentu antara 0,10 sampai dengan 0,30"
+    ]
+  },
+  {
+    "id": "GQA-22",
+    "category": "cross_reference",
+    "question": "Bagaimana aturan upah minimum bagi pekerja di bawah 1 tahun dan kewajiban struktur dan skala upah bagi pekerja 1 tahun atau lebih?",
+    "norm_cluster_ids": ["pengupahan"],
+    "required_active_clause_ids": ["PP-51-2023-Ps24", "PP-36-2021-Ps21"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Upah minimum berlaku bagi pekerja dengan masa kerja kurang dari 1 tahun (dapat lebih tinggi jika memiliki kualifikasi tertentu), sedangkan pekerja dengan masa kerja 1 tahun atau lebih berpedoman pada struktur dan skala upah yang wajib disusun, diterapkan, dan diberitahukan secara perorangan oleh pengusaha.",
+    "key_facts": [
+      "Upah minimum berlaku untuk masa kerja kurang dari 1 tahun (dapat lebih tinggi untuk kualifikasi tertentu)",
+      "Masa kerja 1 tahun atau lebih berpedoman pada struktur dan skala upah",
+      "Struktur dan skala upah wajib diberitahukan kepada seluruh pekerja secara perorangan"
+    ]
+  },
+  {
+    "id": "GQA-23",
+    "category": "cross_reference",
+    "question": "Apa saja bentuk penetapan upah berdasarkan satuan waktu dan untuk pekerja seperti apa upah per jam boleh digunakan?",
+    "norm_cluster_ids": ["pengupahan"],
+    "required_active_clause_ids": ["PP-36-2021-Ps15", "PP-36-2021-Ps16"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Upah berdasarkan satuan waktu ditetapkan secara per jam, harian, atau bulanan. Penetapan upah per jam hanya dapat diperuntukkan bagi pekerja/buruh yang bekerja secara paruh waktu (kurang dari 7 jam sehari dan kurang dari 35 jam seminggu).",
+    "key_facts": [
+      "Upah satuan waktu ditetapkan per jam, harian, atau bulanan",
+      "Upah per jam hanya untuk pekerja paruh waktu",
+      "Kesepakatan upah per jam tidak boleh lebih rendah dari formula upah per jam"
+    ]
+  },
+  {
+    "id": "GQA-24",
+    "category": "cross_reference",
+    "question": "Siapa yang menetapkan pegawai pengawas ketenagakerjaan dan apa kewajiban mereka terkait kerahasiaan saat bertugas?",
+    "norm_cluster_ids": ["pembinaan_pengawasan_sanksi"],
+    "required_active_clause_ids": ["UU-13-2003-Ps177", "UU-13-2003-Ps181"],
+    "supporting_clause_ids": ["UU-13-2003-Ps176"],
+    "outdated_trap_clause_ids": [],
+    "reference_answer": "Pegawai pengawas ketenagakerjaan ditetapkan oleh Menteri atau pejabat yang ditunjuk. Dalam melaksanakan tugasnya, mereka wajib merahasiakan segala sesuatu yang menurut sifatnya patut dirahasiakan dan tidak menyalahgunakan kewenangannya.",
+    "key_facts": [
+      "Ditetapkan oleh Menteri atau pejabat yang ditunjuk",
+      "Wajib merahasiakan hal yang menurut sifatnya patut dirahasiakan",
+      "Wajib tidak menyalahgunakan kewenangannya"
+    ]
+  },
+  {
+    "id": "GQA-25",
+    "category": "amendment_trap",
+    "question": "Apakah UU Cipta Kerja membuat jangka waktu PKWT bisa dibuat tanpa batas maksimal selama disepakati di kontrak kerja?",
+    "norm_cluster_ids": ["pkwt"],
+    "required_active_clause_ids": ["MK-168-2023-Ps56"],
+    "supporting_clause_ids": ["PP-35-2021-Ps8"],
+    "outdated_trap_clause_ids": ["UU-6-2023-Ps81-Ps56", "UU-13-2003-Ps56"],
+    "reference_answer": "Tidak. Meskipun UU 6/2023 Pasal 56 ayat (3) sempat menyatakan jangka waktu ditentukan berdasarkan perjanjian kerja, Putusan MK No. 168/PUU-XXI/2023 menegaskan bahwa jangka waktu selesainya suatu pekerjaan tertentu dibuat tidak melebihi paling lama 5 tahun, termasuk jika terdapat perpanjangan.",
+    "key_facts": [
+      "Jangka waktu PKWT dibatasi paling lama 5 tahun termasuk jika ada perpanjangan",
+      "Putusan MK 168/2023 memaknai ulang Pasal 56 ayat (3) UU 6/2023",
+      "Tidak boleh bebas tanpa batas meski tertulis di perjanjian kerja"
+    ]
+  },
+  {
+    "id": "GQA-26",
+    "category": "amendment_trap",
+    "question": "Bagaimana aturan terbaru mengenai bahasa dan bentuk tertulis PKWT pasca-Putusan MK 168/PUU-XXI/2023?",
+    "norm_cluster_ids": ["pkwt"],
+    "required_active_clause_ids": ["MK-168-2023-Ps57"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": ["UU-6-2023-Ps81-Ps57", "UU-13-2003-Ps57"],
+    "reference_answer": "Berdasarkan Putusan MK No. 168/PUU-XXI/2023, Pasal 57 ayat (1) dimaknai bahwa perjanjian kerja waktu tertentu harus dibuat secara tertulis dengan menggunakan bahasa Indonesia dan huruf latin.",
+    "key_facts": [
+      "PKWT harus dibuat secara tertulis",
+      "Wajib menggunakan bahasa Indonesia dan huruf latin",
+      "Rumusan aktif merujuk pada Putusan MK 168/2023 Poin 5"
+    ]
+  },
+  {
+    "id": "GQA-27",
+    "category": "amendment_trap",
+    "question": "Siapa yang berwenang menetapkan sebagian pelaksanaan pekerjaan yang dapat diserahkan melalui alih daya (outsourcing) setelah Putusan MK 168/2023?",
+    "norm_cluster_ids": ["alih_daya"],
+    "required_active_clause_ids": ["MK-168-2023-Ps64"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": ["UU-13-2003-Ps64", "UU-13-2003-Ps65", "UU-6-2023-Ps81-Ps64"],
+    "reference_answer": "Pasca-Putusan MK No. 168/PUU-XXI/2023, frasa 'Pemerintah' pada Pasal 64 ayat (2) UU 6/2023 dinyatakan inkonstitusional bersyarat dan dimaknai bahwa Menteri yang menetapkan sebagian pelaksanaan pekerjaan sesuai dengan jenis dan bidang pekerjaan alih daya yang diperjanjikan dalam perjanjian tertulis alih daya. Pasal 65 UU 13/2003 sendiri telah dihapus oleh UU 6/2023.",
+    "key_facts": [
+      "Menteri menetapkan jenis dan bidang pekerjaan alih daya dalam perjanjian tertulis",
+      "Mengubah frasa Pemerintah pada Pasal 64 ayat (2) UU 6/2023",
+      "Pasal 65 UU 13/2003 telah dihapus oleh UU 6/2023"
+    ]
+  },
+  {
+    "id": "GQA-28",
+    "category": "amendment_trap",
+    "question": "Apakah UU 6/2023 menghapus hak istirahat mingguan 2 hari bagi pekerja dengan pola 5 hari kerja?",
+    "norm_cluster_ids": ["waktu_kerja_istirahat"],
+    "required_active_clause_ids": ["MK-168-2023-Ps79-Ayat2b"],
+    "supporting_clause_ids": ["PP-35-2021-Ps22"],
+    "outdated_trap_clause_ids": ["UU-6-2023-Ps81-Ps79", "UU-13-2003-Ps79"],
+    "reference_answer": "Tidak lagi. Meskipun Pasal 79 ayat (2) huruf b UU 6/2023 hanya menulis 1 hari untuk 6 hari kerja, Putusan MK No. 168/PUU-XXI/2023 memaknainya agar tetap mencakup 'atau 2 (dua) hari untuk 5 (lima) hari kerja dalam 1 (satu) minggu'.",
+    "key_facts": [
+      "Putusan MK 168/2023 mengembalikan frasa 2 hari untuk 5 hari kerja dalam 1 minggu",
+      "Istirahat mingguan 1 hari berlaku untuk 6 hari kerja dalam 1 minggu"
+    ]
+  },
+  {
+    "id": "GQA-29",
+    "category": "amendment_trap",
+    "question": "Apakah perusahaan tertentu masih hanya bersifat opsional ('dapat') dalam memberikan istirahat panjang menurut Pasal 79 ayat (5)?",
+    "norm_cluster_ids": ["waktu_kerja_istirahat"],
+    "required_active_clause_ids": ["MK-168-2023-Ps79-Ayat5"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": ["UU-6-2023-Ps81-Ps79"],
+    "reference_answer": "Tidak. Putusan MK No. 168/PUU-XXI/2023 Poin 8 menyatakan kata 'dapat' dalam Pasal 79 ayat (5) UU 6/2023 bertentangan dengan UUD 1945 dan tidak memiliki kekuatan hukum mengikat, sehingga pemberian istirahat panjang di perusahaan tertentu tidak lagi bersifat fakultatif.",
+    "key_facts": [
+      "Kata 'dapat' dalam Pasal 79 ayat (5) UU 6/2023 dibatalkan oleh MK 168/2023",
+      "Ketentuan tersebut tidak lagi memiliki kekuatan hukum mengikat sepanjang memuat kata 'dapat'"
+    ]
+  },
+  {
+    "id": "GQA-30",
+    "category": "amendment_trap",
+    "question": "Apakah upah minimum sektoral masih dihapus setelah Putusan MK No. 168/PUU-XXI/2023?",
+    "norm_cluster_ids": ["pengupahan"],
+    "required_active_clause_ids": ["MK-168-2023-Ps88C"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": ["UU-6-2023-Ps81-Ps88C", "UU-13-2003-Ps89"],
+    "reference_answer": "Tidak. Putusan MK No. 168/PUU-XXI/2023 Poin 12 memaknai Pasal 88C UU 6/2023 bahwa Gubernur wajib menetapkan upah minimum sektoral pada wilayah provinsi dan dapat menetapkan untuk kabupaten/kota. Pasal 89 UU 13/2003 sendiri telah dicabut.",
+    "key_facts": [
+      "Gubernur wajib menetapkan upah minimum sektoral pada wilayah provinsi",
+      "Gubernur dapat menetapkan upah minimum sektoral untuk kabupaten/kota",
+      "Pasal 89 UU 13/2003 sudah dicabut dan digantikan kerangka baru UU 6/2023 jo. MK 168/2023"
+    ]
+  },
+  {
+    "id": "GQA-31",
+    "category": "amendment_trap",
+    "question": "Apa makna frasa 'indeks tertentu' dalam formula penghitungan upah minimum menurut Putusan MK 168/2023?",
+    "norm_cluster_ids": ["pengupahan"],
+    "required_active_clause_ids": ["MK-168-2023-Ps88D"],
+    "supporting_clause_ids": ["PP-51-2023-Ps26"],
+    "outdated_trap_clause_ids": ["UU-6-2023-Ps81-Ps88D"],
+    "reference_answer": "Putusan MK No. 168/PUU-XXI/2023 Poin 13 memaknai 'indeks tertentu' sebagai variabel yang mewakili kontribusi tenaga kerja terhadap pertumbuhan ekonomi provinsi atau kabupaten/kota dengan memperhatikan kepentingan perusahaan dan pekerja/buruh serta prinsip proporsionalitas untuk memenuhi kebutuhan hidup layak (KHL).",
+    "key_facts": [
+      "Mewakili kontribusi tenaga kerja terhadap pertumbuhan ekonomi daerah",
+      "Memperhatikan kepentingan perusahaan dan pekerja/buruh",
+      "Berdasarkan prinsip proporsionalitas untuk memenuhi kebutuhan hidup layak (KHL)"
+    ]
+  },
+  {
+    "id": "GQA-32",
+    "category": "amendment_trap",
+    "question": "Bagaimana urutan prioritas pembayaran hak lainnya pekerja (di luar upah) saat perusahaan dinyatakan pailit pasca-Putusan MK 168/2023?",
+    "norm_cluster_ids": ["pengupahan"],
+    "required_active_clause_ids": ["MK-168-2023-Ps95"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": ["UU-6-2023-Ps81-Ps95"],
+    "reference_answer": "Putusan MK No. 168/PUU-XXI/2023 Poin 17 menegaskan Pasal 95 ayat (3) bahwa hak lainnya dari pekerja/buruh didahulukan pembayarannya atas semua kreditur termasuk kreditur preferen, kecuali para kreditur pemegang hak jaminan kebendaan.",
+    "key_facts": [
+      "Didahulukan atas semua kreditur termasuk kreditur preferen",
+      "Tetap dikecualikan bagi kreditur pemegang hak jaminan kebendaan",
+      "Putusan MK 168/2023 memperjelas frasa termasuk kreditur preferen"
+    ]
+  },
+  {
+    "id": "GQA-33",
+    "category": "amendment_trap",
+    "question": "Jika pekerja menolak PHK dan perundingan bipartit tidak mencapai kesepakatan, apakah pengusaha boleh langsung mem-PHK sebelum ada putusan inkrah?",
+    "norm_cluster_ids": ["phk_pesangon"],
+    "required_active_clause_ids": ["MK-168-2023-Ps151-Ayat3", "MK-168-2023-Ps151-Ayat4"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": ["UU-6-2023-Ps81-Ps151", "UU-13-2003-Ps151"],
+    "reference_answer": "Tidak. Putusan MK No. 168/PUU-XXI/2023 Poin 19 dan 20 menegaskan bahwa perundingan bipartit wajib dilakukan secara musyawarah untuk mufakat, dan jika gagal maka PHK hanya dapat dilakukan setelah memperoleh penetapan dari lembaga penyelesaian PPHI yang putusannya telah berkekuatan hukum tetap.",
+    "key_facts": [
+      "Perundingan bipartit wajib dilakukan secara musyawarah untuk mufakat",
+      "Jika gagal, PHK hanya sah setelah penetapan PPHI yang berkekuatan hukum tetap"
+    ]
+  },
+  {
+    "id": "GQA-34",
+    "category": "amendment_trap",
+    "question": "Apakah tabel uang pesangon pada Pasal 156 ayat (2) bersifat batas maksimal atau batas minimal setelah Putusan MK 168/2023?",
+    "norm_cluster_ids": ["phk_pesangon"],
+    "required_active_clause_ids": ["MK-168-2023-Ps156"],
+    "supporting_clause_ids": ["PP-35-2021-Ps40"],
+    "outdated_trap_clause_ids": ["UU-6-2023-Ps81-Ps156", "UU-13-2003-Ps156"],
+    "reference_answer": "Bersifat batas minimal. Putusan MK No. 168/PUU-XXI/2023 Poin 22 memaknai frasa 'diberikan dengan ketentuan sebagai berikut' pada Pasal 156 ayat (2) UU 6/2023 menjadi 'paling sedikit', sehingga pengusaha dapat memberikan lebih tetapi tidak boleh kurang.",
+    "key_facts": [
+      "Frasa diubah menjadi 'paling sedikit' (batas minimal)",
+      "Memulihkan sifat minimal uang pesangon sebagaimana prinsip perlindungan pekerja"
+    ]
+  },
+  {
+    "id": "GQA-35",
+    "category": "amendment_trap",
+    "question": "Sampai kapan pengusaha dan pekerja wajib tetap menjalankan kewajibannya (termasuk membayar upah) selama sengketa PHK berlangsung?",
+    "norm_cluster_ids": ["phk_pesangon"],
+    "required_active_clause_ids": ["MK-168-2023-Ps157A"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": ["UU-6-2023-Ps81-Ps157A", "UU-13-2003-Ps155"],
+    "reference_answer": "Berdasarkan Putusan MK No. 168/PUU-XXI/2023 Poin 21, kewajiban tetap dilaksanakan sampai berakhirnya proses penyelesaian perselisihan hubungan industrial yang berkekuatan hukum tetap sesuai ketentuan UU PPHI (bukan sekadar 'sesuai tingkatannya'). Pasal 155 UU 13/2003 sendiri telah dicabut.",
+    "key_facts": [
+      "Berlangsung sampai proses penyelesaian PPHI berkekuatan hukum tetap",
+      "Mengubah frasa 'sesuai tingkatannya' pada Pasal 157A ayat (3) UU 6/2023",
+      "Pasal 155 UU 13/2003 sudah dicabut oleh UU 6/2023"
+    ]
+  },
+  {
+    "id": "GQA-36",
+    "category": "amendment_trap",
+    "question": "Apakah penyesuaian upah minimum masih menggunakan formula batas atas dan batas bawah 50% seperti PP 36 Tahun 2021?",
+    "norm_cluster_ids": ["pengupahan"],
+    "required_active_clause_ids": ["PP-51-2023-Ps26"],
+    "supporting_clause_ids": [],
+    "outdated_trap_clause_ids": ["PP-36-2021-Ps26"],
+    "reference_answer": "Tidak. PP 51/2023 Pasal 26 mengganti formula batas atas dan batas bawah pada PP 36/2021 Pasal 26 dengan formula baru: UM(t+1) = UM(t) + Nilai Penyesuaian, di mana Nilai Penyesuaian = (Inflasi + (PE x indeks tertentu)) x UM(t) dengan rentang indeks tertentu 0,10 sampai dengan 0,30.",
+    "key_facts": [
+      "PP 51/2023 Pasal 26 mengubah PP 36/2021 Pasal 26",
+      "Tidak lagi menggunakan batas atas dan batas bawah 50%",
+      "Menggunakan inflasi + (pertumbuhan ekonomi x alfa) dengan rentang alfa 0,10 sampai 0,30"
+    ]
+  }
+]

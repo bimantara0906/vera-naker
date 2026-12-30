@@ -70,3 +70,35 @@ def test_node_word_count_ceiling() -> None:
         if len(n.text_body.split()) > 800
     ]
     assert oversized == []
+
+
+def test_extraction_quality_and_no_spurious_nodes() -> None:
+    nodes, index = _load_corpus()
+
+    for cid in (
+        "PP-35-2021-Ps6",
+        "PP-35-2021-Ps14",
+        "PP-35-2021-Ps16",
+        "PP-35-2021-Ps34",
+        "PP-35-2021-Ps39",
+    ):
+        assert cid in index
+        assert len(index[cid].text_body.split()) >= 20, f"{cid} body appears truncated"
+    assert "Besaran uang kompensasi" in index["PP-35-2021-Ps16"].text_body
+
+    assert "UU-6-2023-Ps81-Ps61A" in index
+    assert index["UU-6-2023-Ps81-Ps61A"].norm_cluster_id == "pkwt"
+
+    for spurious in (
+        "UU-6-2023-Ps81-Ps18",
+        "UU-6-2023-Ps81-Ps81",
+        "UU-6-2023-Ps81-Ps82",
+        "UU-6-2023-Ps81-Ps614",
+    ):
+        assert spurious not in index
+
+    assert index["UU-13-2003-Ps81"].status == "aktif"
+    assert index["UU-13-2003-Ps82"].status == "aktif"
+
+    header_only = [n.clause_id for n in nodes if len(n.text_body.split()) < 6]
+    assert header_only == []

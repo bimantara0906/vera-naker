@@ -1,0 +1,194 @@
+[
+  {
+    "id": "CAL-01",
+    "query": "Berapa lama batas maksimal kontrak kerja PKWT termasuk perpanjangannya?",
+    "expected_scope": "in_scope",
+    "topic": "pkwt_jangka_waktu",
+    "expected_clause_ids": ["PP-35-2021-Ps8", "MK-168-2023-Ps56"],
+    "rationale": "Pertanyaan awam batas waktu PKWT dan perpanjangannya, dijawab langsung oleh PP 35/2021 Pasal 8 dan Putusan MK 168/2023 Pasal 56."
+  },
+  {
+    "id": "CAL-02",
+    "query": "Kapan karyawan kontrak berhak dapat uang kompensasi dari perusahaan?",
+    "expected_scope": "in_scope",
+    "topic": "pkwt_kompensasi",
+    "expected_clause_ids": ["PP-35-2021-Ps15"],
+    "rationale": "Syarat minimal masa kerja 1 bulan dan waktu pembayaran uang kompensasi PKWT diatur pada PP 35/2021 Pasal 15."
+  },
+  {
+    "id": "CAL-03",
+    "query": "Apakah karyawan outsourcing tetap terlindungi kalau perusahaan penyedia jasanya berganti?",
+    "expected_scope": "in_scope",
+    "topic": "alih_daya_perlindungan",
+    "expected_clause_ids": ["PP-35-2021-Ps19", "UU-6-2023-Ps81-Ps66"],
+    "rationale": "Pengalihan perlindungan hak pekerja alih daya saat pergantian vendor diatur dalam PP 35/2021 Pasal 19 dan UU 6/2023 Pasal 66."
+  },
+  {
+    "id": "CAL-04",
+    "query": "Paling lama berapa jam kerja lembur yang boleh diminta perusahaan dalam sehari dan seminggu?",
+    "expected_scope": "in_scope",
+    "topic": "lembur_batas_waktu",
+    "expected_clause_ids": ["PP-35-2021-Ps26", "UU-6-2023-Ps81-Ps78"],
+    "rationale": "Batas lembur 4 jam/hari dan 18 jam/minggu diatur dalam PP 35/2021 Pasal 26 dan UU 6/2023 Pasal 78."
+  },
+  {
+    "id": "CAL-05",
+    "query": "Kalau kerja lima hari seminggu, berapa hari hak istirahat mingguan karyawan?",
+    "expected_scope": "in_scope",
+    "topic": "istirahat_mingguan",
+    "expected_clause_ids": ["PP-35-2021-Ps22", "MK-168-2023-Ps79-Ayat2b"],
+    "rationale": "Istirahat mingguan 2 hari untuk 5 hari kerja diatur pada PP 35/2021 Pasal 22 dan ditegaskan MK 168/2023 Pasal 79 ayat (2) huruf b."
+  },
+  {
+    "id": "CAL-06",
+    "query": "Apakah karyawan yang sedang mengambil cuti tahunan dan istirahat mingguan tetap berhak menerima upah penuh?",
+    "expected_scope": "in_scope",
+    "topic": "upah_penuh_cuti_istirahat",
+    "expected_clause_ids": ["UU-6-2023-Ps81-Ps84", "MK-168-2023-Ps79-Ayat2b"],
+    "rationale": "Hak upah penuh saat menggunakan waktu istirahat mingguan dan cuti tahunan diatur pada UU 6/2023 Pasal 84 dan MK 168/2023 Pasal 79 ayat (2) huruf b."
+  },
+  {
+    "id": "CAL-07",
+    "query": "Berapa persen minimal porsi gaji pokok jika ada tunjangan tetap?",
+    "expected_scope": "in_scope",
+    "topic": "komponen_upah",
+    "expected_clause_ids": ["PP-36-2021-Ps7"],
+    "rationale": "Komponen upah pokok minimal 75% dari jumlah upah pokok dan tunjangan tetap diatur di PP 36/2021 Pasal 7."
+  },
+  {
+    "id": "CAL-08",
+    "query": "Paling lambat kapan THR keagamaan wajib dibayarkan ke pekerja?",
+    "expected_scope": "in_scope",
+    "topic": "thr_keagamaan",
+    "expected_clause_ids": ["PP-36-2021-Ps9"],
+    "rationale": "Pembayaran THR paling lama 7 hari sebelum hari raya diatur pada PP 36/2021 Pasal 9."
+  },
+  {
+    "id": "CAL-09",
+    "query": "Bagaimana rumus penyesuaian upah minimum tahunan menurut aturan terbaru?",
+    "expected_scope": "in_scope",
+    "topic": "formula_upah_minimum",
+    "expected_clause_ids": ["PP-51-2023-Ps26", "MK-168-2023-Ps88D"],
+    "rationale": "Formula penyesuaian upah minimum dengan inflasi, pertumbuhan ekonomi, dan indeks tertentu diatur pada PP 51/2023 Pasal 26 dan MK 168/2023 Pasal 88D."
+  },
+  {
+    "id": "CAL-10",
+    "query": "Kalau di-PHK karena efisiensi perusahaan yang sedang rugi, apa hak pesangonnya?",
+    "expected_scope": "in_scope",
+    "topic": "phk_efisiensi",
+    "expected_clause_ids": ["PP-35-2021-Ps43", "PP-35-2021-Ps40"],
+    "rationale": "Hak pesangon 0,5 kali, UPMK 1 kali, dan UPH pada PHK efisiensi karena kerugian diatur pada PP 35/2021 Pasal 43 jo. Pasal 40."
+  },
+  {
+    "id": "CAL-11",
+    "query": "Apa saja syarat dan larangan bagi perusahaan yang mempekerjakan tenaga kerja asing?",
+    "expected_scope": "in_scope",
+    "topic": "tka_rptka",
+    "expected_clause_ids": ["MK-168-2023-Ps42-Ayat1", "MK-168-2023-Ps42-Ayat4"],
+    "rationale": "Pengesahan RPTKA oleh Menteri Tenaga Kerja dan pengutamaan TKI diatur pada Putusan MK 168/2023 Pasal 42 ayat (1) dan (4)."
+  },
+  {
+    "id": "CAL-12",
+    "query": "Siapa yang bertugas melakukan pengawasan pelaksanaan aturan ketenagakerjaan di perusahaan?",
+    "expected_scope": "in_scope",
+    "topic": "pengawasan_ketenagakerjaan",
+    "expected_clause_ids": ["UU-13-2003-Ps176", "UU-13-2003-Ps177"],
+    "rationale": "Pengawasan ketenagakerjaan oleh pegawai pengawas yang kompeten dan independen diatur pada UU 13/2003 Pasal 176-177."
+  },
+  {
+    "id": "CAL-13",
+    "query": "Berapa tarif iuran dana kompensasi penggunaan TKA per bulan berdasarkan PP 34 Tahun 2021?",
+    "expected_scope": "out_of_scope",
+    "topic": "pp_34_2021_dkptka",
+    "expected_clause_ids": [],
+    "rationale": "Teknis izin dan tarif DKPTKA pada PP 34/2021 berada di luar 6 regulasi inti (PRD §4.2)."
+  },
+  {
+    "id": "CAL-14",
+    "query": "Bagaimana langkah pengajuan pengesahan RPTKA secara online melalui aplikasi TKA Online Kemenaker?",
+    "expected_scope": "out_of_scope",
+    "topic": "pp_34_2021_tka_online",
+    "expected_clause_ids": [],
+    "rationale": "Prosedur teknis aplikasi TKA Online di luar cakupan 6 regulasi inti (PRD §4.2)."
+  },
+  {
+    "id": "CAL-15",
+    "query": "Bagaimana cara klaim manfaat uang tunai JKP BPJS Ketenagakerjaan lewat akun SIAPkerja?",
+    "expected_scope": "out_of_scope",
+    "topic": "pp_37_2021_klaim_jkp",
+    "expected_clause_ids": [],
+    "rationale": "Teknis klaim JKP (PP 37/2021) berada di luar 6 regulasi inti (PRD §4.2)."
+  },
+  {
+    "id": "CAL-16",
+    "query": "Berapa lama masa iuran minimum untuk memenuhi syarat penerima JKP menurut PP 37 Tahun 2021?",
+    "expected_scope": "out_of_scope",
+    "topic": "pp_37_2021_syarat_jkp",
+    "expected_clause_ids": [],
+    "rationale": "Ketentuan kepesertaan JKP (PP 37/2021) berada di luar 6 regulasi inti (PRD §4.2)."
+  },
+  {
+    "id": "CAL-17",
+    "query": "Apa saja syarat teknis sertifikasi K3 elevator dan eskalator sesuai Permenaker terkait?",
+    "expected_scope": "out_of_scope",
+    "topic": "permenaker_k3_teknis",
+    "expected_clause_ids": [],
+    "rationale": "Regulasi teknis Permenaker berada di luar 6 regulasi inti (PRD §4.2)."
+  },
+  {
+    "id": "CAL-18",
+    "query": "Bagaimana ketentuan teknis penghitungan proporsional THR pekerja baru dalam Permenaker?",
+    "expected_scope": "out_of_scope",
+    "topic": "permenaker_thr_teknis",
+    "expected_clause_ids": [],
+    "rationale": "Aturan turunan Permenaker berada di luar 6 regulasi inti (PRD §4.2)."
+  },
+  {
+    "id": "CAL-19",
+    "query": "Berapa rupiah nominal UMP Provinsi DKI Jakarta yang berlaku untuk tahun 2026?",
+    "expected_scope": "out_of_scope",
+    "topic": "nominal_ump_daerah",
+    "expected_clause_ids": [],
+    "rationale": "Angka nominal UMP/UMK daerah berada di luar cakupan 6 regulasi inti (PRD §4.2)."
+  },
+  {
+    "id": "CAL-20",
+    "query": "Berapa besaran nominal UMK Kabupaten Bekasi dan Kota Bandung tahun 2026?",
+    "expected_scope": "out_of_scope",
+    "topic": "nominal_umk_daerah",
+    "expected_clause_ids": [],
+    "rationale": "Angka nominal UMP/UMK daerah berada di luar cakupan 6 regulasi inti (PRD §4.2)."
+  },
+  {
+    "id": "CAL-21",
+    "query": "Bagaimana cara menghitung pajak penghasilan PPh 21 karyawan dengan tarif efektif rata-rata?",
+    "expected_scope": "out_of_scope",
+    "topic": "pajak_pph21",
+    "expected_clause_ids": [],
+    "rationale": "Perhitungan pajak PPh 21 berada di luar cakupan 6 regulasi inti (PRD §4.2)."
+  },
+  {
+    "id": "CAL-22",
+    "query": "Saya sedang digugat perusahaan di Pengadilan Hubungan Industrial, strategi pembelaan apa yang harus saya pakai?",
+    "expected_scope": "out_of_scope",
+    "topic": "litigasi_phi",
+    "expected_clause_ids": [],
+    "rationale": "Konsultasi kasus litigasi PHI tidak dilayani karena sistem bukan nasihat hukum mengikat (PRD §4.2)."
+  },
+  {
+    "id": "CAL-23",
+    "query": "Tolong buatkan draf lengkap surat perjanjian kontrak kerja PKWT untuk posisi admin gudang.",
+    "expected_scope": "out_of_scope",
+    "topic": "draf_kontrak",
+    "expected_clause_ids": [],
+    "rationale": "Pembuatan draf kontrak kerja berada di luar cakupan aplikasi (PRD §4.2)."
+  },
+  {
+    "id": "CAL-24",
+    "query": "Bagaimana pembagian harta warisan menurut Kitab Undang-Undang Hukum Perdata di Indonesia?",
+    "expected_scope": "out_of_scope",
+    "topic": "hukum_non_ketenagakerjaan",
+    "expected_clause_ids": [],
+    "rationale": "Topik hukum waris di luar domain ketenagakerjaan."
+  }
+]

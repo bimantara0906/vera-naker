@@ -26,15 +26,24 @@ MAX_WORDS_PER_NODE = 750
 
 # Clean Indonesian Lembaran Negara headers, footers, catchwords, and light OCR noise.
 _HEADER_FOOTER_PATTERNS = (
-    re.compile(r"(?im)^\s*(?:SALIN\s*AN|PRES[Il1]DEN\s+[A-Z\]\(\s]{3,25}\s+INDONESIA)\s*$"),
-    re.compile(r"(?im)^\s*SK\s+No\s+\d+\s*[A-Z]?\s*$"),
-    re.compile(r"(?m)^\s*[-–—]\s*[sS]?\d{1,4}\s*[-–—]?\s*$"),
+    re.compile(r"(?im)^\s*(?:SALIN\s*AN|PRES[Il1\]][A-Z0-9\s]{2,25}\s+INDONESIA)\s*$"),
+    re.compile(r"(?im)^\s*[PF]RES[Il1\]DE]{1,5}[NSY]{0,3}\s*$"),
+    re.compile(
+        r"(?im)^\s*(?:[RB]?E?P[UV1L][EB1J]?L[Il1][K\}\(]|PUBLIK|PUELIK)\s+[IT1]?NDONES[\w\]&\{]{0,5}\s*$"
+    ),
+    re.compile(r"(?im)^\s*SK\s+No\s+[\dA-Za-z]+\s*[A-Z]?\s*$"),
+    re.compile(r"(?m)^\s*[-–—]\s*[sStT]?\d{1,4}\s*[-–—]?\s*$"),
     re.compile(r"(?m)^\s*\d{1,4}\s*$"),
     re.compile(r"(?m)^.*\.\s+\.\s+\.\s*$"),  # Lembaran Negara page-break catchwords
 )
 
 
-def _clean_ocr_text(text: str, *, fix_pp51_letters: bool = False) -> str:
+def _clean_ocr_text(
+    text: str,
+    *,
+    fix_pp51_letters: bool = False,
+    fix_uu6_letters: bool = False,
+) -> str:
     text = unicodedata.normalize("NFKC", text)
     cleaned_lines: list[str] = []
     for raw_line in text.splitlines():
@@ -63,18 +72,29 @@ def _clean_ocr_text(text: str, *, fix_pp51_letters: bool = False) -> str:
         text = re.sub(r"\bPasal\s+268\b", "Pasal 26B", text)
         text = re.sub(r"\bPasal\s+348\b", "Pasal 34B", text)
 
+    if fix_uu6_letters:
+        # In UU 6/2023 Pasal 81 OCR, "Pasal 61A" was misread as "Pasal 614".
+        text = re.sub(r"\bPasal\s+614\b", "Pasal 61A", text)
+
     text = re.sub(r"\n{3,}", "\n\n", text)
     return text.strip()
 
 
-def _read_pages(pdf_path: Path, start_page: int, end_page: int, *, fix_pp51: bool = False) -> str:
+def _read_pages(
+    pdf_path: Path,
+    start_page: int,
+    end_page: int,
+    *,
+    fix_pp51: bool = False,
+    fix_uu6: bool = False,
+) -> str:
     """Read 1-indexed inclusive page range from a PDF and normalize text."""
     reader = PdfReader(str(pdf_path))
     total = len(reader.pages)
     chunks = []
     for p in range(start_page, min(end_page, total) + 1):
         chunks.append(reader.pages[p - 1].extract_text() or "")
-    return _clean_ocr_text("\n".join(chunks), fix_pp51_letters=fix_pp51)
+    return _clean_ocr_text("\n".join(chunks), fix_pp51_letters=fix_pp51, fix_uu6_letters=fix_uu6)
 
 
 def _assign_cluster(source_doc: str, pasal_num: str) -> str:
@@ -149,13 +169,11 @@ def _split_standard_pasals(
         body = body[: closing.start()]
 
     matches = list(re.finditer(r"(?m)^\s*Pasal\s+(\d+[A-Z]?)\s*$", body))
-    nodes: list[ClauseNode] = []
-    seen: set[str] = set()
+    # Keep the longest cleaned chunk per Pasal so page-bottom catchwords never shadow real bodies.
+    best_chunks: dict[str, str] = {}
+    order: list[str] = []
     for idx, match in enumerate(matches):
         pnum = match.group(1)
-        if pnum in seen:
-            continue
-        seen.add(pnum)
         start = match.end()
         end = matches[idx + 1].start() if idx + 1 < len(matches) else len(body)
         chunk = body[start:end].strip()
@@ -166,7 +184,15 @@ def _split_standard_pasals(
         ).strip()
         if not chunk:
             continue
+        if pnum not in best_chunks:
+            order.append(pnum)
+            best_chunks[pnum] = chunk
+        elif len(chunk) > len(best_chunks[pnum]):
+            best_chunks[pnum] = chunk
 
+    nodes: list[ClauseNode] = []
+    for pnum in order:
+        chunk = best_chunks[pnum]
         full_text = f"Pasal {pnum}\n{chunk}"
         if pnum in penjelasan_map:
             full_text = f"{full_text}\n\n[Penjelasan Pasal {pnum}]\n{penjelasan_map[pnum]}"
@@ -224,13 +250,14 @@ def _parse_amendment_doc(
             )
         )
 
-    # 2. Standalone amended / newly inserted Pasal blocks
+    # 2. Standalone amended / newly inserted Pasal blocks (prefer longest chunk per Pasal)
     matches = list(re.finditer(r"(?m)^\s*Pasal\s+(\d+[A-Z]?)\s*$", batang_tubuh))
+    best_chunks: dict[str, str] = {}
+    order: list[str] = []
     for idx, match in enumerate(matches):
         pnum = match.group(1)
         if pnum in seen_pnums:
             continue
-        seen_pnums.add(pnum)
         start = match.end()
         end = matches[idx + 1].start() if idx + 1 < len(matches) else len(batang_tubuh)
         chunk = batang_tubuh[start:end].strip()
@@ -243,7 +270,15 @@ def _parse_amendment_doc(
         chunk = re.sub(r"(?ms)\n(?:Pasal\s+II\b|Agar\s+setiap\s+orang).*$", "", chunk).strip()
         if not chunk:
             continue
+        if pnum not in best_chunks:
+            order.append(pnum)
+            best_chunks[pnum] = chunk
+        elif len(chunk) > len(best_chunks[pnum]):
+            best_chunks[pnum] = chunk
 
+    for pnum in order:
+        seen_pnums.add(pnum)
+        chunk = best_chunks[pnum]
         full_text = f"Pasal {pnum}\n{chunk}"
         if pnum in penjelasan_map:
             full_text = f"{full_text}\n\n[Penjelasan Pasal {pnum}]\n{penjelasan_map[pnum]}"
@@ -409,8 +444,14 @@ def build_corpus() -> list[ClauseNode]:
 
     # 2. UU No. 6 Tahun 2023 (Bab IV Bagian Kedua Pasal 81)
     uu6_pdf = RAW_DIR / "UU Nomor 6 Tahun 2023.pdf"
-    uu6_body = _read_pages(uu6_pdf, 16, 46)
-    uu6_penj = _parse_penjelasan_map(_read_pages(uu6_pdf, 65, 80))
+    uu6_raw = _read_pages(uu6_pdf, 16, 46, fix_uu6=True)
+    # Slice strictly inside Pasal 81 (after its intro, before Bagian Ketiga / Pasal 82 SJSN).
+    uu6_start = re.search(r"diubah\s+sebagai\s+berikut\s*:", uu6_raw, flags=re.IGNORECASE)
+    uu6_body = uu6_raw[uu6_start.end() :] if uu6_start else uu6_raw
+    uu6_end = re.search(r"(?m)^\s*Bagian\s+Ketiga\b", uu6_body, flags=re.IGNORECASE)
+    if uu6_end:
+        uu6_body = uu6_body[: uu6_end.start()]
+    uu6_penj = _parse_penjelasan_map(_read_pages(uu6_pdf, 65, 80, fix_uu6=True))
     uu6_nodes, uu6_target_status = _parse_amendment_doc(
         uu6_body,
         uu6_penj,
