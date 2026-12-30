@@ -35,3 +35,6 @@ Thumbs.db
 
 # Runtime telemetry
 tmp/*.jsonl
+
+# Internal PRD & progress docs (local only, never push to GitHub)
+docs/prd_*.md
