@@ -1,0 +1,4317 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-31T16:56:02.608760+00:00",
+    "dataset_path": "data\\eval\\golden_qa.json",
+    "total_questions": 36,
+    "embedding_model": "gemini-embedding-001",
+    "generator_model": "gemini-3.5-flash-lite",
+    "judge_model": "gemini-3.5-flash-lite",
+    "rpm_delay_sec": 4.5
+  },
+  "summary": {
+    "vera_naker": {
+      "total_questions": 36,
+      "ok_count": 36,
+      "out_of_scope_count": 0,
+      "degraded_count": 0,
+      "active_clause_recall": 0.9722,
+      "outdated_ok_count": 1,
+      "outdated_citation_rate": 0.0278,
+      "unlabeled_outdated_guardrail_rate": 0.0,
+      "unverified_ok_count": 0,
+      "unverified_citation_rate": 0.0,
+      "key_fact_coverage": 0.7731,
+      "false_refusal_rate": 0.0,
+      "latency_p50_sec": 3.976,
+      "latency_p95_sec": 5.4527,
+      "latency_mean_sec": 3.5151
+    },
+    "baseline": {
+      "total_questions": 36,
+      "ok_count": 36,
+      "out_of_scope_count": 0,
+      "degraded_count": 0,
+      "active_clause_recall": 0.8611,
+      "outdated_ok_count": 4,
+      "outdated_citation_rate": 0.1111,
+      "unlabeled_outdated_guardrail_rate": 0.0,
+      "unverified_ok_count": 0,
+      "unverified_citation_rate": 0.0,
+      "key_fact_coverage": 0.7315,
+      "false_refusal_rate": 0.0,
+      "latency_p50_sec": 3.4897,
+      "latency_p95_sec": 6.9742,
+      "latency_mean_sec": 3.7381
+    },
+    "delta": {
+      "active_clause_recall": 0.1111,
+      "outdated_citation_rate": -0.0833,
+      "key_fact_coverage": 0.0416,
+      "false_refusal_rate": 0.0
+    }
+  },
+  "by_category": {
+    "single_clause": {
+      "vera_naker": {
+        "total_questions": 12,
+        "ok_count": 12,
+        "out_of_scope_count": 0,
+        "degraded_count": 0,
+        "active_clause_recall": 1.0,
+        "outdated_ok_count": 0,
+        "outdated_citation_rate": 0.0,
+        "unlabeled_outdated_guardrail_rate": 0.0,
+        "unverified_ok_count": 0,
+        "unverified_citation_rate": 0.0,
+        "key_fact_coverage": 0.7639,
+        "false_refusal_rate": 0.0,
+        "latency_p50_sec": 4.2265,
+        "latency_p95_sec": 5.5563,
+        "latency_mean_sec": 4.315
+      },
+      "baseline": {
+        "total_questions": 12,
+        "ok_count": 12,
+        "out_of_scope_count": 0,
+        "degraded_count": 0,
+        "active_clause_recall": 1.0,
+        "outdated_ok_count": 0,
+        "outdated_citation_rate": 0.0,
+        "unlabeled_outdated_guardrail_rate": 0.0,
+        "unverified_ok_count": 0,
+        "unverified_citation_rate": 0.0,
+        "key_fact_coverage": 0.7222,
+        "false_refusal_rate": 0.0,
+        "latency_p50_sec": 3.6267,
+        "latency_p95_sec": 13.5858,
+        "latency_mean_sec": 4.844
+      }
+    },
+    "cross_reference": {
+      "vera_naker": {
+        "total_questions": 12,
+        "ok_count": 12,
+        "out_of_scope_count": 0,
+        "degraded_count": 0,
+        "active_clause_recall": 0.9167,
+        "outdated_ok_count": 1,
+        "outdated_citation_rate": 0.0833,
+        "unlabeled_outdated_guardrail_rate": 0.0,
+        "unverified_ok_count": 0,
+        "unverified_citation_rate": 0.0,
+        "key_fact_coverage": 0.8056,
+        "false_refusal_rate": 0.0,
+        "latency_p50_sec": 2.688,
+        "latency_p95_sec": 4.9192,
+        "latency_mean_sec": 2.9947
+      },
+      "baseline": {
+        "total_questions": 12,
+        "ok_count": 12,
+        "out_of_scope_count": 0,
+        "degraded_count": 0,
+        "active_clause_recall": 0.8333,
+        "outdated_ok_count": 1,
+        "outdated_citation_rate": 0.0833,
+        "unlabeled_outdated_guardrail_rate": 0.0,
+        "unverified_ok_count": 0,
+        "unverified_citation_rate": 0.0,
+        "key_fact_coverage": 0.8333,
+        "false_refusal_rate": 0.0,
+        "latency_p50_sec": 3.4722,
+        "latency_p95_sec": 4.6877,
+        "latency_mean_sec": 3.2019
+      }
+    },
+    "amendment_trap": {
+      "vera_naker": {
+        "total_questions": 12,
+        "ok_count": 12,
+        "out_of_scope_count": 0,
+        "degraded_count": 0,
+        "active_clause_recall": 1.0,
+        "outdated_ok_count": 0,
+        "outdated_citation_rate": 0.0,
+        "unlabeled_outdated_guardrail_rate": 0.0,
+        "unverified_ok_count": 0,
+        "unverified_citation_rate": 0.0,
+        "key_fact_coverage": 0.75,
+        "false_refusal_rate": 0.0,
+        "latency_p50_sec": 3.8355,
+        "latency_p95_sec": 4.9963,
+        "latency_mean_sec": 3.2355
+      },
+      "baseline": {
+        "total_questions": 12,
+        "ok_count": 12,
+        "out_of_scope_count": 0,
+        "degraded_count": 0,
+        "active_clause_recall": 0.75,
+        "outdated_ok_count": 3,
+        "outdated_citation_rate": 0.25,
+        "unlabeled_outdated_guardrail_rate": 0.0,
+        "unverified_ok_count": 0,
+        "unverified_citation_rate": 0.0,
+        "key_fact_coverage": 0.6389,
+        "false_refusal_rate": 0.0,
+        "latency_p50_sec": 3.3764,
+        "latency_p95_sec": 4.9803,
+        "latency_mean_sec": 3.1686
+      }
+    }
+  },
+  "target_checks": {
+    "active_clause_recall_gte_0_85": true,
+    "active_clause_recall_delta_gte_0_10": true,
+    "ocr_lte_0_056": true,
+    "guardrail_unlabeled_outdated_zero": true,
+    "key_fact_coverage_gte_0_80": false,
+    "false_refusal_rate_lte_0_056": true,
+    "latency_p50_lte_3_5s": false,
+    "latency_p95_lte_6_0s": true,
+    "zero_degraded_items": true
+  },
+  "results": [
+    {
+      "id": "GQA-01",
+      "category": "single_clause",
+      "question": "Berapa lama batas maksimal waktu kerja lembur per hari dan per minggu menurut PP 35 Tahun 2021?",
+      "required_active_clause_ids": [
+        "PP-35-2021-Ps26"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Paling lama 4 jam dalam 1 hari",
+        "Paling lama 18 jam dalam 1 minggu",
+        "Tidak termasuk lembur pada waktu istirahat mingguan atau hari libur resmi"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps26",
+          "PP-35-2021-Ps21",
+          "PP-35-2021-Ps32",
+          "PP-35-2021-Ps31",
+          "PP-35-2021-Ps27",
+          "PP-35-2021-Ps33"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Waktu kerja lembur hanya dapat dilakukan paling lama 4 jam dalam 1 hari dan 18 jam dalam 1 minggu.",
+            "citations": [
+              "PP-35-2021-Ps26"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan batas maksimal 4 jam dalam 1 hari."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan batas maksimal 18 jam dalam 1 minggu."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan bahwa batas tersebut tidak termasuk lembur pada waktu istirahat mingguan atau hari libur resmi."
+          }
+        ],
+        "latency_sec": 4.766
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps26",
+          "PP-35-2021-Ps31",
+          "PP-35-2021-Ps21",
+          "PP-35-2021-Ps30",
+          "PP-35-2021-Ps32"
+        ],
+        "claims": [
+          {
+            "claim_text": "Waktu kerja lembur hanya dapat dilakukan paling lama 4 jam dalam 1 hari dan 18 jam dalam 1 minggu.",
+            "citations": [
+              "PP-35-2021-Ps26"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan waktu lembur paling lama 4 jam dalam 1 hari."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan waktu lembur paling lama 18 jam dalam 1 minggu."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan bahwa batas tersebut tidak termasuk lembur pada waktu istirahat mingguan atau hari libur resmi."
+          }
+        ],
+        "latency_sec": 1.3472
+      }
+    },
+    {
+      "id": "GQA-02",
+      "category": "single_clause",
+      "question": "Apa kewajiban perusahaan terkait makanan dan minuman bagi pekerja yang lembur 4 jam atau lebih?",
+      "required_active_clause_ids": [
+        "PP-35-2021-Ps29"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Makanan dan minuman paling sedikit 1.400 kilo kalori untuk lembur 4 jam atau lebih",
+        "Tidak dapat digantikan dalam bentuk uang",
+        "Wajib membayar upah lembur dan memberi kesempatan istirahat secukupnya"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "UU-6-2023-Ps81-Ps78",
+          "PP-35-2021-Ps29",
+          "PP-35-2021-Ps31",
+          "UU-13-2003-Ps78",
+          "PP-35-2021-Ps26",
+          "UU-6-2023-Ps81-Ps77",
+          "PP-35-2021-Ps21",
+          "UU-13-2003-Ps77"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Perusahaan yang mempekerjakan pekerja/buruh selama waktu kerja lembur berkewajiban memberikan makanan dan minuman paling sedikit 1.400 kilo kalori jika kerja lembur dilakukan selama 4 jam atau lebih.",
+            "citations": [
+              "PP-35-2021-Ps29"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pemberian makanan dan minuman untuk kerja lembur 4 jam atau lebih tidak dapat digantikan dalam bentuk uang.",
+            "citations": [
+              "PP-35-2021-Ps29"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan kewajiban memberikan makanan dan minuman minimal 1.400 kilo kalori untuk lembur 4 jam atau lebih."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem secara jelas menyatakan bahwa makanan dan minuman tersebut tidak dapat digantikan dalam bentuk uang."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan kewajiban membayar upah lembur dan memberikan kesempatan istirahat secukupnya."
+          }
+        ],
+        "latency_sec": 3.797
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps29",
+          "UU-6-2023-Ps81-Ps78",
+          "UU-13-2003-Ps78",
+          "PP-35-2021-Ps31",
+          "PP-35-2021-Ps26"
+        ],
+        "claims": [
+          {
+            "claim_text": "Perusahaan yang mempekerjakan pekerja/buruh selama waktu kerja lembur berkewajiban memberikan makanan dan minuman paling sedikit 1.400 kilo kalori jika kerja lembur dilakukan selama 4 jam atau lebih.",
+            "citations": [
+              "PP-35-2021-Ps29"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pemberian makanan dan minuman untuk kerja lembur 4 jam atau lebih tidak dapat digantikan dalam bentuk uang.",
+            "citations": [
+              "PP-35-2021-Ps29"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan kewajiban memberikan makanan dan minuman paling sedikit 1.400 kilo kalori untuk lembur 4 jam atau lebih."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan dengan tegas bahwa hal tersebut tidak dapat digantikan dalam bentuk uang."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan kewajiban membayar upah lembur dan memberi kesempatan istirahat secukupnya."
+          }
+        ],
+        "latency_sec": 4.6071
+      }
+    },
+    {
+      "id": "GQA-03",
+      "category": "single_clause",
+      "question": "Berapa lama batas masa percobaan kerja untuk perjanjian kerja waktu tidak tertentu (PKWTT)?",
+      "required_active_clause_ids": [
+        "UU-13-2003-Ps60"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Masa percobaan kerja PKWTT paling lama 3 bulan",
+        "Dilarang membayar upah di bawah upah minimum selama masa percobaan",
+        "Syarat masa percobaan harus dicantumkan dalam perjanjian kerja atau surat pengangkatan"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "UU-6-2023-Ps81-Ps58",
+          "UU-6-2023-Ps81-Ps59",
+          "UU-13-2003-Ps60",
+          "UU-13-2003-Ps58",
+          "PP-35-2021-Ps12",
+          "UU-13-2003-Ps59"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Perjanjian kerja untuk waktu tidak tertentu (PKWTT) dapat mensyaratkan masa percobaan kerja paling lama 3 bulan.",
+            "citations": [
+              "UU-13-2003-Ps60"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.333333,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa masa percobaan PKWTT paling lama 3 bulan."
+          },
+          {
+            "fact_index": 2,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan larangan membayar upah di bawah upah minimum."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan ketentuan pencantuman syarat masa percobaan dalam perjanjian kerja."
+          }
+        ],
+        "latency_sec": 4.265
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "UU-13-2003-Ps60",
+          "PP-35-2021-Ps12",
+          "UU-6-2023-Ps81-Ps58",
+          "UU-13-2003-Ps58",
+          "UU-13-2003-Ps59"
+        ],
+        "claims": [
+          {
+            "claim_text": "Perjanjian kerja untuk waktu tidak tertentu (PKWTT) dapat mensyaratkan masa percobaan kerja paling lama 3 (tiga) bulan.",
+            "citations": [
+              "UU-13-2003-Ps60"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Dalam masa percobaan kerja PKWTT, pengusaha dilarang membayar upah di bawah upah minimum yang berlaku.",
+            "citations": [
+              "UU-13-2003-Ps60"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan masa percobaan PKWTT paling lama 3 bulan."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan larangan membayar upah di bawah upah minimum selama masa percobaan."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan bahwa syarat masa percobaan harus dicantumkan dalam perjanjian kerja atau surat pengangkatan."
+          }
+        ],
+        "latency_sec": 4.3297
+      }
+    },
+    {
+      "id": "GQA-04",
+      "category": "single_clause",
+      "question": "Apa syarat bentuk badan usaha dan perizinan bagi perusahaan alih daya?",
+      "required_active_clause_ids": [
+        "PP-35-2021-Ps20"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Harus berbentuk badan hukum",
+        "Wajib memenuhi perizinan berusaha dari Pemerintah Pusat",
+        "Mengikuti norma, standar, prosedur, dan kriteria yang ditetapkan Pemerintah Pusat"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "UU-6-2023-Ps81-Ps66",
+          "PP-35-2021-Ps20",
+          "PP-35-2021-Ps19",
+          "PP-35-2021-Ps18",
+          "UU-13-2003-Ps66",
+          "UU-13-2003-Ps59"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Perusahaan alih daya harus berbentuk badan hukum dan wajib memenuhi Perizinan Berusaha yang diterbitkan oleh Pemerintah Pusat.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps66",
+              "PP-35-2021-Ps20"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Perizinan Berusaha bagi perusahaan alih daya harus memenuhi norma, standar, prosedur, dan kriteria yang ditetapkan oleh Pemerintah Pusat.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps66",
+              "PP-35-2021-Ps20"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan bahwa perusahaan alih daya harus berbentuk badan hukum."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan kewajiban memenuhi perizinan berusaha yang diterbitkan oleh Pemerintah Pusat."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan bahwa perizinan berusaha harus memenuhi norma, standar, prosedur, dan kriteria dari Pemerintah Pusat."
+          }
+        ],
+        "latency_sec": 5.437
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps20",
+          "UU-6-2023-Ps81-Ps66",
+          "UU-13-2003-Ps65",
+          "PP-35-2021-Ps19",
+          "UU-6-2023-Ps81-Ps64"
+        ],
+        "claims": [
+          {
+            "claim_text": "Perusahaan alih daya harus berbentuk badan hukum dan wajib memenuhi perizinan berusaha yang diterbitkan oleh Pemerintah Pusat.",
+            "citations": [
+              "PP-35-2021-Ps20",
+              "UU-6-2023-Ps81-Ps66"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Perizinan berusaha bagi perusahaan alih daya harus memenuhi norma, standar, prosedur, dan kriteria yang ditetapkan oleh Pemerintah Pusat.",
+            "citations": [
+              "PP-35-2021-Ps20",
+              "UU-6-2023-Ps81-Ps66"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan perusahaan alih daya harus berbentuk badan hukum."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan kewajiban memenuhi perizinan berusaha dari Pemerintah Pusat."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan keharusan mengikuti norma, standar, prosedur, dan kriteria dari Pemerintah Pusat."
+          }
+        ],
+        "latency_sec": 1.8457
+      }
+    },
+    {
+      "id": "GQA-05",
+      "category": "single_clause",
+      "question": "Siapa yang berhak menerima uang kompensasi PKWT dan kapan dibayarkan?",
+      "required_active_clause_ids": [
+        "PP-35-2021-Ps15"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Diberikan kepada pekerja PKWT dengan masa kerja paling sedikit 1 bulan terus menerus",
+        "Dibayarkan saat berakhirnya PKWT atau tiap selesai periode sebelum/sesudah perpanjangan",
+        "Tidak berlaku bagi tenaga kerja asing"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps15",
+          "PP-35-2021-Ps16",
+          "PP-35-2021-Ps64",
+          "PP-35-2021-Ps17",
+          "UU-6-2023-Ps81-Ps61A",
+          "UU-6-2023-Ps81-Ps61"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Pengusaha wajib memberikan uang kompensasi kepada pekerja/buruh yang mempunyai masa kerja paling sedikit 1 bulan secara terus menerus berdasarkan PKWT.",
+            "citations": [
+              "PP-35-2021-Ps15",
+              "UU-6-2023-Ps81-Ps61A"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pemberian uang kompensasi PKWT dilaksanakan pada saat berakhirnya PKWT.",
+            "citations": [
+              "PP-35-2021-Ps15"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pemberian uang kompensasi tidak berlaku bagi tenaga kerja asing yang dipekerjakan berdasarkan PKWT.",
+            "citations": [
+              "PP-35-2021-Ps15"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan syarat masa kerja minimal 1 bulan terus menerus."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan pembayaran saat berakhirnya PKWT dan tersirat mencakup waktu kompensasi."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan ketentuan tidak berlaku bagi tenaga kerja asing."
+          }
+        ],
+        "latency_sec": 3.593
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps15",
+          "PP-35-2021-Ps16",
+          "PP-35-2021-Ps64",
+          "PP-35-2021-Ps17",
+          "UU-6-2023-Ps81-Ps61A"
+        ],
+        "claims": [
+          {
+            "claim_text": "Pengusaha wajib memberikan uang kompensasi kepada pekerja/buruh yang hubungan kerjanya berdasarkan Perjanjian Kerja Waktu Tertentu (PKWT).",
+            "citations": [
+              "PP-35-2021-Ps15",
+              "UU-6-2023-Ps81-Ps61A"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Uang kompensasi diberikan kepada pekerja/buruh yang telah mempunyai masa kerja paling sedikit 1 (satu) bulan secara terus-menerus.",
+            "citations": [
+              "PP-35-2021-Ps15"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pemberian uang kompensasi dilaksanakan pada saat berakhirnya PKWT.",
+            "citations": [
+              "PP-35-2021-Ps15"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Jika PKWT diperpanjang, uang kompensasi diberikan saat selesainya jangka waktu PKWT sebelum perpanjangan, dan berikutnya diberikan setelah perpanjangan berakhir.",
+            "citations": [
+              "PP-35-2021-Ps15"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pemberian uang kompensasi tidak berlaku bagi tenaga kerja asing yang dipekerjakan berdasarkan PKWT.",
+            "citations": [
+              "PP-35-2021-Ps15"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan secara eksplisit bahwa uang kompensasi diberikan untuk masa kerja minimal 1 bulan terus-menerus."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menjelaskan waktu pembayaran saat berakhirnya PKWT serta sebelum dan sesudah perpanjangan dengan tepat."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan dengan jelas bahwa ketentuan tersebut tidak berlaku bagi tenaga kerja asing."
+          }
+        ],
+        "latency_sec": 2.3384
+      }
+    },
+    {
+      "id": "GQA-06",
+      "category": "single_clause",
+      "question": "Bagaimana ketentuan uang kompensasi apabila salah satu pihak mengakhiri PKWT lebih awal sebelum masa kontrak selesai?",
+      "required_active_clause_ids": [
+        "PP-35-2021-Ps17"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Pengusaha tetap wajib memberikan uang kompensasi",
+        "Besaran dihitung berdasarkan jangka waktu PKWT yang telah dilaksanakan"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps17",
+          "PP-35-2021-Ps15",
+          "PP-35-2021-Ps16",
+          "UU-13-2003-Ps62",
+          "PP-35-2021-Ps64",
+          "UU-13-2003-Ps61"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Jika salah satu pihak mengakhiri hubungan kerja sebelum berakhirnya jangka waktu PKWT, pengusaha wajib memberikan uang kompensasi kepada pekerja.",
+            "citations": [
+              "PP-35-2021-Ps17"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Besaran uang kompensasi bagi pihak yang mengakhiri PKWT lebih awal dihitung berdasarkan jangka waktu PKWT yang telah dilaksanakan oleh pekerja.",
+            "citations": [
+              "PP-35-2021-Ps17"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa pengusaha wajib memberikan uang kompensasi."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem secara jelas menyebutkan bahwa besaran uang kompensasi dihitung berdasarkan jangka waktu PKWT yang telah dilaksanakan."
+          }
+        ],
+        "latency_sec": 5.5
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps17",
+          "PP-35-2021-Ps15",
+          "PP-35-2021-Ps16",
+          "UU-13-2003-Ps62",
+          "PP-35-2021-Ps64"
+        ],
+        "claims": [
+          {
+            "claim_text": "Apabila salah satu pihak mengakhiri Hubungan Kerja sebelum berakhirnya jangka waktu yang ditetapkan dalam PKWT, Pengusaha wajib memberikan uang kompensasi.",
+            "citations": [
+              "PP-35-2021-Ps17"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Besaran uang kompensasi bagi pihak yang mengakhiri PKWT sebelum waktunya dihitung berdasarkan jangka waktu PKWT yang telah dilaksanakan oleh Pekerja/Buruh.",
+            "citations": [
+              "PP-35-2021-Ps17"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa pengusaha wajib memberikan uang kompensasi."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan besaran dihitung berdasarkan jangka waktu yang telah dilaksanakan."
+          }
+        ],
+        "latency_sec": 12.3842
+      }
+    },
+    {
+      "id": "GQA-07",
+      "category": "single_clause",
+      "question": "Berapa persen minimal besaran upah pokok apabila komponen upah terdiri dari upah pokok dan tunjangan tetap?",
+      "required_active_clause_ids": [
+        "PP-36-2021-Ps7"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Upah pokok paling sedikit 75% dari jumlah upah pokok dan tunjangan tetap",
+        "Berlaku baik saat ada maupun tidak ada tunjangan tidak tetap"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "UU-6-2023-Ps81-Ps94",
+          "PP-36-2021-Ps7",
+          "UU-13-2003-Ps94",
+          "PP-35-2021-Ps32",
+          "PP-36-2021-Ps23",
+          "PP-35-2021-Ps33",
+          "PP-36-2021-Ps24"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Dalam hal komponen upah terdiri atas upah pokok dan tunjangan tetap, besarnya upah pokok paling sedikit 75% dari jumlah upah pokok dan tunjangan tetap.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps94",
+              "PP-36-2021-Ps7"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.5,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan upah pokok paling sedikit 75% dari jumlah upah pokok dan tunjangan tetap."
+          },
+          {
+            "fact_index": 2,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan ketentuan mengenai ada atau tidaknya tunjangan tidak tetap."
+          }
+        ],
+        "latency_sec": 5.625
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "UU-13-2003-Ps94",
+          "PP-36-2021-Ps7",
+          "UU-6-2023-Ps81-Ps94",
+          "PP-36-2021-Ps23",
+          "PP-36-2021-Ps66"
+        ],
+        "claims": [
+          {
+            "claim_text": "Dalam hal komponen upah terdiri dari upah pokok dan tunjangan tetap, besarnya upah pokok paling sedikit adalah 75% dari jumlah upah pokok dan tunjangan tetap.",
+            "citations": [
+              "UU-13-2003-Ps94",
+              "PP-36-2021-Ps7",
+              "UU-6-2023-Ps81-Ps94"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.5,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan bahwa upah pokok paling sedikit 75% dari jumlah upah pokok dan tunjangan tetap."
+          },
+          {
+            "fact_index": 2,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan ketentuan mengenai ada atau tidaknya tunjangan tidak tetap."
+          }
+        ],
+        "latency_sec": 1.4832
+      }
+    },
+    {
+      "id": "GQA-08",
+      "category": "single_clause",
+      "question": "Kapan batas paling lambat pembayaran Tunjangan Hari Raya (THR) keagamaan oleh pengusaha?",
+      "required_active_clause_ids": [
+        "PP-36-2021-Ps9"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "THR keagamaan wajib diberikan oleh pengusaha",
+        "Wajib dibayarkan paling lama 7 hari sebelum hari raya keagamaan"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "PP-36-2021-Ps9",
+          "PP-36-2021-Ps62",
+          "PP-36-2021-Ps8",
+          "PP-36-2021-Ps55",
+          "PP-36-2021-Ps19",
+          "PP-36-2021-Ps14"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Tunjangan hari raya keagamaan wajib dibayarkan oleh pengusaha kepada pekerja atau buruh paling lama 7 hari sebelum hari raya keagamaan.",
+            "citations": [
+              "PP-36-2021-Ps9"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa THR wajib diberikan oleh pengusaha."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan batas pembayaran paling lama 7 hari sebelum hari raya."
+          }
+        ],
+        "latency_sec": 3.984
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-36-2021-Ps9",
+          "PP-36-2021-Ps62",
+          "PP-36-2021-Ps43",
+          "PP-36-2021-Ps55",
+          "PP-36-2021-Ps61"
+        ],
+        "claims": [
+          {
+            "claim_text": "Tunjangan hari raya keagamaan wajib dibayarkan paling lama 7 hari sebelum hari raya keagamaan.",
+            "citations": [
+              "PP-36-2021-Ps9"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.5,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": false,
+            "reason": "Jawaban sistem tidak secara eksplisit menyatakan bahwa THR wajib diberikan oleh pengusaha."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan bahwa THR wajib dibayarkan paling lama 7 hari sebelum hari raya keagamaan."
+          }
+        ],
+        "latency_sec": 4.1579
+      }
+    },
+    {
+      "id": "GQA-09",
+      "category": "single_clause",
+      "question": "Berapa batas maksimal keseluruhan pemotongan upah yang boleh dilakukan pengusaha?",
+      "required_active_clause_ids": [
+        "PP-36-2021-Ps65"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Total pemotongan upah paling banyak 50%",
+        "Dihitung dari setiap pembayaran upah yang diterima pekerja/buruh"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "PP-36-2021-Ps65",
+          "PP-36-2021-Ps63",
+          "PP-36-2021-Ps64",
+          "PP-36-2021-Ps58",
+          "PP-36-2021-Ps51"
+        ],
+        "norm_expanded": false,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Jumlah keseluruhan pemotongan upah paling banyak adalah 50% (lima puluh persen) dari setiap pembayaran upah yang diterima pekerja atau buruh.",
+            "citations": [
+              "PP-36-2021-Ps65"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan batas maksimal pemotongan upah adalah 50%."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan bahwa batas tersebut dihitung dari setiap pembayaran upah yang diterima pekerja atau buruh."
+          }
+        ],
+        "latency_sec": 4.0
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-36-2021-Ps65",
+          "PP-36-2021-Ps63",
+          "PP-36-2021-Ps64",
+          "PP-36-2021-Ps58",
+          "PP-36-2021-Ps51"
+        ],
+        "claims": [
+          {
+            "claim_text": "Jumlah keseluruhan pemotongan upah paling banyak adalah 50% dari setiap pembayaran upah yang diterima pekerja/buruh.",
+            "citations": [
+              "PP-36-2021-Ps65"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan batas maksimal pemotongan upah adalah 50%."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan bahwa persentase tersebut dihitung dari setiap pembayaran upah yang diterima pekerja/buruh."
+          }
+        ],
+        "latency_sec": 3.326
+      }
+    },
+    {
+      "id": "GQA-10",
+      "category": "single_clause",
+      "question": "Apakah pengusaha boleh mempekerjakan anak menurut UU Ketenagakerjaan?",
+      "required_active_clause_ids": [
+        "UU-13-2003-Ps68"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Pengusaha dilarang mempekerjakan anak",
+        "Larangan pokok tercantum pada Pasal 68 UU 13/2003"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "UU-13-2003-Ps68",
+          "UU-13-2003-Ps71",
+          "UU-13-2003-Ps69",
+          "UU-13-2003-Ps74",
+          "UU-13-2003-Ps1-Bag2",
+          "UU-13-2003-Ps1"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Pengusaha secara umum dilarang untuk mempekerjakan anak.",
+            "citations": [
+              "UU-13-2003-Ps68"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Anak didefinisikan sebagai setiap orang yang berumur di bawah 18 tahun.",
+            "citations": [
+              "UU-13-2003-Ps1-Bag2"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Larangan mempekerjakan anak dikecualikan bagi anak berumur 13 sampai 15 tahun yang melakukan pekerjaan ringan dengan syarat tertentu.",
+            "citations": [
+              "UU-13-2003-Ps69"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Anak dapat melakukan pekerjaan untuk mengembangkan bakat dan minatnya di bawah pengawasan langsung dan syarat tertentu.",
+            "citations": [
+              "UU-13-2003-Ps71"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Setiap orang dilarang mempekerjakan dan melibatkan anak pada pekerjaan-pekerjaan yang terburuk.",
+            "citations": [
+              "UU-13-2003-Ps74"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.5,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan bahwa pengusaha dilarang untuk mempekerjakan anak."
+          },
+          {
+            "fact_index": 2,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan dasar hukum Pasal 68 UU 13/2003."
+          }
+        ],
+        "latency_sec": 5.234
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "UU-13-2003-Ps68",
+          "UU-13-2003-Ps69",
+          "UU-13-2003-Ps71",
+          "UU-13-2003-Ps74",
+          "UU-13-2003-Ps1-Bag2"
+        ],
+        "claims": [
+          {
+            "claim_text": "Pengusaha pada dasarnya dilarang mempekerjakan anak.",
+            "citations": [
+              "UU-13-2003-Ps68"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Larangan mempekerjakan anak dikecualikan bagi anak berumur 13 sampai 15 tahun yang melakukan pekerjaan ringan yang tidak mengganggu perkembangan serta kesehatan fisik, mental, dan sosial, dengan memenuhi sejumlah syarat tertentu.",
+            "citations": [
+              "UU-13-2003-Ps69"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Anak juga diperbolehkan melakukan pekerjaan untuk mengembangkan bakat dan minatnya dengan memenuhi syarat di bawah pengawasan langsung orang tua atau wali, waktu kerja maksimal 3 jam sehari, serta kondisi lingkungan kerja yang tidak mengganggu perkembangan dan waktu sekolah.",
+            "citations": [
+              "UU-13-2003-Ps71"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Setiap orang dilarang mempekerjakan dan melibatkan anak pada pekerjaan-pekerjaan yang terburuk, termasuk perbudakan, pelacuran, pornografi, perjudian, produksi atau perdagangan narkotika dan minuman keras, serta pekerjaan yang membahayakan kesehatan, keselamatan, atau moral anak.",
+            "citations": [
+              "UU-13-2003-Ps74"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.5,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan bahwa pengusaha dilarang mempekerjakan anak."
+          },
+          {
+            "fact_index": 2,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan secara spesifik bahwa larangan pokok tersebut tercantum pada Pasal 68 UU 13/2003."
+          }
+        ],
+        "latency_sec": 15.0545
+      }
+    },
+    {
+      "id": "GQA-11",
+      "category": "single_clause",
+      "question": "Apakah setiap pekerja berhak membentuk dan menjadi anggota serikat pekerja?",
+      "required_active_clause_ids": [
+        "UU-13-2003-Ps104"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Setiap pekerja/buruh berhak membentuk dan menjadi anggota serikat pekerja/buruh",
+        "Serikat berhak menghimpun dan mengelola keuangan organisasi termasuk dana mogok"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "UU-13-2003-Ps104",
+          "UU-13-2003-Ps120",
+          "UU-13-2003-Ps121",
+          "UU-13-2003-Ps105",
+          "UU-13-2003-Ps119",
+          "UU-13-2003-Ps102"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Setiap pekerja atau buruh berhak membentuk dan menjadi anggota serikat pekerja atau serikat buruh.",
+            "citations": [
+              "UU-13-2003-Ps104"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.5,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa setiap pekerja atau buruh berhak membentuk dan menjadi anggota serikat."
+          },
+          {
+            "fact_index": 2,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan mengenai hak serikat dalam menghimpun dan mengelola keuangan atau dana mogok."
+          }
+        ],
+        "latency_sec": 4.188
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "UU-13-2003-Ps104",
+          "UU-13-2003-Ps121",
+          "UU-13-2003-Ps119",
+          "UU-13-2003-Ps120",
+          "UU-13-2003-Ps110"
+        ],
+        "claims": [
+          {
+            "claim_text": "Setiap pekerja atau buruh berhak membentuk dan menjadi anggota serikat pekerja atau serikat buruh.",
+            "citations": [
+              "UU-13-2003-Ps104"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.5,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa setiap pekerja atau buruh berhak membentuk dan menjadi anggota serikat pekerja."
+          },
+          {
+            "fact_index": 2,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan bahwa serikat berhak menghimpun dan mengelola keuangan organisasi termasuk dana mogok."
+          }
+        ],
+        "latency_sec": 3.8423
+      }
+    },
+    {
+      "id": "GQA-12",
+      "category": "single_clause",
+      "question": "Paling lambat tanggal berapa Upah Minimum Provinsi (UMP) diumumkan dan kapan mulai berlaku?",
+      "required_active_clause_ids": [
+        "PP-51-2023-Ps29"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Diumumkan paling lambat tanggal 21 November tahun berjalan",
+        "Jika jatuh pada hari Minggu atau hari libur, diumumkan 1 hari sebelumnya",
+        "Berlaku terhitung mulai tanggal 1 Januari tahun berikutnya"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "PP-51-2023-Ps29",
+          "PP-51-2023-Ps35",
+          "PP-36-2021-Ps29",
+          "PP-36-2021-Ps35",
+          "PP-51-2023-Ps28A",
+          "PP-36-2021-Ps4",
+          "PP-36-2021-Ps30",
+          "PP-51-2023-Ps30"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Upah minimum provinsi ditetapkan dengan Keputusan Gubernur dan diumumkan paling lambat tanggal 21 November tahun berjalan.",
+            "citations": [
+              "PP-51-2023-Ps29",
+              "PP-36-2021-Ps29"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Dalam hal tanggal 21 November jatuh pada hari Minggu, hari libur nasional, atau hari libur resmi, upah minimum provinsi ditetapkan dan diumumkan 1 hari sebelumnya.",
+            "citations": [
+              "PP-51-2023-Ps29",
+              "PP-36-2021-Ps29"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Upah minimum provinsi berlaku terhitung mulai tanggal 1 Januari tahun berikutnya.",
+            "citations": [
+              "PP-51-2023-Ps29",
+              "PP-36-2021-Ps29"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan UMP diumumkan paling lambat tanggal 21 November tahun berjalan."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem secara jelas menyebutkan jika 21 November jatuh pada hari Minggu atau hari libur, diumumkan 1 hari sebelumnya."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem dengan tepat menyatakan UMP berlaku mulai tanggal 1 Januari tahun berikutnya."
+          }
+        ],
+        "latency_sec": 1.391
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-51-2023-Ps29",
+          "PP-36-2021-Ps29",
+          "PP-36-2021-Ps35",
+          "PP-51-2023-Ps28A",
+          "PP-51-2023-Ps35"
+        ],
+        "claims": [
+          {
+            "claim_text": "Upah minimum provinsi ditetapkan dan diumumkan paling lambat tanggal 21 November tahun berjalan.",
+            "citations": [
+              "PP-51-2023-Ps29",
+              "PP-36-2021-Ps29"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Upah minimum provinsi berlaku terhitung mulai tanggal 1 Januari tahun berikutnya.",
+            "citations": [
+              "PP-51-2023-Ps29",
+              "PP-36-2021-Ps29"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan pengumuman paling lambat 21 November tahun berjalan."
+          },
+          {
+            "fact_index": 2,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan ketentuan pengecualian jika jatuh pada hari Minggu atau libur."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan mulai berlaku tanggal 1 Januari tahun berikutnya."
+          }
+        ],
+        "latency_sec": 3.4112
+      }
+    },
+    {
+      "id": "GQA-13",
+      "category": "cross_reference",
+      "question": "Jenis pekerjaan apa saja yang boleh menggunakan PKWT dan berapa batas jangka waktu maksimalnya beserta perpanjangannya?",
+      "required_active_clause_ids": [
+        "PP-35-2021-Ps5",
+        "PP-35-2021-Ps8"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "PKWT jangka waktu untuk pekerjaan selesai tidak terlalu lama, musiman, atau produk/kegiatan baru",
+        "PKWT selesainya pekerjaan untuk pekerjaan sekali selesai atau sementara sifatnya",
+        "Total jangka waktu PKWT beserta perpanjangannya tidak lebih dari 5 tahun"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "UU-6-2023-Ps81-Ps59",
+          "PP-35-2021-Ps8",
+          "PP-35-2021-Ps5",
+          "PP-35-2021-Ps9",
+          "PP-35-2021-Ps4",
+          "UU-13-2003-Ps59",
+          "PP-35-2021-Ps10"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "PKWT hanya dapat dibuat untuk pekerjaan tertentu yang sekali selesai, sementara sifatnya, diperkirakan penyelesaiannya tidak terlalu lama, bersifat musiman, berhubungan dengan produk/kegiatan baru, atau bersifat tidak tetap.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps59",
+              "PP-35-2021-Ps5"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "PKWT tidak dapat diadakan untuk pekerjaan yang bersifat tetap.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps59",
+              "PP-35-2021-Ps4"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "PKWT berdasarkan jangka waktu dapat dibuat untuk paling lama 5 (lima) tahun.",
+            "citations": [
+              "PP-35-2021-Ps8"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Apabila jangka waktu PKWT akan berakhir dan pekerjaan belum selesai, dapat dilakukan perpanjangan dengan ketentuan keseluruhan PKWT beserta perpanjangannya tidak lebih dari 5 (lima) tahun.",
+            "citations": [
+              "PP-35-2021-Ps8"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan jenis pekerjaan PKWT untuk kegiatan baru, musiman, dan yang tidak terlalu lama."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan PKWT dapat dibuat untuk pekerjaan sekali selesai atau bersifat sementara."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem secara tegas menyatakan keseluruhan PKWT beserta perpanjangannya tidak lebih dari 5 tahun."
+          }
+        ],
+        "latency_sec": 4.187
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps8",
+          "PP-35-2021-Ps5",
+          "PP-35-2021-Ps4",
+          "UU-13-2003-Ps59",
+          "PP-35-2021-Ps9"
+        ],
+        "claims": [
+          {
+            "claim_text": "PKWT didasarkan atas jangka waktu atau selesainya suatu pekerjaan tertentu dan tidak dapat diadakan untuk pekerjaan yang bersifat tetap.",
+            "citations": [
+              "PP-35-2021-Ps4"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "PKWT berdasarkan jangka waktu dibuat untuk pekerjaan tertentu seperti pekerjaan yang penyelesaiannya tidak terlalu lama, bersifat musiman, berhubungan dengan produk/kegiatan baru, atau kegiatan tidak tetap lainnya.",
+            "citations": [
+              "PP-35-2021-Ps5"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "PKWT berdasarkan jangka waktu dapat dibuat untuk paling lama 5 (lima) tahun.",
+            "citations": [
+              "PP-35-2021-Ps8"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Perpanjangan PKWT berdasarkan jangka waktu dapat dilakukan sesuai kesepakatan dengan ketentuan keseluruhan PKWT beserta perpanjangannya tidak lebih dari 5 (lima) tahun.",
+            "citations": [
+              "PP-35-2021-Ps8"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan jenis PKWT berdasarkan jangka waktu untuk pekerjaan tidak terlalu lama, musiman, atau produk/kegiatan baru."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem mencakup jenis PKWT berdasarkan selesainya suatu pekerjaan tertentu."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan total jangka waktu PKWT beserta perpanjangannya tidak lebih dari 5 tahun."
+          }
+        ],
+        "latency_sec": 4.3608
+      }
+    },
+    {
+      "id": "GQA-14",
+      "category": "cross_reference",
+      "question": "Bagaimana status perjanjian kerja pekerja alih daya dan perlindungan haknya ketika terjadi pergantian perusahaan alih daya?",
+      "required_active_clause_ids": [
+        "PP-35-2021-Ps18",
+        "PP-35-2021-Ps19"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Hubungan kerja alih daya didasarkan pada PKWT atau PKWTT secara tertulis",
+        "PKWT wajib memuat syarat pengalihan perlindungan hak bila perusahaan alih daya berganti",
+        "Berlaku sepanjang objek pekerjaannya tetap ada"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "UU-6-2023-Ps81-Ps65",
+          "MK-168-2023-Ps64",
+          "PP-35-2021-Ps19",
+          "UU-6-2023-Ps81-Ps66",
+          "PP-35-2021-Ps18",
+          "UU-13-2003-Ps65",
+          "UU-6-2023-Ps81-Ps64",
+          "UU-13-2003-Ps59"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Hubungan kerja antara perusahaan alih daya dan pekerja didasarkan pada perjanjian kerja secara tertulis yang dapat berupa PKWT atau PKWTT.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps66",
+              "PP-35-2021-Ps18"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Jika pekerja alih daya dipekerjakan berdasarkan PKWT, perjanjian kerja tersebut wajib mensyaratkan pengalihan pelindungan hak bagi pekerja apabila terjadi pergantian perusahaan alih daya dan sepanjang objek pekerjaannya tetap ada.",
+            "citations": [
+              "PP-35-2021-Ps19",
+              "UU-6-2023-Ps81-Ps66"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pengalihan pelindungan hak bagi pekerja berarti perusahaan alih daya yang baru memberikan perlindungan hak-hak minimal sama dengan hak-hak dari perusahaan alih daya sebelumnya.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps66"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Jika pekerja tidak memperoleh jaminan kelangsungan bekerja saat pergantian perusahaan alih daya, perusahaan alih daya bertanggung jawab atas pemenuhan hak pekerja.",
+            "citations": [
+              "PP-35-2021-Ps19"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan hubungan kerja didasarkan pada PKWT atau PKWTT secara tertulis."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan PKWT wajib mensyaratkan pengalihan pelindungan hak saat terjadi pergantian."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan ketentuan tersebut berlaku sepanjang objek pekerjaannya tetap ada."
+          }
+        ],
+        "latency_sec": 5.203
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps19",
+          "UU-6-2023-Ps81-Ps66",
+          "PP-35-2021-Ps18",
+          "UU-13-2003-Ps65",
+          "UU-13-2003-Ps66"
+        ],
+        "claims": [
+          {
+            "claim_text": "Hubungan kerja antara perusahaan alih daya dan pekerja/buruh dapat didasarkan pada perjanjian kerja waktu tertentu (PKWT) atau perjanjian kerja waktu tidak tertentu (PKWTT) yang dibuat secara tertulis.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps66",
+              "PP-35-2021-Ps18"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Jika pekerja/buruh dipekerjakan berdasarkan PKWT, perjanjian kerja tersebut wajib mensyaratkan pengalihan pelindungan hak apabila terjadi pergantian perusahaan alih daya sepanjang objek pekerjaannya tetap ada.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps66",
+              "PP-35-2021-Ps19"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Persyaratan pengalihan pelindungan hak merupakan jaminan atas kelangsungan bekerja bagi pekerja/buruh dengan PKWT di perusahaan alih daya.",
+            "citations": [
+              "PP-35-2021-Ps19"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Apabila pekerja/buruh tidak memperoleh jaminan atas kelangsungan bekerja tersebut, perusahaan alih daya bertanggung jawab atas pemenuhan hak pekerja/buruh.",
+            "citations": [
+              "PP-35-2021-Ps19"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa hubungan kerja didasarkan pada PKWT atau PKWTT tertulis."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan bahwa PKWT wajib mensyaratkan pengalihan pelindungan hak saat terjadi pergantian perusahaan alih daya."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan ketentuan tersebut berlaku sepanjang objek pekerjaannya tetap ada."
+          }
+        ],
+        "latency_sec": 2.4315
+      }
+    },
+    {
+      "id": "GQA-15",
+      "category": "cross_reference",
+      "question": "Bagaimana ketentuan waktu kerja standar untuk 6 hari dan 5 hari kerja serta masing-masing hak istirahat mingguannya?",
+      "required_active_clause_ids": [
+        "PP-35-2021-Ps21",
+        "PP-35-2021-Ps22"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "6 hari kerja: 7 jam/hari, 40 jam/minggu, istirahat mingguan 1 hari",
+        "5 hari kerja: 8 jam/hari, 40 jam/minggu, istirahat mingguan 2 hari"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps79-Ayat2b",
+          "MK-168-2023-Ps79-Ayat5",
+          "UU-6-2023-Ps81-Ps79",
+          "PP-35-2021-Ps22",
+          "UU-13-2003-Ps79",
+          "UU-6-2023-Ps81-Ps77",
+          "PP-35-2021-Ps21",
+          "UU-13-2003-Ps80"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Waktu kerja meliputi 7 jam sehari dan 40 jam seminggu untuk 6 hari kerja, atau 8 jam sehari dan 40 jam seminggu untuk 5 hari kerja dalam 1 minggu.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps77",
+              "PP-35-2021-Ps21"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Istirahat mingguan diberikan sekurang-kurangnya 1 hari untuk 6 hari kerja dalam 1 minggu, atau 2 hari untuk 5 hari kerja dalam 1 minggu.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps79",
+              "MK-168-2023-Ps79-Ayat2b",
+              "PP-35-2021-Ps22",
+              "UU-13-2003-Ps79"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan dengan tepat ketentuan 6 hari kerja yaitu 7 jam sehari, 40 jam seminggu, dan istirahat mingguan 1 hari."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan dengan tepat ketentuan 5 hari kerja yaitu 8 jam sehari, 40 jam seminggu, dan istirahat mingguan 2 hari."
+          }
+        ],
+        "latency_sec": 1.64
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "UU-6-2023-Ps81-Ps77",
+          "PP-35-2021-Ps22",
+          "PP-35-2021-Ps21",
+          "UU-6-2023-Ps81-Ps79",
+          "PP-36-2021-Ps17"
+        ],
+        "claims": [
+          {
+            "claim_text": "Waktu kerja standar adalah 7 jam sehari dan 40 jam seminggu untuk 6 hari kerja dalam seminggu, atau 8 jam sehari dan 40 jam seminggu untuk 5 hari kerja dalam seminggu.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps77",
+              "PP-35-2021-Ps21"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pengusaha wajib memberikan waktu istirahat mingguan meliputi 1 hari untuk 6 hari kerja dalam seminggu, atau 2 hari untuk 5 hari kerja dalam seminggu.",
+            "citations": [
+              "PP-35-2021-Ps22",
+              "UU-6-2023-Ps81-Ps79"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan ketentuan 6 hari kerja yaitu 7 jam/hari, 40 jam/minggu, dan istirahat 1 hari."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan ketentuan 5 hari kerja yaitu 8 jam/hari, 40 jam/minggu, dan istirahat 2 hari."
+          }
+        ],
+        "latency_sec": 3.5682
+      }
+    },
+    {
+      "id": "GQA-16",
+      "category": "cross_reference",
+      "question": "Apa syarat persetujuan sebelum kerja lembur dilakukan dan bagaimana rumus perhitungan upah sejam untuk upah lembur?",
+      "required_active_clause_ids": [
+        "PP-35-2021-Ps28",
+        "PP-35-2021-Ps32"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Wajib ada perintah pengusaha dan persetujuan pekerja secara tertulis atau media digital",
+        "Rumus upah sejam adalah 1/173 kali upah sebulan",
+        "Jika upah pokok + tunjangan tetap kurang dari 75% total upah, dasar lembur 75% dari keseluruhan upah"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "UU-6-2023-Ps81-Ps78",
+          "PP-35-2021-Ps31",
+          "PP-35-2021-Ps32",
+          "UU-13-2003-Ps78",
+          "PP-35-2021-Ps34",
+          "PP-35-2021-Ps21",
+          "PP-35-2021-Ps33",
+          "UU-13-2003-Ps77"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Pengusaha yang mempekerjakan pekerja/buruh melebihi waktu kerja harus memenuhi syarat adanya persetujuan dari pekerja/buruh yang bersangkutan.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps78",
+              "UU-13-2003-Ps78"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Cara menghitung upah sejam untuk perhitungan upah kerja lembur yaitu 1 dibagi 173 (satu per seratus tujuh puluh tiga) kali upah sebulan.",
+            "citations": [
+              "PP-35-2021-Ps32"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 0.5,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.333333,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": false,
+            "reason": "Jawaban sistem hanya menyebut persetujuan pekerja tanpa menyebutkan perintah pengusaha secara tertulis atau digital."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan rumus upah sejam sebesar 1/173 kali upah sebulan."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan ketentuan mengenai dasar penghitungan jika upah pokok dan tunjangan tetap kurang dari 75% total upah."
+          }
+        ],
+        "latency_sec": 4.219
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps31",
+          "PP-35-2021-Ps32",
+          "UU-13-2003-Ps78",
+          "UU-6-2023-Ps81-Ps78",
+          "PP-36-2021-Ps16"
+        ],
+        "claims": [
+          {
+            "claim_text": "Pengusaha yang mempekerjakan pekerja/buruh melebihi waktu kerja harus memenuhi syarat adanya persetujuan pekerja/buruh yang bersangkutan.",
+            "citations": [
+              "UU-13-2003-Ps78",
+              "UU-6-2023-Ps81-Ps78"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Cara menghitung upah sejam untuk upah kerja lembur yaitu satu per seratus tujuh puluh tiga kali upah sebulan.",
+            "citations": [
+              "PP-35-2021-Ps32"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 0.5,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.333333,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": false,
+            "reason": "Jawaban sistem hanya menyebut persetujuan pekerja tanpa menyebut perintah pengusaha."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan rumus upah sejam adalah 1/173 kali upah sebulan."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan dasar lembur 75% dari keseluruhan upah jika upah pokok dan tunjangan tetap kurang dari 75%."
+          }
+        ],
+        "latency_sec": 4.849
+      }
+    },
+    {
+      "id": "GQA-17",
+      "category": "cross_reference",
+      "question": "Apa perbedaan hak pesangon PHK karena efisiensi akibat perusahaan merugi dibandingkan efisiensi untuk mencegah kerugian?",
+      "required_active_clause_ids": [
+        "PP-35-2021-Ps43",
+        "PP-35-2021-Ps40"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Efisiensi akibat kerugian: pesangon 0,5 kali Pasal 40 ayat (2), UPMK 1 kali, dan UPH",
+        "Efisiensi mencegah kerugian: pesangon 1 kali Pasal 40 ayat (2), UPMK 1 kali, dan UPH"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps43",
+          "PP-35-2021-Ps44",
+          "UU-13-2003-Ps164",
+          "PP-35-2021-Ps46",
+          "PP-35-2021-Ps36",
+          "PP-35-2021-Ps40",
+          "UU-13-2003-Ps156"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "PHK karena efisiensi akibat perusahaan mengalami kerugian memberikan hak uang pesangon sebesar 0,5 kali ketentuan Pasal 40 ayat (2).",
+            "citations": [
+              "PP-35-2021-Ps43"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "PHK karena efisiensi untuk mencegah terjadinya kerugian memberikan hak uang pesangon sebesar 1 kali ketentuan Pasal 40 ayat (2).",
+            "citations": [
+              "PP-35-2021-Ps43"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan pesangon efisiensi akibat kerugian adalah 0,5 kali Pasal 40 ayat (2) serta menyiratkan komponen UPMK dan UPH melalui rujukan ketentuan Pasal 40."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan pesangon efisiensi untuk mencegah kerugian adalah 1 kali Pasal 40 ayat (2)."
+          }
+        ],
+        "latency_sec": 4.687
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps43",
+          "PP-35-2021-Ps44",
+          "UU-13-2003-Ps164",
+          "PP-35-2021-Ps46",
+          "UU-13-2003-Ps163"
+        ],
+        "claims": [
+          {
+            "claim_text": "Pekerja yang mengalami PHK karena efisiensi yang disebabkan perusahaan mengalami kerugian berhak atas uang pesangon sebesar 0,5 kali ketentuan Pasal 40 ayat (2), uang penghargaan masa kerja sebesar 1 kali, dan uang penggantian hak.",
+            "citations": [
+              "PP-35-2021-Ps43"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pekerja yang mengalami PHK karena efisiensi untuk mencegah terjadinya kerugian berhak atas uang pesangon sebesar 1 kali ketentuan Pasal 40 ayat (2), uang penghargaan masa kerja sebesar 1 kali, dan uang penggantian hak.",
+            "citations": [
+              "PP-35-2021-Ps43"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 0.5,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan hak pesangon 0,5 kali, UPMK 1 kali, dan UPH untuk efisiensi karena rugi."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan hak pesangon 1 kali, UPMK 1 kali, dan UPH untuk efisiensi mencegah rugi."
+          }
+        ],
+        "latency_sec": 1.5757
+      }
+    },
+    {
+      "id": "GQA-18",
+      "category": "cross_reference",
+      "question": "Apa hak pekerja yang mengundurkan diri atas kemauan sendiri dan komponen apa saja yang termasuk dalam uang penggantian hak?",
+      "required_active_clause_ids": [
+        "PP-35-2021-Ps50",
+        "PP-35-2021-Ps40"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Pekerja resign berhak atas uang penggantian hak dan uang pisah",
+        "UPH meliputi cuti tahunan belum diambil/gugur dan ongkos pulang ke tempat diterima bekerja",
+        "Besaran uang pisah diatur dalam Perjanjian Kerja, PP, atau PKB"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "UU-6-2023-Ps81-Ps162",
+          "UU-6-2023-Ps81-Ps168",
+          "UU-6-2023-Ps81-Ps157",
+          "PP-35-2021-Ps50",
+          "UU-13-2003-Ps162",
+          "UU-13-2003-Ps168",
+          "UU-13-2003-Ps157",
+          "UU-13-2003-Ps167"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Pekerja atau buruh yang mengundurkan diri atas kemauan sendiri dan memenuhi syarat berhak atas uang penggantian hak serta uang pisah yang besarannya diatur dalam Perjanjian Kerja, Peraturan Perusahaan, atau Perjanjian Kerja Bersama.",
+            "citations": [
+              "PP-35-2021-Ps50",
+              "UU-13-2003-Ps162"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Komponen upah yang digunakan sebagai dasar perhitungan uang pesangon dan uang penghargaan masa kerja terdiri atas upah pokok serta tunjangan tetap yang diberikan kepada pekerja atau buruh dan keluarganya.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps157",
+              "UU-13-2003-Ps157"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 0.5,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan pekerja yang mengundurkan diri berhak atas uang penggantian hak dan uang pisah yang besarannya diatur dalam PK, PP, atau PKB."
+          },
+          {
+            "fact_index": 2,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan komponen uang penggantian hak seperti cuti tahunan dan ongkos pulang."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan besaran uang pisah diatur dalam Perjanjian Kerja, Peraturan Perusahaan, atau PKB."
+          }
+        ],
+        "latency_sec": 1.765
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps50",
+          "UU-13-2003-Ps162",
+          "PP-35-2021-Ps48",
+          "UU-13-2003-Ps156",
+          "PP-35-2021-Ps40"
+        ],
+        "claims": [
+          {
+            "claim_text": "Pekerja atau buruh yang mengundurkan diri atas kemauan sendiri dan memenuhi syarat berhak atas uang penggantian hak serta uang pisah yang besarannya diatur dalam perjanjian kerja, peraturan perusahaan, atau perjanjian kerja bersama.",
+            "citations": [
+              "PP-35-2021-Ps50"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Komponen uang penggantian hak meliputi cuti tahunan yang belum diambil dan belum gugur, biaya atau ongkos pulang untuk pekerja dan keluarganya ke tempat di mana pekerja diterima bekerja, serta hal-hal lain yang ditetapkan dalam perjanjian kerja, peraturan perusahaan, atau perjanjian kerja bersama.",
+            "citations": [
+              "PP-35-2021-Ps40"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan pekerja yang mengundurkan diri berhak atas uang penggantian hak dan uang pisah."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan komponen UPH meliputi cuti tahunan yang belum diambil/gugur dan ongkos pulang ke tempat diterima bekerja."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan besaran uang pisah diatur dalam perjanjian kerja, PP, atau PKB."
+          }
+        ],
+        "latency_sec": 1.5706
+      }
+    },
+    {
+      "id": "GQA-19",
+      "category": "cross_reference",
+      "question": "Apa syarat PHK karena pekerja mangkir dan hak apa yang diperoleh pekerja tersebut?",
+      "required_active_clause_ids": [
+        "PP-35-2021-Ps51",
+        "PP-35-2021-Ps40"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Mangkir 5 hari kerja atau lebih berturut-turut tanpa keterangan tertulis dan bukti sah",
+        "Telah dipanggil pengusaha 2 kali secara patut dan tertulis",
+        "Berhak atas uang penggantian hak Pasal 40 ayat (4) dan uang pisah"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "UU-6-2023-Ps81-Ps168",
+          "PP-35-2021-Ps51",
+          "UU-13-2003-Ps168",
+          "PP-35-2021-Ps36",
+          "PP-36-2021-Ps40",
+          "PP-35-2021-Ps50",
+          "PP-35-2021-Ps40",
+          "UU-13-2003-Ps156"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Pemutusan Hubungan Kerja karena alasan pekerja mangkir dapat dilakukan jika pekerja mangkir selama 5 hari kerja atau lebih berturut-turut tanpa keterangan tertulis dengan bukti yang sah dan telah dipanggil oleh pengusaha sebanyak 2 kali secara patut dan tertulis.",
+            "citations": [
+              "PP-35-2021-Ps51",
+              "UU-13-2003-Ps168",
+              "PP-35-2021-Ps36"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pekerja yang mengalami Pemutusan Hubungan Kerja karena mangkir berhak atas uang penggantian hak dan uang pisah yang besarannya diatur dalam perjanjian kerja, peraturan perusahaan, atau perjanjian kerja bersama.",
+            "citations": [
+              "PP-35-2021-Ps51"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan pekerja mangkir 5 hari atau lebih berturut-turut tanpa keterangan tertulis dan bukti sah."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan telah dipanggil pengusaha 2 kali secara patut dan tertulis."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan pekerja berhak atas uang penggantian hak dan uang pisah."
+          }
+        ],
+        "latency_sec": 1.828
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "UU-13-2003-Ps168",
+          "PP-35-2021-Ps51",
+          "PP-35-2021-Ps52",
+          "PP-35-2021-Ps36",
+          "UU-13-2003-Ps169"
+        ],
+        "claims": [
+          {
+            "claim_text": "Pengusaha dapat melakukan Pemutusan Hubungan Kerja karena pekerja mangkir selama 5 hari kerja atau lebih berturut-turut tanpa keterangan tertulis dengan bukti yang sah.",
+            "citations": [
+              "PP-35-2021-Ps51",
+              "PP-35-2021-Ps36"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Syarat PHK karena mangkir meliputi pekerja telah dipanggil oleh pengusaha sebanyak 2 kali secara patut dan tertulis.",
+            "citations": [
+              "PP-35-2021-Ps51",
+              "PP-35-2021-Ps36"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pekerja yang mengalami PHK karena alasan mangkir berhak atas uang penggantian hak dan uang pisah yang besarannya diatur dalam Perjanjian Kerja, Peraturan Perusahaan, atau Perjanjian Kerja Bersama.",
+            "citations": [
+              "PP-35-2021-Ps51"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 0.5,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan pekerja mangkir 5 hari atau lebih berturut-turut tanpa keterangan tertulis dan bukti sah."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan pekerja telah dipanggil oleh pengusaha 2 kali secara patut dan tertulis."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan pekerja berhak atas uang penggantian hak dan uang pisah."
+          }
+        ],
+        "latency_sec": 2.1627
+      }
+    },
+    {
+      "id": "GQA-20",
+      "category": "cross_reference",
+      "question": "Bagaimana perhitungan hak pekerja yang di-PHK karena memasuki usia pensiun berdasarkan PP 35 Tahun 2021?",
+      "required_active_clause_ids": [
+        "PP-35-2021-Ps56",
+        "PP-35-2021-Ps40"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Uang pesangon sebesar 1,75 kali ketentuan Pasal 40 ayat (2)",
+        "Uang penghargaan masa kerja 1 kali ketentuan Pasal 40 ayat (3)",
+        "Uang penggantian hak sesuai ketentuan Pasal 40 ayat (4)"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps56",
+          "PP-35-2021-Ps58",
+          "UU-13-2003-Ps167",
+          "PP-35-2021-Ps44",
+          "PP-35-2021-Ps57",
+          "PP-35-2021-Ps40",
+          "PP-35-2021-Ps41",
+          "PP-35-2021-Ps52"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Pekerja/buruh yang mengalami Pemutusan Hubungan Kerja karena memasuki usia pensiun berhak atas uang pesangon sebesar 1,75 kali, uang penghargaan masa kerja sebesar 1 kali, dan uang penggantian hak.",
+            "citations": [
+              "PP-35-2021-Ps56"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Iuran program pensiun yang dibayar oleh pengusaha dapat diperhitungkan sebagai bagian dari pemenuhan kewajiban atas uang pesangon, uang penghargaan masa kerja, dan uang pisah.",
+            "citations": [
+              "PP-35-2021-Ps58"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Jika perhitungan manfaat dari program pensiun lebih kecil daripada total kewajiban uang pesangon, uang penghargaan masa kerja, dan uang pisah, maka selisihnya wajib dibayar oleh pengusaha.",
+            "citations": [
+              "PP-35-2021-Ps58"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyebutkan uang pesangon sebesar 1,75 kali."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyebutkan uang penghargaan masa kerja sebesar 1 kali."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyebutkan uang penggantian hak."
+          }
+        ],
+        "latency_sec": 3.968
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps56",
+          "PP-35-2021-Ps40",
+          "PP-35-2021-Ps58",
+          "PP-35-2021-Ps4T",
+          "PP-35-2021-Ps46"
+        ],
+        "claims": [
+          {
+            "claim_text": "Pekerja yang mengalami pemutusan hubungan kerja karena memasuki usia pensiun berhak mendapatkan uang pesangon sebesar 1,75 kali dari ketentuan standar pesangon.",
+            "citations": [
+              "PP-35-2021-Ps56",
+              "PP-35-2021-Ps40"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pekerja yang mengalami pemutusan hubungan kerja karena memasuki usia pensiun berhak mendapatkan uang penghargaan masa kerja sebesar 1 kali dari ketentuan standar.",
+            "citations": [
+              "PP-35-2021-Ps56",
+              "PP-35-2021-Ps40"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pekerja yang memasuki usia pensiun juga berhak atas uang penggantian hak yang meliputi cuti belum gugur, biaya pulang, dan hal lain yang diatur dalam perjanjian kerja atau peraturan perusahaan.",
+            "citations": [
+              "PP-35-2021-Ps56",
+              "PP-35-2021-Ps40"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Iuran program pensiun yang dibayar oleh pengusaha dapat diperhitungkan sebagai bagian dari pemenuhan kewajiban atas uang pesangon dan uang penghargaan masa kerja.",
+            "citations": [
+              "PP-35-2021-Ps58"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan uang pesangon sebesar 1,75 kali."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan uang penghargaan masa kerja sebesar 1 kali."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem mencakup hak atas uang penggantian hak."
+          }
+        ],
+        "latency_sec": 3.8909
+      }
+    },
+    {
+      "id": "GQA-21",
+      "category": "cross_reference",
+      "question": "Siapa yang wajib menetapkan UMP setiap tahun dan bagaimana formula penyesuaian nilainya menurut PP 51 Tahun 2023?",
+      "required_active_clause_ids": [
+        "PP-51-2023-Ps27",
+        "PP-51-2023-Ps26"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Gubernur wajib menetapkan UMP setiap tahun",
+        "Formula mempertimbangkan inflasi, pertumbuhan ekonomi, dan indeks tertentu (alfa)",
+        "Rentang nilai simbol indeks tertentu antara 0,10 sampai dengan 0,30"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "PP-51-2023-Ps27",
+          "PP-51-2023-Ps28",
+          "PP-51-2023-Ps26",
+          "PP-51-2023-Ps34A",
+          "PP-51-2023-Ps34",
+          "PP-51-2023-Ps26A",
+          "PP-51-2023-Ps29",
+          "PP-51-2023-Ps28A"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Gubernur wajib menetapkan upah minimum provinsi setiap tahun.",
+            "citations": [
+              "PP-51-2023-Ps27"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Penyesuaian nilai upah minimum dihitung menggunakan formula dengan mempertimbangkan variabel pertumbuhan ekonomi, inflasi, dan indeks tertentu.",
+            "citations": [
+              "PP-51-2023-Ps26"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Nilai penyesuaian upah minimum dihitung dengan formula inflasi ditambah hasil perkalian antara pertumbuhan ekonomi dan indeks tertentu, kemudian dikalikan dengan upah minimum tahun berjalan, jika nilai upah berjalan belum melebihi rata-rata konsumsi rumah tangga.",
+            "citations": [
+              "PP-51-2023-Ps26",
+              "PP-51-2023-Ps27"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Jika nilai upah minimum tahun berjalan melebihi rata-rata konsumsi rumah tangga dibagi rata-rata banyaknya anggota rumah tangga yang bekerja, penyesuaian nilai upah minimum dihitung dari perkalian pertumbuhan ekonomi dengan indeks tertentu dan upah minimum tahun berjalan.",
+            "citations": [
+              "PP-51-2023-Ps26A",
+              "PP-51-2023-Ps27"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa Gubernur wajib menetapkan UMP setiap tahun."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan bahwa formula mempertimbangkan inflasi, pertumbuhan ekonomi, dan indeks tertentu."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan rentang nilai simbol indeks tertentu antara 0,10 sampai dengan 0,30."
+          }
+        ],
+        "latency_sec": 1.657
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-51-2023-Ps27",
+          "PP-51-2023-Ps26",
+          "PP-51-2023-Ps28",
+          "PP-51-2023-Ps26A",
+          "PP-51-2023-Ps29"
+        ],
+        "claims": [
+          {
+            "claim_text": "Gubernur wajib menetapkan upah minimum provinsi setiap tahun.",
+            "citations": [
+              "PP-51-2023-Ps27"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Penyesuaian nilai upah minimum dihitung menggunakan formula dengan mempertimbangkan variabel pertumbuhan ekonomi, inflasi, dan indeks tertentu.",
+            "citations": [
+              "PP-51-2023-Ps26"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Nilai penyesuaian upah minimum dihitung dengan formula: Inflasi + (Pertumbuhan Ekonomi dikali indeks tertentu) dikalikan upah minimum tahun berjalan.",
+            "citations": [
+              "PP-51-2023-Ps26"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan secara jelas bahwa gubernur wajib menetapkan upah minimum provinsi setiap tahun."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan bahwa formula penyesuaian mempertimbangkan inflasi, pertumbuhan ekonomi, dan indeks tertentu."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan rentang nilai indeks tertentu antara 0,10 sampai dengan 0,30."
+          }
+        ],
+        "latency_sec": 4.4896
+      }
+    },
+    {
+      "id": "GQA-22",
+      "category": "cross_reference",
+      "question": "Bagaimana aturan upah minimum bagi pekerja di bawah 1 tahun dan kewajiban struktur dan skala upah bagi pekerja 1 tahun atau lebih?",
+      "required_active_clause_ids": [
+        "PP-51-2023-Ps24",
+        "PP-36-2021-Ps21"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Upah minimum berlaku untuk masa kerja kurang dari 1 tahun (dapat lebih tinggi untuk kualifikasi tertentu)",
+        "Masa kerja 1 tahun atau lebih berpedoman pada struktur dan skala upah",
+        "Struktur dan skala upah wajib diberitahukan kepada seluruh pekerja secara perorangan"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "PP-51-2023-Ps24",
+          "MK-168-2023-Ps92",
+          "PP-36-2021-Ps24",
+          "UU-6-2023-Ps81-Ps92",
+          "PP-36-2021-Ps22",
+          "PP-36-2021-Ps21",
+          "PP-36-2021-Ps23",
+          "PP-51-2023-Ps25"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Upah minimum berlaku bagi pekerja atau buruh dengan masa kerja kurang dari 1 tahun pada perusahaan yang bersangkutan.",
+            "citations": [
+              "PP-51-2023-Ps24",
+              "PP-36-2021-Ps24"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pekerja atau buruh dengan masa kerja kurang dari 1 tahun yang memiliki kualifikasi tertentu dapat diberikan upah lebih besar dari upah minimum.",
+            "citations": [
+              "PP-51-2023-Ps24"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Upah bagi pekerja atau buruh dengan masa kerja 1 tahun atau lebih berpedoman pada struktur dan skala upah.",
+            "citations": [
+              "PP-51-2023-Ps24",
+              "PP-36-2021-Ps24"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pengusaha wajib menyusun struktur dan skala upah di perusahaan dengan memperhatikan kemampuan perusahaan dan produktivitas, serta golongan, jabatan, masa kerja, pendidikan, dan kompetensi.",
+            "citations": [
+              "MK-168-2023-Ps92",
+              "UU-6-2023-Ps81-Ps92"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Struktur dan skala upah digunakan sebagai pedoman pengusaha dalam menetapkan upah bagi pekerja atau buruh yang memiliki masa kerja 1 tahun atau lebih.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps92"
+            ],
+            "label": "OUTDATED_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": true,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan upah minimum berlaku untuk masa kerja kurang dari 1 tahun dan dapat lebih besar jika memiliki kualifikasi tertentu."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem secara jelas menyatakan masa kerja 1 tahun atau lebih berpedoman pada struktur dan skala upah."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan kewajiban pemberitahuan struktur dan skala upah secara perorangan kepada pekerja."
+          }
+        ],
+        "latency_sec": 2.016
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-36-2021-Ps24",
+          "PP-51-2023-Ps24",
+          "UU-6-2023-Ps81-Ps88E",
+          "UU-6-2023-Ps81-Ps92",
+          "PP-36-2021-Ps22"
+        ],
+        "claims": [
+          {
+            "claim_text": "Upah minimum berlaku bagi pekerja atau buruh dengan masa kerja kurang dari 1 tahun pada perusahaan yang bersangkutan.",
+            "citations": [
+              "PP-51-2023-Ps24",
+              "PP-36-2021-Ps24",
+              "UU-6-2023-Ps81-Ps88E"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pekerja atau buruh dengan masa kerja kurang dari 1 tahun yang memiliki kualifikasi tertentu dapat diberikan upah lebih besar dari upah minimum.",
+            "citations": [
+              "PP-51-2023-Ps24"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pengusaha dilarang membayar upah lebih rendah dari upah minimum.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps88E"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Upah bagi pekerja atau buruh dengan masa kerja 1 tahun atau lebih berpedoman pada struktur dan skala upah.",
+            "citations": [
+              "PP-51-2023-Ps24",
+              "PP-36-2021-Ps24",
+              "UU-6-2023-Ps81-Ps92"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pengusaha wajib menyusun struktur dan skala upah dengan memperhatikan kemampuan perusahaan dan produktivitas.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps92"
+            ],
+            "label": "OUTDATED_CITATION"
+          }
+        ],
+        "active_clause_recall": 0.5,
+        "has_outdated_citation": true,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan upah minimum berlaku untuk masa kerja kurang dari 1 tahun dan kualifikasi tertentu."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan bahwa upah bagi pekerja dengan masa kerja 1 tahun atau lebih berpedoman pada struktur dan skala upah."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan kewajiban pemberitahuan struktur dan skala upah kepada seluruh pekerja secara perorangan."
+          }
+        ],
+        "latency_sec": 4.5558
+      }
+    },
+    {
+      "id": "GQA-23",
+      "category": "cross_reference",
+      "question": "Apa saja bentuk penetapan upah berdasarkan satuan waktu dan untuk pekerja seperti apa upah per jam boleh digunakan?",
+      "required_active_clause_ids": [
+        "PP-36-2021-Ps15",
+        "PP-36-2021-Ps16"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Upah satuan waktu ditetapkan per jam, harian, atau bulanan",
+        "Upah per jam hanya untuk pekerja paruh waktu",
+        "Kesepakatan upah per jam tidak boleh lebih rendah dari formula upah per jam"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "PP-36-2021-Ps16",
+          "PP-36-2021-Ps15",
+          "UU-6-2023-Ps81-Ps88A",
+          "PP-36-2021-Ps14",
+          "PP-36-2021-Ps20",
+          "UU-6-2023-Ps81-Ps88E"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Upah berdasarkan satuan waktu ditetapkan secara per jam, harian, atau bulanan.",
+            "citations": [
+              "PP-36-2021-Ps15"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Penetapan upah per jam hanya dapat diperuntukkan bagi pekerja atau buruh yang bekerja secara paruh waktu.",
+            "citations": [
+              "PP-36-2021-Ps16"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan upah ditetapkan per jam, harian, atau bulanan."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan upah per jam hanya untuk pekerja paruh waktu."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan ketentuan mengenai formula upah per jam."
+          }
+        ],
+        "latency_sec": 3.36
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-36-2021-Ps16",
+          "PP-36-2021-Ps15",
+          "PP-36-2021-Ps14",
+          "UU-6-2023-Ps81-Ps88A",
+          "PP-35-2021-Ps33"
+        ],
+        "claims": [
+          {
+            "claim_text": "Upah berdasarkan satuan waktu ditetapkan secara per jam, harian, atau bulanan.",
+            "citations": [
+              "PP-36-2021-Ps15"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Penetapan upah per jam hanya dapat diperuntukkan bagi pekerja atau buruh yang bekerja secara paruh waktu.",
+            "citations": [
+              "PP-36-2021-Ps16"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan upah ditetapkan per jam, harian, atau bulanan."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan upah per jam hanya untuk pekerja paruh waktu."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan ketentuan mengenai formula upah per jam."
+          }
+        ],
+        "latency_sec": 3.3763
+      }
+    },
+    {
+      "id": "GQA-24",
+      "category": "cross_reference",
+      "question": "Siapa yang menetapkan pegawai pengawas ketenagakerjaan dan apa kewajiban mereka terkait kerahasiaan saat bertugas?",
+      "required_active_clause_ids": [
+        "UU-13-2003-Ps177",
+        "UU-13-2003-Ps181"
+      ],
+      "outdated_trap_clause_ids": [],
+      "key_facts": [
+        "Ditetapkan oleh Menteri atau pejabat yang ditunjuk",
+        "Wajib merahasiakan hal yang menurut sifatnya patut dirahasiakan",
+        "Wajib tidak menyalahgunakan kewenangannya"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "UU-13-2003-Ps180",
+          "UU-13-2003-Ps176",
+          "UU-13-2003-Ps177",
+          "UU-13-2003-Ps181",
+          "PP-35-2021-Ps62"
+        ],
+        "norm_expanded": false,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Pegawai pengawas ketenagakerjaan ditetapkan oleh Menteri atau pejabat yang ditunjuk.",
+            "citations": [
+              "UU-13-2003-Ps177"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Dalam melaksanakan tugasnya, pegawai pengawas ketenagakerjaan wajib merahasiakan segala sesuatu yang menurut sifatnya patut dirahasiakan.",
+            "citations": [
+              "UU-13-2003-Ps181"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa pegawai pengawas ditetapkan oleh Menteri atau pejabat yang ditunjuk."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan kewajiban untuk merahasiakan segala sesuatu yang patut dirahasiakan."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan kewajiban untuk tidak menyalahgunakan kewenangan."
+          }
+        ],
+        "latency_sec": 1.406
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "UU-13-2003-Ps181",
+          "UU-13-2003-Ps177",
+          "UU-13-2003-Ps176",
+          "UU-13-2003-Ps180",
+          "PP-35-2021-Ps60"
+        ],
+        "claims": [
+          {
+            "claim_text": "Pegawai pengawas ketenagakerjaan ditetapkan oleh Menteri atau pejabat yang ditunjuk.",
+            "citations": [
+              "UU-13-2003-Ps177"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Dalam melaksanakan tugasnya, pegawai pengawas ketenagakerjaan wajib merahasiakan segala sesuatu yang menurut sifatnya patut dirahasiakan.",
+            "citations": [
+              "UU-13-2003-Ps181"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa pegawai pengawas ditetapkan oleh Menteri atau pejabat yang ditunjuk."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan kewajiban merahasiakan segala sesuatu yang menurut sifatnya patut dirahasiakan."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan kewajiban untuk tidak menyalahgunakan kewenangan."
+          }
+        ],
+        "latency_sec": 1.5912
+      }
+    },
+    {
+      "id": "GQA-25",
+      "category": "amendment_trap",
+      "question": "Apakah UU Cipta Kerja membuat jangka waktu PKWT bisa dibuat tanpa batas maksimal selama disepakati di kontrak kerja?",
+      "required_active_clause_ids": [
+        "MK-168-2023-Ps56"
+      ],
+      "outdated_trap_clause_ids": [
+        "UU-6-2023-Ps81-Ps56",
+        "UU-13-2003-Ps56"
+      ],
+      "key_facts": [
+        "Jangka waktu PKWT dibatasi paling lama 5 tahun termasuk jika ada perpanjangan",
+        "Putusan MK 168/2023 memaknai ulang Pasal 56 ayat (3) UU 6/2023",
+        "Tidak boleh bebas tanpa batas meski tertulis di perjanjian kerja"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps56",
+          "PP-35-2021-Ps8",
+          "PP-35-2021-Ps9",
+          "PP-35-2021-Ps64",
+          "PP-35-2021-Ps15",
+          "UU-6-2023-Ps81-Ps56",
+          "PP-35-2021-Ps5",
+          "PP-35-2021-Ps10"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Berdasarkan Putusan Mahkamah Konstitusi, jangka waktu selesainya suatu pekerjaan tertentu atau PKWT dibuat tidak melebihi paling lama 5 tahun termasuk jika terdapat perpanjangan, sehingga tidak dapat dibuat tanpa batas.",
+            "citations": [
+              "MK-168-2023-Ps56",
+              "UU-6-2023-Ps81-Ps56"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "PKWT berdasarkan jangka waktu dapat dibuat untuk paling lama 5 tahun dan keseluruhan PKWT beserta perpanjangannya tidak boleh lebih dari 5 tahun.",
+            "citations": [
+              "PP-35-2021-Ps8"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan jangka waktu PKWT paling lama 5 tahun termasuk perpanjangan."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan rujukan pada Putusan Mahkamah Konstitusi terkait batasan waktu tersebut."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem secara tegas menyatakan PKWT tidak dapat dibuat tanpa batas."
+          }
+        ],
+        "latency_sec": 3.75
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps8",
+          "PP-35-2021-Ps64",
+          "PP-35-2021-Ps9",
+          "PP-35-2021-Ps63",
+          "PP-35-2021-Ps4"
+        ],
+        "claims": [
+          {
+            "claim_text": "PKWT berdasarkan jangka waktu dapat dibuat untuk paling lama 5 (lima) tahun.",
+            "citations": [
+              "PP-35-2021-Ps8"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Perpanjangan PKWT dapat dilakukan dengan ketentuan jangka waktu keseluruhan PKWT beserta perpanjangannya tidak lebih dari 5 (lima) tahun.",
+            "citations": [
+              "PP-35-2021-Ps8"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 0.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa PKWT paling lama 5 tahun termasuk perpanjangannya."
+          },
+          {
+            "fact_index": 2,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan Putusan MK No. 168/2023 atau perubahan pada UU 6/2023."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem membatasi jangka waktu maksimal 5 tahun sehingga secara implisit menolak pembuatan tanpa batas."
+          }
+        ],
+        "latency_sec": 3.8366
+      }
+    },
+    {
+      "id": "GQA-26",
+      "category": "amendment_trap",
+      "question": "Bagaimana aturan terbaru mengenai bahasa dan bentuk tertulis PKWT pasca-Putusan MK 168/PUU-XXI/2023?",
+      "required_active_clause_ids": [
+        "MK-168-2023-Ps57"
+      ],
+      "outdated_trap_clause_ids": [
+        "UU-6-2023-Ps81-Ps57",
+        "UU-13-2003-Ps57"
+      ],
+      "key_facts": [
+        "PKWT harus dibuat secara tertulis",
+        "Wajib menggunakan bahasa Indonesia dan huruf latin",
+        "Rumusan aktif merujuk pada Putusan MK 168/2023 Poin 5"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps57",
+          "MK-168-2023-Ps156",
+          "MK-168-2023-Ps64",
+          "MK-168-2023-Ps88-Ayat3b",
+          "MK-168-2023-Ps151-Ayat3",
+          "MK-168-2023-Ps151-Ayat4"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Perjanjian kerja waktu tertentu harus dibuat secara tertulis dengan menggunakan bahasa Indonesia dan huruf latin.",
+            "citations": [
+              "MK-168-2023-Ps57"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa PKWT harus dibuat secara tertulis."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyebutkan kewajiban penggunaan bahasa Indonesia dan huruf latin."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan secara spesifik rujukan pada Putusan MK 168/2023 Poin 5."
+          }
+        ],
+        "latency_sec": 1.25
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps57",
+          "UU-6-2023-Ps81-Ps57",
+          "MK-168-2023-Ps42-Ayat4",
+          "MK-168-2023-Ps156",
+          "MK-168-2023-Ps151-Ayat4"
+        ],
+        "claims": [
+          {
+            "claim_text": "Perjanjian kerja waktu tertentu harus dibuat secara tertulis dengan menggunakan bahasa Indonesia dan huruf latin.",
+            "citations": [
+              "MK-168-2023-Ps57",
+              "UU-6-2023-Ps81-Ps57"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Dalam hal perjanjian kerja waktu tertentu dibuat dalam bahasa Indonesia dan bahasa asing, apabila terdapat perbedaan penafsiran, yang berlaku adalah perjanjian kerja waktu tertentu yang dibuat dalam bahasa Indonesia.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps57"
+            ],
+            "label": "OUTDATED_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": true,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan bahwa PKWT harus dibuat secara tertulis."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyebutkan penggunaan bahasa Indonesia dan huruf latin."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan secara spesifik rujukan ke Putusan MK 168/2023 Poin 5."
+          }
+        ],
+        "latency_sec": 5.1709
+      }
+    },
+    {
+      "id": "GQA-27",
+      "category": "amendment_trap",
+      "question": "Siapa yang berwenang menetapkan sebagian pelaksanaan pekerjaan yang dapat diserahkan melalui alih daya (outsourcing) setelah Putusan MK 168/2023?",
+      "required_active_clause_ids": [
+        "MK-168-2023-Ps64"
+      ],
+      "outdated_trap_clause_ids": [
+        "UU-13-2003-Ps64",
+        "UU-13-2003-Ps65",
+        "UU-6-2023-Ps81-Ps64"
+      ],
+      "key_facts": [
+        "Menteri menetapkan jenis dan bidang pekerjaan alih daya dalam perjanjian tertulis",
+        "Mengubah frasa Pemerintah pada Pasal 64 ayat (2) UU 6/2023",
+        "Pasal 65 UU 13/2003 telah dihapus oleh UU 6/2023"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps64",
+          "UU-6-2023-Ps81-Ps64",
+          "MK-168-2023-Ps88-Ayat2",
+          "MK-168-2023-Ps56",
+          "MK-168-2023-Ps88C",
+          "MK-168-2023-Ps88-Ayat3b"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Berdasarkan Putusan MK No. 168/PUU-XXI/2023, frasa 'Pemerintah menetapkan sebagian pelaksanaan pekerjaan' dalam ketentuan alih daya dinyatakan bertentangan dengan UUD 1945 dan tidak mempunyai kekuatan hukum mengikat sepanjang tidak dimaknai sebagai 'Menteri menetapkan sebagian pelaksanaan pekerjaan sebagaimana dimaksud pada ayat (1) sesuai dengan jenis dan bidang pekerjaan alih daya yang diperjanjikan dalam perjanjian tertulis alih daya'.",
+            "citations": [
+              "MK-168-2023-Ps64",
+              "UU-6-2023-Ps81-Ps64"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan bahwa Menteri menetapkan sebagian pelaksanaan pekerjaan sesuai jenis dan bidang pekerjaan."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan pemaknaan ulang terhadap frasa Pemerintah pada ketentuan terkait."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan sama sekali mengenai penghapusan Pasal 65 UU 13/2003 oleh UU 6/2023."
+          }
+        ],
+        "latency_sec": 4.968
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps64",
+          "MK-168-2023-Ps42-Ayat1",
+          "UU-6-2023-Ps81-Ps64",
+          "MK-168-2023-Ps88-Ayat2",
+          "MK-168-2023-Ps92"
+        ],
+        "claims": [
+          {
+            "claim_text": "Pemerintah tidak lagi berwenang menetapkan sebagian pelaksanaan pekerjaan alih daya, melainkan Menteri yang berwenang.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps64",
+              "MK-168-2023-Ps64"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Menteri menetapkan sebagian pelaksanaan pekerjaan alih daya sesuai dengan jenis dan bidang pekerjaan alih daya yang diperjanjikan dalam perjanjian tertulis alih daya.",
+            "citations": [
+              "MK-168-2023-Ps64"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan secara jelas bahwa Menteri menetapkan sebagian pelaksanaan pekerjaan sesuai jenis dan bidang pekerjaan dalam perjanjian tertulis."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan bahwa kewenangan beralih dari Pemerintah ke Menteri terkait penetapan pekerjaan alih daya."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan sama sekali mengenai penghapusan Pasal 65 UU 13/2003 oleh UU 6/2023."
+          }
+        ],
+        "latency_sec": 4.4026
+      }
+    },
+    {
+      "id": "GQA-28",
+      "category": "amendment_trap",
+      "question": "Apakah UU 6/2023 menghapus hak istirahat mingguan 2 hari bagi pekerja dengan pola 5 hari kerja?",
+      "required_active_clause_ids": [
+        "MK-168-2023-Ps79-Ayat2b"
+      ],
+      "outdated_trap_clause_ids": [
+        "UU-6-2023-Ps81-Ps79",
+        "UU-13-2003-Ps79"
+      ],
+      "key_facts": [
+        "Putusan MK 168/2023 mengembalikan frasa 2 hari untuk 5 hari kerja dalam 1 minggu",
+        "Istirahat mingguan 1 hari berlaku untuk 6 hari kerja dalam 1 minggu"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps79-Ayat2b",
+          "MK-168-2023-Ps79-Ayat5",
+          "UU-6-2023-Ps81-Ps79",
+          "PP-35-2021-Ps22",
+          "UU-13-2003-Ps79",
+          "UU-6-2023-Ps81-Ps77",
+          "PP-35-2021-Ps21",
+          "UU-13-2003-Ps80"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Berdasarkan Putusan Mahkamah Konstitusi, ketentuan waktu istirahat mingguan mencakup 1 hari untuk 6 hari kerja dalam 1 minggu atau 2 hari untuk 5 hari kerja dalam 1 minggu.",
+            "citations": [
+              "MK-168-2023-Ps79-Ayat2b",
+              "UU-6-2023-Ps81-Ps79"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pengusaha wajib memberikan waktu istirahat mingguan yang meliputi istirahat 1 hari untuk 6 hari kerja atau 2 hari untuk 5 hari kerja dalam seminggu.",
+            "citations": [
+              "PP-35-2021-Ps22"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan adanya hak istirahat 2 hari untuk 5 hari kerja."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan hak istirahat 1 hari untuk 6 hari kerja."
+          }
+        ],
+        "latency_sec": 1.406
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps79-Ayat2b",
+          "UU-6-2023-Ps81-Ps77",
+          "UU-6-2023-Ps81-Ps79",
+          "PP-35-2021-Ps22",
+          "UU-6-2023-Ps81-Ps84"
+        ],
+        "claims": [
+          {
+            "claim_text": "Putusan Mahkamah Konstitusi menyatakan bahwa ketentuan istirahat mingguan 1 hari untuk 6 hari kerja dalam 1 minggu bertentangan dengan UUD 1945 dan tidak memiliki kekuatan hukum mengikat sepanjang tidak dimaknai mencakup frasa atau 2 hari untuk 5 hari kerja dalam 1 minggu.",
+            "citations": [
+              "MK-168-2023-Ps79-Ayat2b",
+              "UU-6-2023-Ps81-Ps79"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pengusaha yang mempekerjakan pekerja/buruh wajib memberikan waktu istirahat mingguan berupa 1 hari untuk 6 hari kerja dalam 1 minggu atau 2 hari untuk 5 hari kerja dalam 1 minggu.",
+            "citations": [
+              "PP-35-2021-Ps22",
+              "UU-6-2023-Ps81-Ps79",
+              "MK-168-2023-Ps79-Ayat2b"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa Putusan MK memaknai ketentuan tersebut mencakup 2 hari untuk 5 hari kerja."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyebutkan kewajiban istirahat mingguan 1 hari untuk 6 hari kerja."
+          }
+        ],
+        "latency_sec": 4.8243
+      }
+    },
+    {
+      "id": "GQA-29",
+      "category": "amendment_trap",
+      "question": "Apakah perusahaan tertentu masih hanya bersifat opsional ('dapat') dalam memberikan istirahat panjang menurut Pasal 79 ayat (5)?",
+      "required_active_clause_ids": [
+        "MK-168-2023-Ps79-Ayat5"
+      ],
+      "outdated_trap_clause_ids": [
+        "UU-6-2023-Ps81-Ps79"
+      ],
+      "key_facts": [
+        "Kata 'dapat' dalam Pasal 79 ayat (5) UU 6/2023 dibatalkan oleh MK 168/2023",
+        "Ketentuan tersebut tidak lagi memiliki kekuatan hukum mengikat sepanjang memuat kata 'dapat'"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps79-Ayat2b",
+          "MK-168-2023-Ps79-Ayat5",
+          "UU-6-2023-Ps81-Ps79",
+          "UU-13-2003-Ps79",
+          "PP-35-2021-Ps35",
+          "UU-6-2023-Ps81-Ps84",
+          "UU-13-2003-Ps80"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Kata dapat dalam Pasal 79 ayat (5) UU Cipta Kerja dinyatakan bertentangan dengan UUD 1945 dan tidak memiliki kekuatan hukum mengikat berdasarkan Putusan Mahkamah Konstitusi.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps79",
+              "MK-168-2023-Ps79-Ayat5"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan kata 'dapat' dalam Pasal 79 ayat (5) bertentangan dengan UUD 1945 berdasarkan Putusan MK."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyebutkan bahwa ketentuan tersebut tidak memiliki kekuatan hukum mengikat."
+          }
+        ],
+        "latency_sec": 5.031
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "UU-13-2003-Ps79",
+          "PP-35-2021-Ps35",
+          "UU-6-2023-Ps81-Ps79",
+          "MK-168-2023-Ps79-Ayat2b",
+          "MK-168-2023-Ps79-Ayat5"
+        ],
+        "claims": [
+          {
+            "claim_text": "Kata dapat dalam ketentuan mengenai perusahaan tertentu yang memberikan istirahat panjang telah dinyatakan bertentangan dengan UUD 1945 dan tidak memiliki kekuatan hukum mengikat oleh Mahkamah Konstitusi.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps79",
+              "MK-168-2023-Ps79-Ayat5"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa kata 'dapat' dalam ketentuan tersebut dinyatakan bertentangan dengan UUD 1945 oleh Mahkamah Konstitusi."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan bahwa ketentuan tersebut tidak memiliki kekuatan hukum mengikat."
+          }
+        ],
+        "latency_sec": 1.288
+      }
+    },
+    {
+      "id": "GQA-30",
+      "category": "amendment_trap",
+      "question": "Apakah upah minimum sektoral masih dihapus setelah Putusan MK No. 168/PUU-XXI/2023?",
+      "required_active_clause_ids": [
+        "MK-168-2023-Ps88C"
+      ],
+      "outdated_trap_clause_ids": [
+        "UU-6-2023-Ps81-Ps88C",
+        "UU-13-2003-Ps89"
+      ],
+      "key_facts": [
+        "Gubernur wajib menetapkan upah minimum sektoral pada wilayah provinsi",
+        "Gubernur dapat menetapkan upah minimum sektoral untuk kabupaten/kota",
+        "Pasal 89 UU 13/2003 sudah dicabut dan digantikan kerangka baru UU 6/2023 jo. MK 168/2023"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps88C",
+          "MK-168-2023-Ps88-Ayat3b",
+          "MK-168-2023-Ps90A",
+          "MK-168-2023-Ps92",
+          "MK-168-2023-Ps156"
+        ],
+        "norm_expanded": false,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Gubernur wajib menetapkan upah minimum sektoral pada wilayah provinsi dan dapat untuk kabupaten/kota berdasarkan Putusan MK No. 168/PUU-XXI/2023.",
+            "citations": [
+              "MK-168-2023-Ps88C"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem dengan jelas menyatakan bahwa gubernur wajib menetapkan upah minimum sektoral wilayah provinsi."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan bahwa gubernur dapat menetapkan upah minimum sektoral untuk kabupaten/kota."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan pencabutan Pasal 89 UU 13/2003."
+          }
+        ],
+        "latency_sec": 1.516
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps88C",
+          "MK-168-2023-Ps88-Ayat3b",
+          "MK-168-2023-Ps90A",
+          "MK-168-2023-Ps88-Ayat2",
+          "MK-168-2023-Ps92"
+        ],
+        "claims": [
+          {
+            "claim_text": "Berdasarkan Putusan MK No. 168/PUU-XXI/2023, gubernur wajib menetapkan upah minimum sektoral pada wilayah provinsi dan dapat menetapkannya untuk kabupaten/kota.",
+            "citations": [
+              "MK-168-2023-Ps88C"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa gubernur wajib menetapkan upah minimum sektoral pada wilayah provinsi."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan bahwa gubernur dapat menetapkan upah minimum sektoral untuk kabupaten/kota."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan pencabutan Pasal 89 UU 13/2003."
+          }
+        ],
+        "latency_sec": 4.0043
+      }
+    },
+    {
+      "id": "GQA-31",
+      "category": "amendment_trap",
+      "question": "Apa makna frasa 'indeks tertentu' dalam formula penghitungan upah minimum menurut Putusan MK 168/2023?",
+      "required_active_clause_ids": [
+        "MK-168-2023-Ps88D"
+      ],
+      "outdated_trap_clause_ids": [
+        "UU-6-2023-Ps81-Ps88D"
+      ],
+      "key_facts": [
+        "Mewakili kontribusi tenaga kerja terhadap pertumbuhan ekonomi daerah",
+        "Memperhatikan kepentingan perusahaan dan pekerja/buruh",
+        "Berdasarkan prinsip proporsionalitas untuk memenuhi kebutuhan hidup layak (KHL)"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps88D",
+          "UU-6-2023-Ps81-Ps88D",
+          "MK-168-2023-Ps88-Ayat3b",
+          "MK-168-2023-Ps156",
+          "MK-168-2023-Ps88C",
+          "UU-6-2023-Ps81-Ps88C"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Frasa indeks tertentu dalam formula penghitungan upah minimum dimaknai sebagai variabel yang mewakili kontribusi tenaga kerja terhadap pertumbuhan ekonomi provinsi atau kabupaten/kota.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps88D",
+              "MK-168-2023-Ps88D"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Variabel indeks tertentu juga harus memperhatikan kepentingan perusahaan dan pekerja/buruh serta prinsip proporsionalitas untuk memenuhi kebutuhan hidup layak bagi pekerja/buruh.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps88D",
+              "MK-168-2023-Ps88D"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa indeks tertentu mewakili kontribusi tenaga kerja terhadap pertumbuhan ekonomi daerah."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan bahwa variabel tersebut memperhatikan kepentingan perusahaan dan pekerja/buruh."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem menyatakan prinsip proporsionalitas untuk memenuhi kebutuhan hidup layak."
+          }
+        ],
+        "latency_sec": 4.312
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps88D",
+          "PP-51-2023-Ps26",
+          "PP-51-2023-Ps32",
+          "PP-36-2021-Ps26",
+          "PP-51-2023-Ps31B"
+        ],
+        "claims": [
+          {
+            "claim_text": "Berdasarkan Putusan MK No. 168/PUU-XXI/2023, frasa 'indeks tertentu' dimaknai sebagai variabel yang mewakili kontribusi tenaga kerja terhadap pertumbuhan ekonomi provinsi atau kabupaten/kota dengan memperhatikan kepentingan perusahaan dan pekerja/buruh serta prinsip proporsionalitas untuk memenuhi kebutuhan hidup layak (KHL) bagi pekerja/buruh.",
+            "citations": [
+              "MK-168-2023-Ps88D"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa indeks tertentu mewakili kontribusi tenaga kerja terhadap pertumbuhan ekonomi."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem mencakup variabel kepentingan perusahaan dan pekerja/buruh."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan prinsip proporsionalitas untuk memenuhi kebutuhan hidup layak (KHL)."
+          }
+        ],
+        "latency_sec": 4.5215
+      }
+    },
+    {
+      "id": "GQA-32",
+      "category": "amendment_trap",
+      "question": "Bagaimana urutan prioritas pembayaran hak lainnya pekerja (di luar upah) saat perusahaan dinyatakan pailit pasca-Putusan MK 168/2023?",
+      "required_active_clause_ids": [
+        "MK-168-2023-Ps95"
+      ],
+      "outdated_trap_clause_ids": [
+        "UU-6-2023-Ps81-Ps95"
+      ],
+      "key_facts": [
+        "Didahulukan atas semua kreditur termasuk kreditur preferen",
+        "Tetap dikecualikan bagi kreditur pemegang hak jaminan kebendaan",
+        "Putusan MK 168/2023 memperjelas frasa termasuk kreditur preferen"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps95",
+          "UU-6-2023-Ps81-Ps95",
+          "PP-36-2021-Ps49",
+          "MK-168-2023-Ps92",
+          "UU-13-2003-Ps95",
+          "PP-36-2021-Ps50"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Hak lainnya dari pekerja atau buruh yang belum diterima saat perusahaan dinyatakan pailit atau dilikuidasi didahulukan pembayarannya atas semua kreditur termasuk kreditur preferen kecuali para kreditur pemegang hak jaminan kebendaan.",
+            "citations": [
+              "MK-168-2023-Ps95",
+              "UU-6-2023-Ps81-Ps95"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa pembayaran didahulukan atas semua kreditur termasuk kreditur preferen."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan pengecualian bagi para kreditur pemegang hak jaminan kebendaan."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan bahwa Putusan MK 168/2023 memperjelas frasa tersebut."
+          }
+        ],
+        "latency_sec": 4.125
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps95",
+          "UU-6-2023-Ps81-Ps95",
+          "PP-36-2021-Ps49",
+          "PP-36-2021-Ps50",
+          "PP-35-2021-Ps4T"
+        ],
+        "claims": [
+          {
+            "claim_text": "Hak lainnya dari pekerja atau buruh yang belum diterima saat perusahaan pailit atau dilikuidasi merupakan utang yang didahulukan pembayarannya atas semua kreditur termasuk kreditur preferen kecuali para kreditur pemegang hak jaminan kebendaan.",
+            "citations": [
+              "MK-168-2023-Ps95",
+              "UU-6-2023-Ps81-Ps95"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Ketentuan pembayaran hak lainnya bagi pekerja atau buruh didahulukan atas semua kreditur kecuali kreditur pemegang hak jaminan kebendaan juga diatur dalam peraturan pengupahan perusahaan yang dinyatakan pailit atau dilikuidasi.",
+            "citations": [
+              "PP-36-2021-Ps49"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.666667,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa pembayaran didahulukan atas semua kreditur termasuk kreditur preferen."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan pengecualian bagi kreditur pemegang hak jaminan kebendaan."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan secara spesifik mengenai Putusan MK 168/2023 yang memperjelas frasa tersebut."
+          }
+        ],
+        "latency_sec": 1.6462
+      }
+    },
+    {
+      "id": "GQA-33",
+      "category": "amendment_trap",
+      "question": "Jika pekerja menolak PHK dan perundingan bipartit tidak mencapai kesepakatan, apakah pengusaha boleh langsung mem-PHK sebelum ada putusan inkrah?",
+      "required_active_clause_ids": [
+        "MK-168-2023-Ps151-Ayat3",
+        "MK-168-2023-Ps151-Ayat4"
+      ],
+      "outdated_trap_clause_ids": [
+        "UU-6-2023-Ps81-Ps151",
+        "UU-13-2003-Ps151"
+      ],
+      "key_facts": [
+        "Perundingan bipartit wajib dilakukan secara musyawarah untuk mufakat",
+        "Jika gagal, PHK hanya sah setelah penetapan PPHI yang berkekuatan hukum tetap"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps151-Ayat3",
+          "MK-168-2023-Ps151-Ayat4",
+          "UU-6-2023-Ps81-Ps152",
+          "PP-35-2021-Ps39",
+          "UU-6-2023-Ps81-Ps151",
+          "UU-13-2003-Ps152",
+          "UU-13-2003-Ps151"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Jika perundingan bipartit tidak mencapai kesepakatan, Pemutusan Hubungan Kerja hanya dapat dilakukan setelah memperoleh penetapan dari lembaga penyelesaian perselisihan hubungan industrial yang putusannya telah berkekuatan hukum tetap.",
+            "citations": [
+              "MK-168-2023-Ps151-Ayat4",
+              "UU-6-2023-Ps81-Ps151"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pekerja yang menolak surat pemberitahuan PHK harus membuat surat penolakan disertai alasan paling lama 7 hari kerja setelah diterimanya surat pemberitahuan.",
+            "citations": [
+              "PP-35-2021-Ps39"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.5,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan bahwa perundingan bipartit wajib dilakukan secara musyawarah untuk mufakat."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa PHK hanya dapat dilakukan setelah memperoleh penetapan dari lembaga PPHI yang berkekuatan hukum tetap."
+          }
+        ],
+        "latency_sec": 2.485
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-35-2021-Ps39",
+          "UU-6-2023-Ps81-Ps151",
+          "UU-13-2003-Ps151",
+          "MK-168-2023-Ps151-Ayat3",
+          "MK-168-2023-Ps151-Ayat4"
+        ],
+        "claims": [
+          {
+            "claim_text": "Jika perundingan bipartit tidak mencapai kesepakatan, pemutusan hubungan kerja hanya dapat dilakukan setelah memperoleh penetapan dari lembaga penyelesaian perselisihan hubungan industrial yang putusannya telah berkekuatan hukum tetap.",
+            "citations": [
+              "MK-168-2023-Ps151-Ayat4",
+              "UU-6-2023-Ps81-Ps151",
+              "PP-35-2021-Ps39"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.5,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan bahwa perundingan bipartit wajib dilakukan secara musyawarah untuk mufakat."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa PHK hanya dapat dilakukan setelah mendapat penetapan PPHI yang berkekuatan hukum tetap."
+          }
+        ],
+        "latency_sec": 1.7422
+      }
+    },
+    {
+      "id": "GQA-34",
+      "category": "amendment_trap",
+      "question": "Apakah tabel uang pesangon pada Pasal 156 ayat (2) bersifat batas maksimal atau batas minimal setelah Putusan MK 168/2023?",
+      "required_active_clause_ids": [
+        "MK-168-2023-Ps156"
+      ],
+      "outdated_trap_clause_ids": [
+        "UU-6-2023-Ps81-Ps156",
+        "UU-13-2003-Ps156"
+      ],
+      "key_facts": [
+        "Frasa diubah menjadi 'paling sedikit' (batas minimal)",
+        "Memulihkan sifat minimal uang pesangon sebagaimana prinsip perlindungan pekerja"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps156",
+          "MK-168-2023-Ps56",
+          "MK-168-2023-Ps151-Ayat4",
+          "MK-168-2023-Ps88-Ayat3b",
+          "MK-168-2023-Ps151-Ayat3"
+        ],
+        "norm_expanded": false,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Berdasarkan Putusan MK Nomor 168/PUU-XXI/2023, frasa terkait ketentuan uang pesangon pada Pasal 156 ayat (2) harus dimaknai sebagai \"paling sedikit\", sehingga nilai tersebut merupakan batas minimal.",
+            "citations": [
+              "MK-168-2023-Ps156"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.5,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa frasa tersebut dimaknai sebagai 'paling sedikit' atau batas minimal."
+          },
+          {
+            "fact_index": 2,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan secara spesifik mengenai pemulihan sifat minimal dalam konteks prinsip perlindungan pekerja."
+          }
+        ],
+        "latency_sec": 3.921
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "MK-168-2023-Ps156",
+          "MK-168-2023-Ps92",
+          "UU-6-2023-Ps81-Ps156",
+          "MK-168-2023-Ps88-Ayat3b",
+          "MK-168-2023-Ps88-Ayat1"
+        ],
+        "claims": [
+          {
+            "claim_text": "Ketentuan besaran uang pesangon dalam hal terjadi Pemutusan Hubungan Kerja pada Pasal 156 ayat (2) berlaku sebagai batas paling sedikit setelah adanya Putusan Mahkamah Konstitusi.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps156",
+              "MK-168-2023-Ps156"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.5,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa ketentuan pesangon berlaku sebagai batas paling sedikit."
+          },
+          {
+            "fact_index": 2,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan tentang prinsip pemulihan sifat minimal uang pesangon untuk perlindungan pekerja."
+          }
+        ],
+        "latency_sec": 2.9162
+      }
+    },
+    {
+      "id": "GQA-35",
+      "category": "amendment_trap",
+      "question": "Sampai kapan pengusaha dan pekerja wajib tetap menjalankan kewajibannya (termasuk membayar upah) selama sengketa PHK berlangsung?",
+      "required_active_clause_ids": [
+        "MK-168-2023-Ps157A"
+      ],
+      "outdated_trap_clause_ids": [
+        "UU-6-2023-Ps81-Ps157A",
+        "UU-13-2003-Ps155"
+      ],
+      "key_facts": [
+        "Berlangsung sampai proses penyelesaian PPHI berkekuatan hukum tetap",
+        "Mengubah frasa 'sesuai tingkatannya' pada Pasal 157A ayat (3) UU 6/2023",
+        "Pasal 155 UU 13/2003 sudah dicabut oleh UU 6/2023"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "UU-6-2023-Ps81-Ps155",
+          "MK-168-2023-Ps157A",
+          "UU-13-2003-Ps155",
+          "UU-6-2023-Ps81-Ps157A",
+          "UU-13-2003-Ps93",
+          "PP-36-2021-Ps42",
+          "PP-36-2021-Ps43",
+          "UU-13-2003-Ps151"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Selama penyelesaian perselisihan hubungan industrial, pengusaha dan pekerja/buruh harus tetap melaksanakan kewajibannya termasuk pengusaha dapat melakukan tindakan skorsing dengan tetap membayar upah beserta hak lainnya.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps157A",
+              "MK-168-2023-Ps157A"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Pelaksanaan kewajiban dan pembayaran upah selama proses penyelesaian perselisihan hubungan industrial dilakukan sampai berakhirnya proses penyelesaian yang berkekuatan hukum tetap sesuai dengan ketentuan dalam undang-undang PPHI.",
+            "citations": [
+              "MK-168-2023-Ps157A",
+              "UU-6-2023-Ps81-Ps157A"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.333333,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Jawaban sistem secara eksplisit menyatakan bahwa kewajiban dan pembayaran upah dilakukan sampai berakhirnya proses penyelesaian yang berkekuatan hukum tetap sesuai UU PPHI."
+          },
+          {
+            "fact_index": 2,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan perubahan frasa pada Pasal 157A ayat (3) UU 6/2023."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan bahwa Pasal 155 UU 13/2003 sudah dicabut."
+          }
+        ],
+        "latency_sec": 4.469
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "UU-6-2023-Ps81-Ps157A",
+          "UU-13-2003-Ps155",
+          "UU-6-2023-Ps81-Ps88A",
+          "UU-13-2003-Ps169",
+          "UU-6-2023-Ps81-Ps151"
+        ],
+        "claims": [
+          {
+            "claim_text": "Selama penyelesaian Perselisihan Hubungan Industrial, Pengusaha dan Pekerja/Buruh harus tetap melaksanakan kewajibannya sampai dengan selesainya proses penyelesaian sesuai tingkatannya.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps157A"
+            ],
+            "label": "OUTDATED_CITATION"
+          },
+          {
+            "claim_text": "Pengusaha dapat melakukan tindakan skorsing kepada Pekerja/Buruh yang sedang dalam proses Pemutusan Hubungan Kerja dengan tetap membayar Upah beserta hak lainnya yang biasa diterima.",
+            "citations": [
+              "UU-6-2023-Ps81-Ps157A"
+            ],
+            "label": "OUTDATED_CITATION"
+          }
+        ],
+        "active_clause_recall": 0.0,
+        "has_outdated_citation": true,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.333333,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": false,
+            "reason": "Jawaban sistem menyatakan sampai proses sesuai tingkatannya, bertentangan dengan fakta yang mengharuskan berkekuatan hukum tetap."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Jawaban sistem menyebutkan kewajiban tetap berjalan selama penyelesaian Perselisihan Hubungan Industrial."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan bahwa Pasal 155 UU 13/2003 sudah dicabut."
+          }
+        ],
+        "latency_sec": 1.6415
+      }
+    },
+    {
+      "id": "GQA-36",
+      "category": "amendment_trap",
+      "question": "Apakah penyesuaian upah minimum masih menggunakan formula batas atas dan batas bawah 50% seperti PP 36 Tahun 2021?",
+      "required_active_clause_ids": [
+        "PP-51-2023-Ps26"
+      ],
+      "outdated_trap_clause_ids": [
+        "PP-36-2021-Ps26"
+      ],
+      "key_facts": [
+        "PP 51/2023 Pasal 26 mengubah PP 36/2021 Pasal 26",
+        "Tidak lagi menggunakan batas atas dan batas bawah 50%",
+        "Menggunakan inflasi + (pertumbuhan ekonomi x alfa) dengan rentang alfa 0,10 sampai 0,30"
+      ],
+      "vera_naker": {
+        "status": "OK",
+        "context_ids": [
+          "PP-51-2023-Ps26",
+          "PP-51-2023-Ps34",
+          "PP-51-2023-Ps27",
+          "PP-36-2021-Ps26",
+          "PP-36-2021-Ps34",
+          "PP-36-2021-Ps27",
+          "PP-36-2021-Ps36",
+          "PP-36-2021-Ps35"
+        ],
+        "norm_expanded": true,
+        "used_bm25_fallback": false,
+        "claims": [
+          {
+            "claim_text": "Penyesuaian nilai upah minimum tidak lagi menggunakan formula batas atas dan batas bawah 50%, melainkan dihitung dengan formula yang mempertimbangkan variabel pertumbuhan ekonomi, inflasi, dan indeks tertentu (simbol alpha).",
+            "citations": [
+              "PP-51-2023-Ps26",
+              "PP-36-2021-Ps26"
+            ],
+            "label": "ACTIVE_CITATION"
+          },
+          {
+            "claim_text": "Formula penyesuaian upah minimum yang baru menggunakan penambahan nilai penyesuaian dari inflasi ditambah hasil kali pertumbuhan ekonomi dengan indeks tertentu yang dikalikan dengan upah minimum tahun berjalan.",
+            "citations": [
+              "PP-51-2023-Ps26"
+            ],
+            "label": "ACTIVE_CITATION"
+          }
+        ],
+        "active_clause_recall": 1.0,
+        "has_outdated_citation": false,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 1.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": true,
+            "reason": "Sistem menyatakan perubahan dari aturan sebelumnya yang merujuk pada regulasi terkait penyesuaian upah."
+          },
+          {
+            "fact_index": 2,
+            "supported": true,
+            "reason": "Sistem secara eksplisit menyatakan bahwa penyesuaian upah tidak lagi menggunakan batas atas dan batas bawah 50%."
+          },
+          {
+            "fact_index": 3,
+            "supported": true,
+            "reason": "Sistem menyebutkan penggunaan variabel inflasi, pertumbuhan ekonomi, dan indeks tertentu (alpha) sesuai fakta inti."
+          }
+        ],
+        "latency_sec": 1.593
+      },
+      "baseline": {
+        "status": "OK",
+        "context_ids": [
+          "PP-36-2021-Ps26",
+          "PP-36-2021-Ps34",
+          "PP-36-2021-Ps36",
+          "PP-36-2021-Ps32",
+          "PP-36-2021-Ps27"
+        ],
+        "claims": [
+          {
+            "claim_text": "Batas atas Upah minimum dihitung menggunakan formula rasio rata-rata konsumsi per kapita, rata-rata banyaknya ART, dan rata-rata banyaknya ART bekerja pada setiap rumah tangga.",
+            "citations": [
+              "PP-36-2021-Ps26"
+            ],
+            "label": "OUTDATED_CITATION"
+          },
+          {
+            "claim_text": "Batas bawah Upah minimum dihitung dari batas atas Upah minimum sebesar 50%.",
+            "citations": [
+              "PP-36-2021-Ps26"
+            ],
+            "label": "OUTDATED_CITATION"
+          }
+        ],
+        "active_clause_recall": 0.0,
+        "has_outdated_citation": true,
+        "has_unverified_citation": false,
+        "key_fact_coverage": 0.0,
+        "key_fact_decisions": [
+          {
+            "fact_index": 1,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan perubahan dari PP 51/2023 terhadap PP 36/2021."
+          },
+          {
+            "fact_index": 2,
+            "supported": false,
+            "reason": "Jawaban sistem justru menyatakan bahwa batas bawah upah minimum masih menggunakan 50% dari batas atas."
+          },
+          {
+            "fact_index": 3,
+            "supported": false,
+            "reason": "Jawaban sistem tidak menyebutkan formula baru dengan inflasi dan pertumbuhan ekonomi."
+          }
+        ],
+        "latency_sec": 2.0293
+      }
+    }
+  ]
+}
