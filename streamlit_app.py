@@ -334,7 +334,7 @@ def _format_response_meta(response: AskResponse) -> str:
     parts = [f"Waktu proses: {response.latency_ms:.0f} ms"]
     parts.append("Sumber: Cache 5 menit" if response.from_cache else "Sumber: Permintaan langsung")
     if response.norm_expanded:
-        parts.append("Graf amandemen: Diperluas")
+        parts.append("Graf norma: Diperluas")
     if response.used_bm25_fallback:
         parts.append("Mode pencarian: BM25 lokal")
     return " · ".join(parts)

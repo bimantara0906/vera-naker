@@ -108,6 +108,36 @@ def test_verify_claims_all_three_labels_and_strips_fictional() -> None:
     assert results[2].citations == []
 
 
+def test_verify_claims_normalizes_header_wrapped_citations_and_rejects_fake() -> None:
+    clauses = [
+        _node("PP-35-2021-Ps8", status="aktif"),
+        _node("UU-13-2003-Ps59", status="diubah"),
+    ]
+    drafts = [
+        DraftClaim(
+            claim_text="PKWT maksimal 5 tahun.",
+            citations=["[PP-35-2021-Ps8 | STATUS: aktif | DIUBAH_OLEH: -]", "[PP-35-2021-Ps8]"],
+        ),
+        DraftClaim(
+            claim_text="Aturan lama.",
+            citations=["[UU-13-2003-Ps59 | STATUS: diubah | DIUBAH_OLEH: -]"],
+        ),
+        DraftClaim(
+            claim_text="Sitasi fiktif dengan format header.",
+            citations=["[PASAL-FIKTIF-999 | STATUS: aktif | DIUBAH_OLEH: -]"],
+        ),
+    ]
+    results = verify_claims(drafts, clauses)
+    assert results[0].citations == ["PP-35-2021-Ps8"]
+    assert results[0].label == "ACTIVE_CITATION"
+
+    assert results[1].citations == ["UU-13-2003-Ps59"]
+    assert results[1].label == "OUTDATED_CITATION"
+
+    assert results[2].citations == []
+    assert results[2].label == "UNVERIFIED_CITATION"
+
+
 def test_engine_validation_rejects_short_query_without_calling_llm() -> None:
     gen = _SequenceGenerator([])
     engine = VeRAEngine(_make_retriever(), gen)

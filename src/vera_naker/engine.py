@@ -47,7 +47,7 @@ Jawab HANYA berdasarkan pasal-pasal di dalam blok KONTEKS PASAL berikut.
 Aturan wajib:
 1. Jika pertanyaan berada di luar cakupan 6 regulasi inti (misalnya angka nominal UMP/UMK daerah, pajak PPh 21, izin teknis TKA PP 34/2021, teknis klaim JKP PP 37/2021, draf kontrak, atau konsultasi litigasi kasus spesifik) atau tidak dapat dijawab dari pasal konteks, kembalikan in_scope=false, isi out_of_scope_reason singkat, dan kosongkan claims=[].
 2. Jika in_scope=true, susun 1 sampai 5 klaim atomik yang ringkas, akurat, dan berbahasa Indonesia jelas.
-3. Setiap klaim wajib mencantumkan citations berisi satu atau lebih clause_id PERSIS seperti pada header [clause_id | STATUS | DIUBAH_OLEH]. Jangan pernah mengarang clause_id di luar konteks.
+3. Setiap klaim wajib mencantumkan citations berisi kode clause_id SAJA (contoh: "PP-35-2021-Ps8" atau "MK-168-2023-Ps56") — ambil hanya bagian ID sebelum tanda "|" dari header [clause_id | STATUS | DIUBAH_OLEH], TANPA tanda kurung siku [] dan TANPA metadata STATUS/DIUBAH_OLEH. Jangan pernah mengarang clause_id di luar konteks.
 4. Utamakan pasal berstatus 'aktif'. Jika klaim perlu menyebut aturan lama (status 'diubah', 'dicabut', atau 'inkonstitusional_bersyarat') sebagai konteks sejarah, klaim tersebut WAJIB ikut menyertakan clause_id pasal 'aktif' penggantinya pada daftar citations klaim yang sama."""
 
 
@@ -61,6 +61,16 @@ def format_context_for_prompt(clauses: list[ClauseNode]) -> str:
     return "\n\n".join(blocks)
 
 
+def _normalize_citation_id(raw_cid: str) -> str:
+    """Extract bare clause_id if an LLM wraps it in brackets or copies the context header."""
+    cleaned = raw_cid.strip()
+    if cleaned.startswith("[") and cleaned.endswith("]"):
+        cleaned = cleaned[1:-1].strip()
+    if "|" in cleaned:
+        cleaned = cleaned.split("|", 1)[0].strip()
+    return cleaned
+
+
 def verify_claims(
     draft_claims: list[DraftClaim],
     context_clauses: list[ClauseNode],
@@ -70,7 +80,8 @@ def verify_claims(
     verified: list[ClaimResult] = []
 
     for item in draft_claims:
-        valid_cits = [cid for cid in dict.fromkeys(item.citations) if cid in ctx_map]
+        normalized_cits = (_normalize_citation_id(cid) for cid in item.citations)
+        valid_cits = [cid for cid in dict.fromkeys(normalized_cits) if cid in ctx_map]
         if not valid_cits:
             label: ClaimLabel = "UNVERIFIED_CITATION"
         elif any(ctx_map[cid].status == "aktif" for cid in valid_cits):
