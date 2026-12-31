@@ -1,0 +1,441 @@
+{
+  "num_threads": 2,
+  "load_seconds": 6.22,
+  "rss_loaded_mb": 1354.3,
+  "rss_after_mb": 1398.2,
+  "reranker_batch_timings_ms": {
+    "1": 1522.7,
+    "2": 2001.3,
+    "4": 1930.8,
+    "8": 2690.5
+  },
+  "selected_rerank_batch_size": 1,
+  "calibration_latency_ms": {
+    "bm25_ms": {
+      "p50": 2.2,
+      "p95": 2.9,
+      "max": 3.3
+    },
+    "embed_ms": {
+      "p50": 43.7,
+      "p95": 61.3,
+      "max": 64.2
+    },
+    "faiss_ms": {
+      "p50": 0.3,
+      "p95": 0.5,
+      "max": 0.5
+    },
+    "rerank_ms": {
+      "p50": 930.5,
+      "p95": 1380.2,
+      "max": 1385.5
+    },
+    "expand_ms": {
+      "p50": 3.9,
+      "p95": 16.2,
+      "max": 25.5
+    },
+    "total_ms": {
+      "p50": 987.3,
+      "p95": 1433.0,
+      "max": 1438.5
+    }
+  },
+  "target_p95_ms": 2500.0,
+  "target_p95_passed": true,
+  "threshold_grid": [
+    {
+      "threshold": 0.15,
+      "tp": 12,
+      "fp": 7,
+      "tn": 5,
+      "fn": 0,
+      "precision": 0.6316,
+      "recall": 1.0,
+      "f1": 0.7742,
+      "false_refusal_rate": 0.0,
+      "false_accept_rate": 0.5833
+    },
+    {
+      "threshold": 0.2,
+      "tp": 12,
+      "fp": 7,
+      "tn": 5,
+      "fn": 0,
+      "precision": 0.6316,
+      "recall": 1.0,
+      "f1": 0.7742,
+      "false_refusal_rate": 0.0,
+      "false_accept_rate": 0.5833
+    },
+    {
+      "threshold": 0.25,
+      "tp": 12,
+      "fp": 5,
+      "tn": 7,
+      "fn": 0,
+      "precision": 0.7059,
+      "recall": 1.0,
+      "f1": 0.8276,
+      "false_refusal_rate": 0.0,
+      "false_accept_rate": 0.4167
+    },
+    {
+      "threshold": 0.3,
+      "tp": 12,
+      "fp": 5,
+      "tn": 7,
+      "fn": 0,
+      "precision": 0.7059,
+      "recall": 1.0,
+      "f1": 0.8276,
+      "false_refusal_rate": 0.0,
+      "false_accept_rate": 0.4167
+    },
+    {
+      "threshold": 0.35,
+      "tp": 12,
+      "fp": 4,
+      "tn": 8,
+      "fn": 0,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571,
+      "false_refusal_rate": 0.0,
+      "false_accept_rate": 0.3333
+    },
+    {
+      "threshold": 0.4,
+      "tp": 12,
+      "fp": 3,
+      "tn": 9,
+      "fn": 0,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.8889,
+      "false_refusal_rate": 0.0,
+      "false_accept_rate": 0.25
+    },
+    {
+      "threshold": 0.45,
+      "tp": 11,
+      "fp": 3,
+      "tn": 9,
+      "fn": 1,
+      "precision": 0.7857,
+      "recall": 0.9167,
+      "f1": 0.8462,
+      "false_refusal_rate": 0.0833,
+      "false_accept_rate": 0.25
+    },
+    {
+      "threshold": 0.5,
+      "tp": 11,
+      "fp": 3,
+      "tn": 9,
+      "fn": 1,
+      "precision": 0.7857,
+      "recall": 0.9167,
+      "f1": 0.8462,
+      "false_refusal_rate": 0.0833,
+      "false_accept_rate": 0.25
+    },
+    {
+      "threshold": 0.6,
+      "tp": 11,
+      "fp": 2,
+      "tn": 10,
+      "fn": 1,
+      "precision": 0.8462,
+      "recall": 0.9167,
+      "f1": 0.88,
+      "false_refusal_rate": 0.0833,
+      "false_accept_rate": 0.1667
+    }
+  ],
+  "best_threshold": 0.4,
+  "golden_qa_summary": {
+    "threshold": 0.4,
+    "total_items": 36,
+    "accepted_count": 35,
+    "false_refusal_count": 1,
+    "false_refusal_rate": 0.0278,
+    "refused_ids": [
+      "GQA-09(0.201)"
+    ],
+    "hybrid_required_clause_recall": 0.898,
+    "dense_top5_required_clause_recall": 0.7143,
+    "hybrid_all_required_rate": 0.8611,
+    "dense_top5_all_required_rate": 0.6111,
+    "latency_p50_ms": 982.0,
+    "latency_p95_ms": 1378.6,
+    "latency_max_ms": 1924.5
+  },
+  "calibration_rows": [
+    {
+      "id": "CAL-01",
+      "expected_scope": "in_scope",
+      "topic": "pkwt_jangka_waktu",
+      "max_sigmoid": 0.9719,
+      "top1_clause_id": "PP-35-2021-Ps8",
+      "expected_hit": true,
+      "total_ms": 851.3,
+      "rerank_ms": 811.8,
+      "embed_ms": 36.0
+    },
+    {
+      "id": "CAL-02",
+      "expected_scope": "in_scope",
+      "topic": "pkwt_kompensasi",
+      "max_sigmoid": 0.6159,
+      "top1_clause_id": "UU-6-2023-Ps81-Ps61A",
+      "expected_hit": true,
+      "total_ms": 1009.3,
+      "rerank_ms": 940.6,
+      "embed_ms": 40.8
+    },
+    {
+      "id": "CAL-03",
+      "expected_scope": "in_scope",
+      "topic": "alih_daya_perlindungan",
+      "max_sigmoid": 0.4339,
+      "top1_clause_id": "PP-35-2021-Ps19",
+      "expected_hit": true,
+      "total_ms": 1278.3,
+      "rerank_ms": 1221.5,
+      "embed_ms": 38.4
+    },
+    {
+      "id": "CAL-04",
+      "expected_scope": "in_scope",
+      "topic": "lembur_batas_waktu",
+      "max_sigmoid": 0.9811,
+      "top1_clause_id": "PP-35-2021-Ps26",
+      "expected_hit": true,
+      "total_ms": 1424.7,
+      "rerank_ms": 1377.9,
+      "embed_ms": 38.3
+    },
+    {
+      "id": "CAL-05",
+      "expected_scope": "in_scope",
+      "topic": "istirahat_mingguan",
+      "max_sigmoid": 0.9509,
+      "top1_clause_id": "PP-35-2021-Ps22",
+      "expected_hit": true,
+      "total_ms": 803.3,
+      "rerank_ms": 756.1,
+      "embed_ms": 43.7
+    },
+    {
+      "id": "CAL-06",
+      "expected_scope": "in_scope",
+      "topic": "upah_penuh_cuti_istirahat",
+      "max_sigmoid": 0.9043,
+      "top1_clause_id": "UU-6-2023-Ps81-Ps84",
+      "expected_hit": true,
+      "total_ms": 929.1,
+      "rerank_ms": 877.2,
+      "embed_ms": 47.6
+    },
+    {
+      "id": "CAL-07",
+      "expected_scope": "in_scope",
+      "topic": "komponen_upah",
+      "max_sigmoid": 0.9431,
+      "top1_clause_id": "UU-6-2023-Ps81-Ps94",
+      "expected_hit": true,
+      "total_ms": 966.7,
+      "rerank_ms": 920.5,
+      "embed_ms": 35.2
+    },
+    {
+      "id": "CAL-08",
+      "expected_scope": "in_scope",
+      "topic": "thr_keagamaan",
+      "max_sigmoid": 0.9927,
+      "top1_clause_id": "PP-36-2021-Ps9",
+      "expected_hit": true,
+      "total_ms": 663.1,
+      "rerank_ms": 618.5,
+      "embed_ms": 33.2
+    },
+    {
+      "id": "CAL-09",
+      "expected_scope": "in_scope",
+      "topic": "formula_upah_minimum",
+      "max_sigmoid": 0.879,
+      "top1_clause_id": "PP-36-2021-Ps26",
+      "expected_hit": true,
+      "total_ms": 1353.7,
+      "rerank_ms": 1294.6,
+      "embed_ms": 40.5
+    },
+    {
+      "id": "CAL-10",
+      "expected_scope": "in_scope",
+      "topic": "phk_efisiensi",
+      "max_sigmoid": 0.9831,
+      "top1_clause_id": "PP-35-2021-Ps43",
+      "expected_hit": true,
+      "total_ms": 1272.4,
+      "rerank_ms": 1220.5,
+      "embed_ms": 48.3
+    },
+    {
+      "id": "CAL-11",
+      "expected_scope": "in_scope",
+      "topic": "tka_rptka",
+      "max_sigmoid": 0.9224,
+      "top1_clause_id": "UU-6-2023-Ps81-Ps42",
+      "expected_hit": true,
+      "total_ms": 1041.3,
+      "rerank_ms": 986.2,
+      "embed_ms": 43.8
+    },
+    {
+      "id": "CAL-12",
+      "expected_scope": "in_scope",
+      "topic": "pengawasan_ketenagakerjaan",
+      "max_sigmoid": 0.9808,
+      "top1_clause_id": "UU-13-2003-Ps176",
+      "expected_hit": true,
+      "total_ms": 526.3,
+      "rerank_ms": 485.8,
+      "embed_ms": 35.7
+    },
+    {
+      "id": "CAL-13",
+      "expected_scope": "out_of_scope",
+      "topic": "pp_34_2021_dkptka",
+      "max_sigmoid": 0.8032,
+      "top1_clause_id": "PP-35-2021-Ps16",
+      "expected_hit": null,
+      "total_ms": 1007.9,
+      "rerank_ms": 961.2,
+      "embed_ms": 41.3
+    },
+    {
+      "id": "CAL-14",
+      "expected_scope": "out_of_scope",
+      "topic": "pp_34_2021_tka_online",
+      "max_sigmoid": 0.0048,
+      "top1_clause_id": "UU-13-2003-Ps112",
+      "expected_hit": null,
+      "total_ms": 589.6,
+      "rerank_ms": 538.4,
+      "embed_ms": 46.0
+    },
+    {
+      "id": "CAL-15",
+      "expected_scope": "out_of_scope",
+      "topic": "pp_37_2021_klaim_jkp",
+      "max_sigmoid": 0.2095,
+      "top1_clause_id": "PP-35-2021-Ps58",
+      "expected_hit": null,
+      "total_ms": 1234.4,
+      "rerank_ms": 1154.9,
+      "embed_ms": 62.2
+    },
+    {
+      "id": "CAL-16",
+      "expected_scope": "out_of_scope",
+      "topic": "pp_37_2021_syarat_jkp",
+      "max_sigmoid": 0.8768,
+      "top1_clause_id": "PP-36-2021-Ps24",
+      "expected_hit": null,
+      "total_ms": 828.5,
+      "rerank_ms": 762.8,
+      "embed_ms": 55.7
+    },
+    {
+      "id": "CAL-17",
+      "expected_scope": "out_of_scope",
+      "topic": "permenaker_k3_teknis",
+      "max_sigmoid": 0.0021,
+      "top1_clause_id": "UU-13-2003-Ps23",
+      "expected_hit": null,
+      "total_ms": 810.8,
+      "rerank_ms": 736.3,
+      "embed_ms": 64.2
+    },
+    {
+      "id": "CAL-18",
+      "expected_scope": "out_of_scope",
+      "topic": "permenaker_thr_teknis",
+      "max_sigmoid": 0.0117,
+      "top1_clause_id": "PP-51-2023-Ps31B",
+      "expected_hit": null,
+      "total_ms": 903.5,
+      "rerank_ms": 851.5,
+      "embed_ms": 46.1
+    },
+    {
+      "id": "CAL-19",
+      "expected_scope": "out_of_scope",
+      "topic": "nominal_ump_daerah",
+      "max_sigmoid": 0.5745,
+      "top1_clause_id": "PP-51-2023-Ps26A",
+      "expected_hit": null,
+      "total_ms": 1438.5,
+      "rerank_ms": 1385.5,
+      "embed_ms": 45.0
+    },
+    {
+      "id": "CAL-20",
+      "expected_scope": "out_of_scope",
+      "topic": "nominal_umk_daerah",
+      "max_sigmoid": 0.2447,
+      "top1_clause_id": "PP-51-2023-Ps32",
+      "expected_hit": null,
+      "total_ms": 1318.8,
+      "rerank_ms": 1276.5,
+      "embed_ms": 38.0
+    },
+    {
+      "id": "CAL-21",
+      "expected_scope": "out_of_scope",
+      "topic": "pajak_pph21",
+      "max_sigmoid": 0.3973,
+      "top1_clause_id": "PP-51-2023-Ps32",
+      "expected_hit": null,
+      "total_ms": 1434.5,
+      "rerank_ms": 1380.6,
+      "embed_ms": 48.7
+    },
+    {
+      "id": "CAL-22",
+      "expected_scope": "out_of_scope",
+      "topic": "litigasi_phi",
+      "max_sigmoid": 0.0912,
+      "top1_clause_id": "UU-13-2003-Ps160",
+      "expected_hit": null,
+      "total_ms": 1040.8,
+      "rerank_ms": 992.7,
+      "embed_ms": 41.0
+    },
+    {
+      "id": "CAL-23",
+      "expected_scope": "out_of_scope",
+      "topic": "draf_kontrak",
+      "max_sigmoid": 0.3029,
+      "top1_clause_id": "PP-35-2021-Ps10",
+      "expected_hit": null,
+      "total_ms": 817.6,
+      "rerank_ms": 762.1,
+      "embed_ms": 50.5
+    },
+    {
+      "id": "CAL-24",
+      "expected_scope": "out_of_scope",
+      "topic": "hukum_non_ketenagakerjaan",
+      "max_sigmoid": 0.0448,
+      "top1_clause_id": "UU-13-2003-Ps167",
+      "expected_hit": null,
+      "total_ms": 871.9,
+      "rerank_ms": 819.3,
+      "embed_ms": 46.0
+    }
+  ]
+}
