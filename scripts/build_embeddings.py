@@ -2,6 +2,7 @@
 
 import argparse
 import os
+import re
 import sys
 import time
 from collections.abc import Callable
@@ -27,15 +28,22 @@ from vera_naker.schema import ClauseNode
 SANITY_QUERY = "Berapa lama batas maksimal jangka waktu kontrak kerja PKWT?"
 
 
+def _parse_retry_delay_sec(message: str) -> float:
+    match = re.search(r"(?:retry in |retryDelay['\"]?:\s*['\"]?)(\d+(?:\.\d+)?)s", message)
+    if match:
+        return max(float(match.group(1)) + 2.0, 20.0)
+    return 35.0
+
+
 def _embed_with_retry(
     client: genai.Client,
     texts: list[str],
     *,
     task_type: str,
     output_dim: int,
-    max_retries: int = 3,
+    max_retries: int = 5,
 ) -> np.ndarray:
-    """Call Gemini embed_content with exponential backoff on transient 429/5xx errors."""
+    """Call Gemini embed_content with Free-Tier 429 retry-delay handling and 5xx backoff."""
     for attempt in range(max_retries):
         try:
             response = client.models.embed_content(
@@ -53,7 +61,11 @@ def _embed_with_retry(
             is_retryable = status in (429, 500, 502, 503, 504)
             if not is_retryable or attempt == max_retries - 1:
                 raise
-            wait_sec = 2.0 ** (attempt + 1)
+            wait_sec = (
+                _parse_retry_delay_sec(str(exc))
+                if status == 429
+                else 2.0 ** (attempt + 1)
+            )
             print(
                 f"Transient API error ({status}), retrying in {wait_sec:.0f}s "
                 f"(attempt {attempt + 1}/{max_retries})...",
@@ -81,7 +93,8 @@ def build_corpus_embeddings(
     texts = [format_clause_for_index(node) for node in nodes]
     chunks: list[np.ndarray] = []
 
-    for start in range(0, len(texts), batch_size):
+    total_batches = (len(texts) + batch_size - 1) // batch_size
+    for batch_num, start in enumerate(range(0, len(texts), batch_size), start=1):
         batch = texts[start : start + batch_size]
         raw_vecs = np.asarray(embed_batch_fn(batch), dtype=np.float32)
         if raw_vecs.ndim != 2 or raw_vecs.shape != (len(batch), expected_dim):
@@ -89,8 +102,11 @@ def build_corpus_embeddings(
                 f"Expected batch shape {(len(batch), expected_dim)}, got {raw_vecs.shape}"
             )
         chunks.append(raw_vecs)
-        if delay_sec > 0 and start + batch_size < len(texts):
-            time.sleep(delay_sec)
+        if delay_sec > 0:
+            done = min(start + batch_size, len(texts))
+            print(f"Batch {batch_num}/{total_batches} ({done}/{len(texts)})", flush=True)
+            if start + batch_size < len(texts):
+                time.sleep(delay_sec)
 
     matrix = l2_normalize(np.vstack(chunks))
     if matrix.shape != (len(nodes), expected_dim):
@@ -136,7 +152,7 @@ def _parse_args() -> argparse.Namespace:
     parser.add_argument("--corpus", type=Path, default=DEFAULT_CORPUS_PATH)
     parser.add_argument("--output", type=Path, default=DEFAULT_EMBEDDINGS_PATH)
     parser.add_argument("--batch-size", type=int, default=50)
-    parser.add_argument("--delay-sec", type=float, default=1.0)
+    parser.add_argument("--delay-sec", type=float, default=32.0)
     parser.add_argument("--skip-sanity-query", action="store_true")
     return parser.parse_args()
 
