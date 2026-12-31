@@ -18,7 +18,7 @@ Aplikasi tanya-jawab hukum ketenagakerjaan Indonesia berbasis **Lean Norm-Aware 
 ## Arsitektur Ringkas (`v4.1`)
 
 - **Retrieval & Norm Graph:** `BM25Okapi` (in-memory) + `NumPy` cosine similarity (`gemini-embedding-001`, `768` dim, L2-normalized) → *Reciprocal Rank Fusion* (RRF Top-5) → ekspansi rantai amandemen `collect_amendment_chain` & rujukan 1-hop (maks `8` pasal).
-- **Generator:** `gemini-2.5-flash` (Google AI Studio Free Tier, JSON terstruktur Pydantic `0–5` klaim).
+- **Generator:** `gemini-3.5-flash-lite` (Google AI Studio Free Tier, JSON terstruktur Pydantic `0–5` klaim).
 - **Deterministic Verifier:** Validasi keberadaan `clause_id` di konteks dan pelabelan status rujukan (`ACTIVE_CITATION`, `OUTDATED_CITATION`, `UNVERIFIED_CITATION`).
 - **Deployment Target:** Streamlit Community Cloud (terhubung langsung ke GitHub, tanpa Docker).
 

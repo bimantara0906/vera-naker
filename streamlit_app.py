@@ -387,7 +387,7 @@ def _render_left_column(query: str, response: AskResponse) -> None:
 
     if should_show_copy_block(response):
         st.markdown("**Salin Jawaban (dengan Disclaimer Wajib)**")
-        st.code(build_copyable_text(query, response), language=None)
+        st.code(build_copyable_text(query, response), language=None, wrap_lines=True)
 
 
 def _render_right_column(response: AskResponse) -> None:

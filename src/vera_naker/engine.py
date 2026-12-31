@@ -22,7 +22,7 @@ from vera_naker.schema import (
     LLMGenerationOutput,
 )
 
-GENERATOR_MODEL = "gemini-2.5-flash"
+GENERATOR_MODEL = "gemini-3.5-flash-lite"
 GENERATE_TIMEOUT_MS = 10000
 LEGAL_DISCLAIMER = (
     "Catatan: Informasi ini dihasilkan oleh sistem AI VeRA-Naker berdasarkan 6 dokumen "
@@ -95,7 +95,7 @@ class ClaimGenerator(Protocol):
 
 
 class GeminiClaimGenerator:
-    """Structured JSON claim generator backed by gemini-2.5-flash (timeout 10s)."""
+    """Structured JSON claim generator backed by gemini-3.5-flash-lite (timeout 10s)."""
 
     def __init__(
         self,

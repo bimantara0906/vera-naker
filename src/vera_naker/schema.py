@@ -59,7 +59,7 @@ class DraftClaim(BaseModel):
 
 
 class LLMGenerationOutput(BaseModel):
-    """Structured JSON output returned by gemini-2.5-flash (PRD v4.1 R-03)."""
+    """Structured JSON output returned by gemini-3.5-flash-lite (PRD v4.1 R-03)."""
 
     in_scope: bool
     out_of_scope_reason: str | None = None
