@@ -17,24 +17,15 @@ venv/
 .env.*
 !.env.example
 
-# Heavy model & index artifacts
-*.gguf
-*.onnx
-*.onnx_data
-*.bin
-*.safetensors
+# Raw regulatory PDFs & evaluation checkpoint
 data/raw/*.pdf
-data/processed/*.index
-data/processed/*.pkl
+data/eval/eval_checkpoint.json
 
 # OS & editor files
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
-
-# Runtime telemetry
-tmp/*.jsonl
 
 # Internal PRD & progress docs (local only, never push to GitHub)
 docs/prd_*.md

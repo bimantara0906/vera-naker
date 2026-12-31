@@ -2,9 +2,9 @@
 
 **Verifiable Regulatory Assistant** untuk Ketenagakerjaan Indonesia.
 
-Aplikasi tanya-jawab hukum ketenagakerjaan Indonesia yang memitigasi halusinasi normatif dan temporal melalui *Norm-Aware Hybrid RAG* dan model verifier hasil *fine-tuning* (`Qwen2.5-3B-Instruct` QLoRA `GGUF Q4_K_M`).
+Aplikasi tanya-jawab hukum ketenagakerjaan Indonesia berbasis **Lean Norm-Aware Hybrid RAG** (100% Pure Python) yang memitigasi sitasi pasal kedaluwarsa dengan menelusuri rantai perubahan pasal (`amended_by`) hingga Putusan MK terbaru dan memverifikasi status keberlakuan setiap sitasi secara deterministik.
 
-## Cakupan 6 Regulasi Inti (Cutoff: 30 Desember 2026)
+## Cakupan 6 Regulasi Inti (458 Node · Cutoff: 30 Desember 2026)
 
 1. `UU No. 13 Tahun 2003` (Ketenagakerjaan)
 2. `UU No. 6 Tahun 2023` (Cipta Kerja — Bab IV Bagian Kedua Pasal 81)
@@ -13,33 +13,31 @@ Aplikasi tanya-jawab hukum ketenagakerjaan Indonesia yang memitigasi halusinasi 
 5. `PP No. 51 Tahun 2023` (Perubahan PP No. 36 Tahun 2021)
 6. `Putusan MK No. 168/PUU-XXI/2023` (21 norma pemaknaan ulang)
 
-> Catatan: Informasi yang dihasilkan oleh VeRA-Naker bersifat informatif berdasarkan 6 regulasi di atas dan bukan merupakan nasihat hukum mengikat.
+> Catatan: Informasi ini dihasilkan oleh sistem AI VeRA-Naker berdasarkan 6 dokumen regulasi ketenagakerjaan RI (cutoff 30 Des 2026) dan bukan merupakan nasihat hukum mengikat.
 
-## Arsitektur Ringkas
+## Arsitektur Ringkas (`v4.1`)
 
-- **Retrieval & Reranking:** `BM25Okapi` + `FAISS IndexFlatIP` (`BAAI/bge-m3` ONNX INT8) → RRF → `BAAI/bge-reranker-v2-m3` (ONNX INT8, Top-8 kandidat) → ekspansi graf norma (`amended_by` / `references`).
-- **Generator:** `gemini-2.5-flash` (Google AI Studio Free Tier, JSON terstruktur `1–5` klaim).
-- **Verifier:** `Qwen2.5-3B-Instruct` QLoRA (`GGUF Q4_K_M`, `llama-cpp-python`, *shared-prefix KV-cache reuse*) untuk klasifikasi `SUPPORTED`, `UNVERIFIED`, dan `CONTRADICTED_OR_OUTDATED`.
-- **Deployment Target:** Hugging Face Spaces Free Tier (`CPU Basic`: `2 vCPU`, `16 GB` RAM, `sdk: docker`, port `7860`, non-root `uid=1000`).
+- **Retrieval & Norm Graph:** `BM25Okapi` (in-memory) + `NumPy` cosine similarity (`gemini-embedding-001`, `768` dim, L2-normalized) → *Reciprocal Rank Fusion* (RRF Top-5) → ekspansi rantai amandemen `collect_amendment_chain` & rujukan 1-hop (maks `8` pasal).
+- **Generator:** `gemini-2.5-flash` (Google AI Studio Free Tier, JSON terstruktur Pydantic `0–5` klaim).
+- **Deterministic Verifier:** Validasi keberadaan `clause_id` di konteks dan pelabelan status rujukan (`ACTIVE_CITATION`, `OUTDATED_CITATION`, `UNVERIFIED_CITATION`).
+- **Deployment Target:** Streamlit Community Cloud (terhubung langsung ke GitHub, tanpa Docker).
 
 ## Struktur Repositori
 
 ```text
 vera-naker/
 ├── data/
-│   ├── raw/            # PDF sumber regulasi (diabaikan Git)
-│   ├── processed/      # Korpus JSON per-norma & indeks lokal (biner diabaikan Git)
-│   └── eval/           # Golden QA, klaim uji held-out, dan kueri kalibrasi
-├── notebooks/          # Notebook Colab (data sintetis, QLoRA, ekspor GGUF)
-├── scripts/            # Skrip ekstraksi, indexing, evaluasi, dan profiling
+│   ├── raw/                 # PDF sumber regulasi (diabaikan Git)
+│   ├── processed/           # Korpus JSON 458 pasal & embeddings.npy (768-dim L2)
+│   └── eval/                # golden_qa.json (36 soal uji) & hasil evaluasi
+├── scripts/                 # Ekstraktor korpus, build_embeddings.py, & run_eval.py
 ├── src/
-│   └── vera_naker/     # Paket utama aplikasi & VeRAEngine
-├── tests/              # Pengujian unit & konkurensi
-├── Dockerfile          # Image Docker untuk Hugging Face Spaces (:7860)
+│   └── vera_naker/          # Paket inti (schema, graph_validator, sanitizer, retriever, engine)
+├── tests/                   # Unit test offline (pytest)
 ├── pyproject.toml
-├── requirements.txt
+├── requirements.txt         # 6 paket inti ringan
 ├── requirements-dev.txt
-└── streamlit_app.py    # Entrypoint UI Streamlit
+└── streamlit_app.py         # Entrypoint UI Streamlit
 ```
 
 ## Setup Lokal
@@ -53,6 +51,9 @@ python -m venv .venv
 
 pip install -r requirements-dev.txt
 cp .env.example .env
+# Isi GEMINI_API_KEY di .env (https://aistudio.google.com/apikey)
+
+python scripts/build_embeddings.py
 streamlit run streamlit_app.py
 ```
 

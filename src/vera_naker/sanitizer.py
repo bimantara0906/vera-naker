@@ -1,4 +1,4 @@
-"""Deterministic query sanitizer (PRD v3.1 R-01) and post-PII cache key (F-04)."""
+"""Deterministic query sanitizer (PRD v4.1 R-01) and post-PII cache key (F-04)."""
 
 import hashlib
 import re
